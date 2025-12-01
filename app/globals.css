@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 @import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
@@ -118,5 +119,52 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .rich-text {
+    @apply text-foreground;
+
+    h1 {
+      @apply text-2xl md:text-3xl font-bold tracking-tight mt-12 mb-6 scroll-m-20;
+    }
+
+    h2 {
+      @apply text-xl md:text-2xl font-semibold tracking-tight mt-10 mb-4 scroll-m-20;
+    }
+
+    h3 {
+      @apply text-lg md:text-xl font-semibold tracking-tight mt-8 mb-4 scroll-m-20;
+    }
+
+    p {
+      @apply leading-7 not-first:mt-6 text-muted-foreground text-base;
+    }
+
+    ul {
+      @apply my-6 ml-6 list-disc [&>li]:mt-2 text-muted-foreground text-lg;
+    }
+
+    ol {
+      @apply my-6 ml-6 list-decimal [&>li]:mt-2 text-muted-foreground text-lg;
+    }
+
+    blockquote {
+      @apply mt-6 border-l-2 border-primary pl-6 italic text-muted-foreground;
+    }
+
+    a {
+      @apply font-medium text-primary underline underline-offset-4 hover:text-primary/80 transition-colors;
+    }
+  }
+}
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
   }
 }
