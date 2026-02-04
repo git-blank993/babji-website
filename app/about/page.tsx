@@ -2,7 +2,8 @@ import Image from "next/image";
 import type { Profile, WorkExperience, Education, ResearchArea, Course } from "@/lib/db/schema";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { getProfile } from "@/lib/actions";
+
+import { getProfile, getWorkExperience, getEducation, getResearchAreas, getCourses } from "@/lib/actions";
 
 const AboutProfileComponent = ({ data }: { data: Profile }) => {
     return (
@@ -15,7 +16,6 @@ const AboutProfileComponent = ({ data }: { data: Profile }) => {
                 height={400}
             />
             <div className="flex flex-col gap-4">
-                <p className="text-lg leading-relaxed">{data.shortBio}</p>
                 <p className="text-lg leading-relaxed">{data.aboutBio}</p>
             </div>
         </section>
@@ -78,7 +78,7 @@ const ResearchAreasComponent = ({ data }: { data: ResearchArea[] }) => {
                     <div key={index} className="flex flex-col gap-2">
                         <h3 className="text-lg tracking-tight">{area.title}</h3>
                         <p className="text-muted-foreground">{area.description}</p>
-                        <Link href={`/research/${area.slug}`} className="text-blue-500 hover:underline text-sm font-medium">
+                        <Link href={`/work/${area.slug}`} className="text-blue-500 hover:underline text-sm font-medium">
                             Learn More
                         </Link>
                     </div>
@@ -93,16 +93,16 @@ const CoursesComponent = ({ data }: { data: Course[] }) => {
         <section id="courses" className="flex flex-col gap-6">
             <h2 className="text-3xl font-medium tracking-tight">Courses</h2>
             <div className="flex flex-col gap-8">
-                {data.map((course, index) => (
+                {data.slice(0, 3).map((course, index) => (
                     <div key={index} className="flex flex-col gap-2">
                         <h3 className="text-lg tracking-tight">{course.title}</h3>
                         <p className="text-muted-foreground">{course.description}</p>
-                        <Link href="#" className="text-blue-500 hover:underline text-sm font-medium">
-                            Learn More
-                        </Link>
                     </div>
                 ))}
             </div>
+            <Link href="/courses">
+                <Button className="text-blue-400 text-left w-fit p-0" variant={"link"}>View More</Button>
+            </Link>
         </section>
     )
 }
@@ -113,158 +113,11 @@ export default async function AboutPage() {
     if (!profileData) return <div>Profile not found</div>;
 
 
-    const workExperienceData: WorkExperience[] = [
-        {
-            id: 1,
-            profileId: 1,
-            title: 'Professor',
-            institution: 'Indian Institute of Technology Madras',
-            startDate: 'XXX',
-            endDate: 'Present',
-            description: 'Applied Mechanics',
-            location: null
-        },
-        {
-            id: 2,
-            profileId: 1,
-            title: 'Assistant Professor',
-            institution: 'Indian Institute of Technology Madras',
-            startDate: 'July 2020',
-            endDate: 'XXX',
-            description: 'Applied Mechanics',
-            location: null
-        },
-        {
-            id: 3,
-            profileId: 1,
-            title: 'Assistant Professor',
-            institution: 'Indian Institute of Technology Gandhinagar',
-            startDate: 'December 2012',
-            endDate: 'July 2020',
-            description: 'Chemical Engineering',
-            location: null
-        },
-        {
-            id: 4,
-            profileId: 1,
-            title: 'Visiting Assistant Professor',
-            institution: 'Columbia University, New York',
-            startDate: 'Summer 2014',
-            endDate: '',
-            description: 'Applied Mechanics',
-            location: null
-        },
-        {
-            id: 5,
-            profileId: 1,
-            title: 'Postdoctoral Research Scientist',
-            institution: 'Columbia University, New York',
-            startDate: 'January 2012',
-            endDate: 'November 2012',
-            description: 'Applied Mechanics',
-            location: null
-        }
-    ];
 
-
-    const educationData: Education[] = [
-        {
-            id: 1,
-            profileId: 1,
-            degree: 'PhD, Chemical Engineering',
-            institution: 'Texas Tech University',
-            yearStart: 'August 2008',
-            yearEnd: 'May 2011',
-            location: null
-        },
-        {
-            id: 2,
-            profileId: 1,
-            degree: 'M.S., Chemical Engineering',
-            institution: 'Indian Institute of Technology Madras',
-            yearStart: 'August 2005',
-            yearEnd: 'May 2008',
-            location: null
-        },
-        {
-            id: 3,
-            profileId: 1,
-            degree: 'B.Tech., Instrumentation and Control',
-            institution: 'Madras Institute of Technology',
-            yearStart: 'August 2001',
-            yearEnd: 'May 2005',
-            location: null
-        }
-    ];
-
-    const researchAreasData: ResearchArea[] = [
-        {
-            id: 1,
-            profileId: 1,
-            title: 'Cognitive systems engineering',
-            description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.',
-            slug: 'cognitive-systems-engineering',
-            content: null,
-            hasContent: false,
-            date: null,
-            category: null,
-            image: null,
-            featured: false
-        },
-        {
-            id: 2,
-            profileId: 1,
-            title: 'Behavioral informatics (hardware development, instrumentation and analytics)',
-            description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.',
-            slug: 'behavioral-informatics',
-            content: null,
-            hasContent: false,
-            date: null,
-            category: null,
-            image: null,
-            featured: false
-        },
-        {
-            id: 3,
-            profileId: 1,
-            title: 'Human cyber-physical systems',
-            description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.',
-            slug: 'human-cyber-physical-systems',
-            content: null,
-            hasContent: false,
-            date: null,
-            category: null,
-            image: null,
-            featured: false
-        }
-    ];
-
-    const coursesData: Course[] = [
-        {
-            id: 1,
-            profileId: 1,
-            title: 'Probability and Random Processes',
-            description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.',
-            link: null,
-            content: null
-        },
-        {
-            id: 2,
-            profileId: 1,
-            title: 'Applied Multivariate Data Analysis',
-            description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.',
-            link: null,
-            content: null
-        },
-        {
-            id: 3,
-            profileId: 1,
-            title: 'Design of Experiments',
-            description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.',
-            link: null,
-            content: null
-        }
-    ];
+    const workExperienceData: WorkExperience[] = await getWorkExperience();
+    const educationData: Education[] = await getEducation();
+    const researchAreasData: ResearchArea[] = await getResearchAreas();
+    const coursesData: Course[] = await getCourses();
 
     return (
         <main className="container flex flex-col gap-16 mx-auto py-12 max-w-4xl">

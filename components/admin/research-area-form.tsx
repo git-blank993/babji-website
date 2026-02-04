@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect } from "react"
+import { useState } from "react"
 import { useRouter } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
@@ -17,7 +17,9 @@ import {
     SelectValue,
 } from "@/components/ui/select"
 
-export function ResearchAreaForm({ initialData }: { initialData?: any }) {
+import { ResearchArea } from "@/lib/db/schema"
+
+export function ResearchAreaForm({ initialData }: { initialData?: Partial<ResearchArea> }) {
     const router = useRouter()
     const [loading, setLoading] = useState(false)
     const [formData, setFormData] = useState({
@@ -28,6 +30,8 @@ export function ResearchAreaForm({ initialData }: { initialData?: any }) {
         date: initialData?.date || "",
         category: initialData?.category || "",
         image: initialData?.image || "",
+        featured: initialData?.featured || false,
+        hasContent: initialData?.hasContent || false,
     })
 
     // Auto-generate slug from title if not editing an existing item with a slug
@@ -112,7 +116,7 @@ export function ResearchAreaForm({ initialData }: { initialData?: any }) {
                     <div className="grid gap-2">
                         <Label htmlFor="category">Category</Label>
                         <Select
-                            value={["Ongoing Work", "Funded Project", "Publications"].includes(formData.category) ? formData.category : "Other"}
+                            value={["Research Area", "Funded Project", "Publications"].includes(formData.category) ? formData.category : "Other"}
                             onValueChange={(value) => {
                                 if (value === "Other") {
                                     setFormData(prev => ({ ...prev, category: "" }))
@@ -125,13 +129,13 @@ export function ResearchAreaForm({ initialData }: { initialData?: any }) {
                                 <SelectValue placeholder="Select category" />
                             </SelectTrigger>
                             <SelectContent>
-                                <SelectItem value="Ongoing Work">Ongoing Work</SelectItem>
+                                <SelectItem value="Research Area">Research Area</SelectItem>
                                 <SelectItem value="Funded Project">Funded Project</SelectItem>
                                 <SelectItem value="Publications">Publications</SelectItem>
                                 <SelectItem value="Other">Other</SelectItem>
                             </SelectContent>
                         </Select>
-                        {!["Ongoing Work", "Funded Project", "Publications"].includes(formData.category) && (
+                        {!["Research Area", "Funded Project", "Publications"].includes(formData.category) && (
                             <Input
                                 id="category"
                                 name="category"
@@ -175,6 +179,7 @@ export function ResearchAreaForm({ initialData }: { initialData?: any }) {
                             onChange={handleImageChange}
                         />
                         {formData.image && (
+                            // eslint-disable-next-line @next/next/no-img-element
                             <img src={formData.image} alt="Preview" className="mt-2 h-32 w-auto object-cover rounded border" />
                         )}
                     </div>

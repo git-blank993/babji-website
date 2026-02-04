@@ -17,7 +17,9 @@ import {
     SelectValue,
 } from "@/components/ui/select"
 
-export function PersonForm({ initialData }: { initialData?: any }) {
+import { Person } from "@/lib/db/schema"
+
+export function PersonForm({ initialData }: { initialData?: Partial<Person> }) {
     const router = useRouter()
     const [loading, setLoading] = useState(false)
     const [formData, setFormData] = useState({
@@ -186,6 +188,7 @@ export function PersonForm({ initialData }: { initialData?: any }) {
                             onChange={handleImageChange}
                         />
                         {formData.image && (
+                            // eslint-disable-next-line @next/next/no-img-element
                             <img src={formData.image} alt="Preview" className="mt-2 h-32 w-auto object-cover rounded border" />
                         )}
                     </div>

@@ -10,7 +10,9 @@ import { createProject, updateProject } from "@/lib/actions"
 import { TiptapEditor } from "@/components/editor/tiptap-editor"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 
-export function ProjectForm({ initialData }: { initialData?: any }) {
+import { Project } from "@/lib/db/schema"
+
+export function ProjectForm({ initialData }: { initialData?: Partial<Project> }) {
     const router = useRouter()
     const [loading, setLoading] = useState(false)
     const [formData, setFormData] = useState({
@@ -24,6 +26,8 @@ export function ProjectForm({ initialData }: { initialData?: any }) {
         description: initialData?.description || "",
         content: initialData?.content || "",
         date: initialData?.date || "",
+        featured: initialData?.featured || false,
+        hasContent: initialData?.hasContent || false,
     })
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {

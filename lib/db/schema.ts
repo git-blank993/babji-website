@@ -23,6 +23,9 @@ export const profile = sqliteTable('profile', {
     linkedinUrl: text('linkedin_url'),
     googleScholarUrl: text('google_scholar_url'),
     cvLink: text('cv_link'),
+    orcid: text('orcid'),
+    scopusId: text('scopus_id'),
+    researchInterests: text('research_interests'), // JSON string or comma-separated
     lastUpdated: integer('last_updated', { mode: 'timestamp' }).default(new Date()),
 });
 
@@ -35,6 +38,7 @@ export const workExperience = sqliteTable('work_experience', {
     startDate: text('start_date').notNull(),
     endDate: text('end_date').notNull(),
     description: text('description'),
+    displayOrder: integer('display_order').default(0).notNull(),
 });
 
 export const education = sqliteTable('education', {
@@ -45,6 +49,7 @@ export const education = sqliteTable('education', {
     location: text('location'),
     yearStart: text('year_start').notNull(),
     yearEnd: text('year_end').notNull(),
+    displayOrder: integer('display_order').default(0).notNull(),
 });
 
 export const researchAreas = sqliteTable('research_areas', {
@@ -67,7 +72,14 @@ export const courses = sqliteTable('courses', {
     title: text('title').notNull(),
     description: text('description').notNull(),
     link: text('link'),
+    category: text('category'),
     content: text('content'), // Rich text content
+    semester: text('semester'),
+    year: text('year'),
+    role: text('role'), // 'Instructor', 'Tutor'
+    feedbackScore: text('feedback_score'),
+    studentsEnrolled: integer('students_enrolled'),
+    displayOrder: integer('display_order').default(0).notNull(),
 });
 
 export const projects = sqliteTable('projects', {
@@ -76,6 +88,8 @@ export const projects = sqliteTable('projects', {
     title: text('title').notNull(),
     fundingAgency: text('funding_agency'),
     status: text('status').notNull(), // 'Ongoing' | 'Completed'
+    role: text('role'), // 'PI' | 'Co-PI'
+    budget: text('budget'),
     startDate: text('start_date'),
     endDate: text('end_date'),
     link: text('link'),
@@ -91,13 +105,35 @@ export const publications = sqliteTable('publications', {
     id: integer('id').primaryKey({ autoIncrement: true }),
     profileId: integer('profile_id').references(() => profile.id).notNull(),
     title: text('title').notNull(),
+    link: text('link'),
     authors: text('authors').notNull(),
     year: integer('year').notNull(),
-    link: text('link'),
-    category: text('category'),
-    date: text('date'),
+    category: text('category').default('journal').notNull(), // 'journal' | 'conference' | 'book' | 'book_chapter' | 'conference_abstract'
+    date: text('date'), // "Nov 2024" etc.
     description: text('description'),
     featured: integer('featured', { mode: 'boolean' }).default(false),
+});
+
+export const patents = sqliteTable('patents', {
+    id: integer('id').primaryKey({ autoIncrement: true }),
+    profileId: integer('profile_id').references(() => profile.id).notNull(),
+    title: text('title').notNull(),
+    applicationNumber: text('application_number'),
+    patentNumber: text('patent_number'),
+    status: text('status'), // 'Filed' | 'Granted'
+    year: text('year'),
+    inventors: text('inventors'), // stored as string
+    displayOrder: integer('display_order').default(0).notNull(),
+});
+
+export const awards = sqliteTable('awards', {
+    id: integer('id').primaryKey({ autoIncrement: true }),
+    profileId: integer('profile_id').references(() => profile.id).notNull(),
+    title: text('title').notNull(),
+    year: text('year').notNull(), // Can be range or single year
+    organization: text('organization'),
+    description: text('description'),
+    displayOrder: integer('display_order').default(0).notNull(),
 });
 
 export const people = sqliteTable('people', {
@@ -133,5 +169,7 @@ export type ResearchArea = typeof researchAreas.$inferSelect;
 export type Course = typeof courses.$inferSelect;
 export type Project = typeof projects.$inferSelect;
 export type Publication = typeof publications.$inferSelect;
+export type Patent = typeof patents.$inferSelect;
+export type Award = typeof awards.$inferSelect;
 export type Person = typeof people.$inferSelect;
 export type Blog = typeof blog.$inferSelect;

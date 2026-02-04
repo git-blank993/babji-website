@@ -24,7 +24,7 @@ export function FeaturedManager({ projects, publications, researchAreas }: Featu
             await updateProject(id, { featured: !current })
             setLocalProjects(prev => prev.map(p => p.id === id ? { ...p, featured: !current } : p))
             toast.success("Project updated")
-        } catch (error) {
+        } catch {
             toast.error("Failed to update project")
         }
     }
@@ -34,7 +34,7 @@ export function FeaturedManager({ projects, publications, researchAreas }: Featu
             await updatePublication(id, { featured: !current })
             setLocalPublications(prev => prev.map(p => p.id === id ? { ...p, featured: !current } : p))
             toast.success("Publication updated")
-        } catch (error) {
+        } catch {
             toast.error("Failed to update publication")
         }
     }
@@ -44,7 +44,7 @@ export function FeaturedManager({ projects, publications, researchAreas }: Featu
             await updateResearchArea(id, { featured: !current })
             setLocalResearchAreas(prev => prev.map(p => p.id === id ? { ...p, featured: !current } : p))
             toast.success("Research Area updated")
-        } catch (error) {
+        } catch {
             toast.error("Failed to update research area")
         }
     }

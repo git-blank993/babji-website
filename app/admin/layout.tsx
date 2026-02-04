@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { LayoutDashboard, FileText, Users, BookOpen, GraduationCap, FlaskConical, Newspaper } from "lucide-react"
+import { LayoutDashboard, FileText, Users, BookOpen, GraduationCap, FlaskConical, Newspaper, UserCheck, School } from "lucide-react"
 
 export default function AdminLayout({
     children,
@@ -23,6 +23,20 @@ export default function AdminLayout({
                     >
                         <FlaskConical className="h-5 w-5" />
                         <span className="sr-only">Research Areas</span>
+                    </Link>
+                    <Link
+                        href="/admin/experience"
+                        className="flex h-9 w-9 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:text-foreground md:h-8 md:w-8"
+                    >
+                        <UserCheck className="h-5 w-5" />
+                        <span className="sr-only">Experience</span>
+                    </Link>
+                    <Link
+                        href="/admin/education"
+                        className="flex h-9 w-9 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:text-foreground md:h-8 md:w-8"
+                    >
+                        <School className="h-5 w-5" />
+                        <span className="sr-only">Education</span>
                     </Link>
                     <Link
                         href="/admin/publications"

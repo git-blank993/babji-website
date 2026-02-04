@@ -13,8 +13,9 @@ const ProfileComponent = ({ data }: { data: Profile }) => {
         <div className="flex flex-col">
           <h1 className="text-2xl font-medium tracking-tighter">{data.fullName}</h1>
           <p className="">
-            {data.designation}, {data.department}, {data.instituition}
+            {data.designation}, {data.department}
           </p>
+          <p>{data.instituition}</p>
         </div>
         <p>{data.shortBio}</p>
       </div>
@@ -33,8 +34,14 @@ const RecentWorkComponent = ({ data }: { data: (Project | (ResearchArea & { type
             <div className="flex items-center gap-2">
               {'fundingAgency' in item && item.fundingAgency && <small>{item.fundingAgency}</small>}
               {'fundingAgency' in item && item.fundingAgency && <div className="w-1 h-1 rounded-full bg-foreground" />}
-              <small>{'status' in item ? item.status : 'Ongoing Work'}</small>
-              <div className="w-1 h-1 rounded-full bg-foreground" />
+              <small>{'status' in item ? item.status : 'Research Area'}</small>
+              {/* {item.date && 'startDate' in item && <div className="w-1 h-1 rounded-full bg-foreground" />} */}
+              {
+                'fundingAgency' in item && item.date && <div className="w-1 h-1 rounded-full bg-foreground" />
+              }
+              {
+                'fundingAgency' in item && item.date && <div className="flex gap-1"> <small>{item.date}</small> </div>
+              }
               <div className="flex gap-1">
                 <small>{'startDate' in item ? item.startDate : (item.date || 'Present')}</small>
                 {'endDate' in item && item.endDate && <small>{` - ${item.endDate}`}</small>}
@@ -43,12 +50,12 @@ const RecentWorkComponent = ({ data }: { data: (Project | (ResearchArea & { type
             <h3 className="text-xl tracking-tighter">{item.title}</h3>
             <p className="text-muted-foreground">{item.description}</p>
             {
-              ('link' in item && item.link) ? (
+              ('link' in item && item.link && item.link !== "#") ? (
                 <Link href={item.link!}>
                   <Button className="text-blue-400 px-0" variant={"link"}>Learn More</Button>
                 </Link>
-              ) : ('slug' in item && item.slug) ? (
-                <Link href={`/research/${item.slug}`}>
+              ) : ('slug' in item && item.slug && item.slug !== "#") ? (
+                <Link href={`/work/${item.slug}`}>
                   <Button className="text-blue-400 px-0" variant={"link"}>Learn More</Button>
                 </Link>
               ) : null
@@ -68,7 +75,7 @@ const PublicationsComponent = ({ data }: { data: Publication[] }) => {
       <h2 className="text-3xl font-medium tracking-tight">Publications</h2>
       <div className="flex flex-col gap-8">
         {data.map((publication) => (
-          <Link key={publication.id} href={publication.link || "#"}>
+          <Link rel="noopener noreferrer" key={publication.id} href={publication.link || ""}>
             <div className="flex flex-col gap-2 p-4 hover:shadow border rounded-lg">
               <small>{publication.year}</small>
               <h3 className="text-xl tracking-tighter">{publication.title}</h3>
@@ -91,7 +98,7 @@ export default async function HomePage() {
   const ongoingWork = allResearchAreas.filter((ra: ResearchArea) => ra.featured).map(ra => ({ ...ra, type: 'research-area' as const }));
 
   // Combine and sort by date (assuming newer first, but date formats might vary, so just concatenating for now or sorting if possible)
-  // For now, just concatenating: Projects first, then Ongoing Work
+  // For now, just concatenating: Projects first, then Research Area
   const recentWorkData = [...featuredProjects, ...ongoingWork];
 
   const publicationsData = allPublications.filter((p: Publication) => p.featured);

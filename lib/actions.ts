@@ -1,8 +1,8 @@
 'use server'
 
 import { db } from "@/lib/db"
-import { researchAreas, publications, projects, people, courses, blog, profile } from "@/lib/db/schema"
-import { eq } from "drizzle-orm"
+import { researchAreas, publications, projects, people, courses, blog, profile, workExperience, education } from "@/lib/db/schema"
+import { eq, asc } from "drizzle-orm"
 import { revalidatePath } from "next/cache"
 
 // Profile
@@ -10,7 +10,7 @@ export async function getProfile() {
     return await db.select().from(profile).where(eq(profile.id, 1)).get()
 }
 
-export async function updateProfile(id: number, data: any) {
+export async function updateProfile(id: number, data: Partial<typeof profile.$inferSelect>) {
     await db.update(profile).set(data).where(eq(profile.id, id))
     revalidatePath('/admin')
     revalidatePath('/')
@@ -25,15 +25,17 @@ export async function getResearchArea(id: number) {
     return await db.select().from(researchAreas).where(eq(researchAreas.id, id)).get()
 }
 
-export async function createResearchArea(data: any) {
+export async function createResearchArea(data: Omit<typeof researchAreas.$inferSelect, 'id' | 'profileId'>) {
     await db.insert(researchAreas).values({
         profileId: 1, // Hardcoded for now as single user
-        ...data
+        ...data,
+        category: data.category?.toLowerCase()
     })
     revalidatePath('/admin/research-areas')
 }
 
-export async function updateResearchArea(id: number, data: any) {
+export async function updateResearchArea(id: number, data: Partial<typeof researchAreas.$inferSelect>) {
+    if (data.category) data.category = data.category.toLowerCase();
     await db.update(researchAreas).set(data).where(eq(researchAreas.id, id))
     revalidatePath('/admin/research-areas')
 }
@@ -52,7 +54,7 @@ export async function getPublication(id: number) {
     return await db.select().from(publications).where(eq(publications.id, id)).get()
 }
 
-export async function createPublication(data: any) {
+export async function createPublication(data: Omit<typeof publications.$inferSelect, 'id' | 'profileId'>) {
     await db.insert(publications).values({
         profileId: 1,
         ...data
@@ -60,7 +62,7 @@ export async function createPublication(data: any) {
     revalidatePath('/admin/publications')
 }
 
-export async function updatePublication(id: number, data: any) {
+export async function updatePublication(id: number, data: Partial<typeof publications.$inferSelect>) {
     await db.update(publications).set(data).where(eq(publications.id, id))
     revalidatePath('/admin/publications')
 }
@@ -79,15 +81,17 @@ export async function getProject(id: number) {
     return await db.select().from(projects).where(eq(projects.id, id)).get()
 }
 
-export async function createProject(data: any) {
+export async function createProject(data: Omit<typeof projects.$inferSelect, 'id' | 'profileId'>) {
     await db.insert(projects).values({
         profileId: 1,
-        ...data
+        ...data,
+        category: data.category?.toLowerCase()
     })
     revalidatePath('/admin/projects')
 }
 
-export async function updateProject(id: number, data: any) {
+export async function updateProject(id: number, data: Partial<typeof projects.$inferSelect>) {
+    if (data.category) data.category = data.category.toLowerCase();
     await db.update(projects).set(data).where(eq(projects.id, id))
     revalidatePath('/admin/projects')
 }
@@ -106,7 +110,7 @@ export async function getPerson(id: number) {
     return await db.select().from(people).where(eq(people.id, id)).get()
 }
 
-export async function createPerson(data: any) {
+export async function createPerson(data: Omit<typeof people.$inferSelect, 'id' | 'profileId'>) {
     await db.insert(people).values({
         profileId: 1,
         ...data
@@ -114,7 +118,7 @@ export async function createPerson(data: any) {
     revalidatePath('/admin/people')
 }
 
-export async function updatePerson(id: number, data: any) {
+export async function updatePerson(id: number, data: Partial<typeof people.$inferSelect>) {
     await db.update(people).set(data).where(eq(people.id, id))
     revalidatePath('/admin/people')
 }
@@ -133,15 +137,17 @@ export async function getCourse(id: number) {
     return await db.select().from(courses).where(eq(courses.id, id)).get()
 }
 
-export async function createCourse(data: any) {
+export async function createCourse(data: Omit<typeof courses.$inferSelect, 'id' | 'profileId'>) {
     await db.insert(courses).values({
         profileId: 1,
-        ...data
+        ...data,
+        category: data.category?.toLowerCase()
     })
     revalidatePath('/admin/courses')
 }
 
-export async function updateCourse(id: number, data: any) {
+export async function updateCourse(id: number, data: Partial<typeof courses.$inferSelect>) {
+    if (data.category) data.category = data.category.toLowerCase();
     await db.update(courses).set(data).where(eq(courses.id, id))
     revalidatePath('/admin/courses')
 }
@@ -160,15 +166,17 @@ export async function getBlog(id: number) {
     return await db.select().from(blog).where(eq(blog.id, id)).get()
 }
 
-export async function createBlog(data: any) {
+export async function createBlog(data: Omit<typeof blog.$inferSelect, 'id' | 'profileId'>) {
     await db.insert(blog).values({
         profileId: 1,
-        ...data
+        ...data,
+        category: data.category.toLowerCase()
     })
     revalidatePath('/admin/blog')
 }
 
-export async function updateBlog(id: number, data: any) {
+export async function updateBlog(id: number, data: Partial<typeof blog.$inferSelect>) {
+    if (data.category) data.category = data.category.toLowerCase();
     await db.update(blog).set(data).where(eq(blog.id, id))
     revalidatePath('/admin/blog')
 }
@@ -186,6 +194,96 @@ export async function getBlogBySlug(slug: string) {
     return await db.select().from(blog).where(eq(blog.slug, slug)).get()
 }
 
+
 export async function getPersonBySlug(slug: string) {
     return await db.select().from(people).where(eq(people.slug, slug)).get()
+}
+
+// Work Experience
+export async function getWorkExperience() {
+    return await db.select().from(workExperience).orderBy(asc(workExperience.displayOrder))
+}
+
+export async function getWorkExperienceItem(id: number) {
+    return await db.select().from(workExperience).where(eq(workExperience.id, id)).get()
+}
+
+export async function createWorkExperience(data: Omit<typeof workExperience.$inferSelect, 'id' | 'profileId' | 'displayOrder'>) {
+    // Get max order to append to end
+    const pendingItems = await db.select().from(workExperience);
+    const maxOrder = pendingItems.reduce((max, item) => Math.max(max, item.displayOrder), 0);
+
+    await db.insert(workExperience).values({
+        profileId: 1,
+        displayOrder: maxOrder + 1,
+        ...data
+    })
+    revalidatePath('/admin/experience')
+    revalidatePath('/about')
+}
+
+export async function updateWorkExperience(id: number, data: Partial<typeof workExperience.$inferSelect>) {
+    await db.update(workExperience).set(data).where(eq(workExperience.id, id))
+    revalidatePath('/admin/experience')
+    revalidatePath('/about')
+}
+
+export async function deleteWorkExperience(id: number) {
+    await db.delete(workExperience).where(eq(workExperience.id, id))
+    revalidatePath('/admin/experience')
+    revalidatePath('/about')
+}
+
+export async function updateWorkExperienceOrder(items: { id: number, displayOrder: number }[]) {
+    for (const item of items) {
+        await db.update(workExperience)
+            .set({ displayOrder: item.displayOrder })
+            .where(eq(workExperience.id, item.id));
+    }
+    revalidatePath('/admin/experience')
+    revalidatePath('/about')
+}
+
+// Education
+export async function getEducation() {
+    return await db.select().from(education).orderBy(asc(education.displayOrder))
+}
+
+export async function getEducationItem(id: number) {
+    return await db.select().from(education).where(eq(education.id, id)).get()
+}
+
+export async function createEducation(data: Omit<typeof education.$inferSelect, 'id' | 'profileId' | 'displayOrder'>) {
+    const pendingItems = await db.select().from(education);
+    const maxOrder = pendingItems.reduce((max, item) => Math.max(max, item.displayOrder), 0);
+
+    await db.insert(education).values({
+        profileId: 1,
+        displayOrder: maxOrder + 1,
+        ...data
+    })
+    revalidatePath('/admin/education')
+    revalidatePath('/about')
+}
+
+export async function updateEducation(id: number, data: Partial<typeof education.$inferSelect>) {
+    await db.update(education).set(data).where(eq(education.id, id))
+    revalidatePath('/admin/education')
+    revalidatePath('/about')
+}
+
+export async function deleteEducation(id: number) {
+    await db.delete(education).where(eq(education.id, id))
+    revalidatePath('/admin/education')
+    revalidatePath('/about')
+}
+
+export async function updateEducationOrder(items: { id: number, displayOrder: number }[]) {
+    for (const item of items) {
+        await db.update(education)
+            .set({ displayOrder: item.displayOrder })
+            .where(eq(education.id, item.id));
+    }
+    revalidatePath('/admin/education')
+    revalidatePath('/about')
 }

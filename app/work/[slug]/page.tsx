@@ -12,17 +12,7 @@ export default async function WorkItemPage({ params }: { params: Promise<{ slug:
         <main className="container mx-auto py-12 px-4 md:px-6 max-w-4xl">
             <div className="space-y-16">
                 <div className="space-y-2 text-center">
-                    <div className="flex items-center justify-center gap-2 text-muted-foreground">
-                        <span>{item.category}</span>
-                        {item.date && (
-                            <>
-                                <span>•</span>
-                                <span>{item.date}</span>
-                            </>
-                        )}
-                    </div>
                     <h1 className="text-4xl font-bold tracking-tight">{item.title}</h1>
-
                 </div>
 
                 {item.image && (

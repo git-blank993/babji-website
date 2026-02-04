@@ -9,11 +9,14 @@ import { Textarea } from "@/components/ui/textarea"
 import { createCourse, updateCourse } from "@/lib/actions"
 import { TiptapEditor } from "@/components/editor/tiptap-editor"
 
-export function CourseForm({ initialData }: { initialData?: any }) {
+import { Course } from "@/lib/db/schema"
+
+export function CourseForm({ initialData }: { initialData?: Partial<Course> }) {
     const router = useRouter()
     const [loading, setLoading] = useState(false)
     const [formData, setFormData] = useState({
         title: initialData?.title || "",
+        category: initialData?.category || "",
         description: initialData?.description || "",
         link: initialData?.link || "",
         content: initialData?.content || "",
@@ -71,6 +74,16 @@ export function CourseForm({ initialData }: { initialData?: any }) {
                     </div>
                 </div>
                 <div className="space-y-4">
+                    <div className="grid gap-2">
+                        <Label htmlFor="category">Category</Label>
+                        <Input
+                            id="category"
+                            name="category"
+                            value={formData.category}
+                            onChange={handleChange}
+                            placeholder="e.g. Undergraduate, Graduate"
+                        />
+                    </div>
                     <div className="grid gap-2">
                         <Label htmlFor="description">Short Description</Label>
                         <Textarea

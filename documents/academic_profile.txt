@@ -1,0 +1,3221 @@
+                                                                  ORCID: 0000-0001-9048-8692
+   BABJI SRINIVASAN                                               SCOPUS ID: 36198763500
+
+                                                                  Google:https://scholar.google.com/citations?user=VZg5
+                                                                  2LwAAAAJ&hl=en
+
+ Associate Professor                                              Tel: 044-22574085
+
+ Department of Applied Mechanics and                              Mobile: 7600030106
+ Biomedical Engineering
+                                                                  Email: babji.srinivasan@iitm.ac.in
+ Indian Institute of Technology-Madras                            https://home.iitm.ac.in/babji.srinivasan/babji.ht
+ Chennai, 600 036, India                                          ml
+
+
+————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
+
+
+————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
+
+
+
+
+ D.2                         Content of this document
+
+ Sl.
+               Content Type                                                                               Page No.
+ No.
+
+ D.2.1         Academic Profile: Educational background; work experience and references                      2—3
+
+               Teaching Profile: Teaching statement; courses taught; course feedback; new courses
+ D.2.2                                                                                                      4—10
+               and best three courses taught
+
+               Research Profile: Research plan and profile; Lab development; past/present
+ D.2.3                                                                                                      11—32
+               research and future research plan; best papers
+
+
+ D.2.4         Short details about Publication: A complete list of publication is in section D.2.11            33
+
+
+ D.2.5         Awards/Honors/Patents/Prizes: National and international awards and patents                   33–34
+
+
+ D.2.6         Research Guidance: Current student and alumni of the lab & students awards                   35—44
+
+
+ D.2.7         Projects and consultancy: Current and completed sponsored projects details                   45—52
+
+               Internationalization: International collaborations/projects/ conferences/
+ D.2.8                                                                                                      53—54
+               workshops/visits
+
+
+ D.2.9         Other salient activities: STTP/Workshops/Conferences conducted                                  54
+
+               Important Service roles: Institute and department administrative activities ||
+ D.2.10                                                                                                     55—60
+               Editor and reviewer of journals
+
+
+ D.2.11        Complete Publication List: Books/ Book chapter /Journal articles/ Conferences                 60–70
+
+
+Academic Profile | Dr. Babji Srinivasan                                                                     Page 1 of 71
+ D.2/D.2.1                   Dr. Babji Srinivasan’s Academic Profile
+Dr. Srinivasan is currently an Associate Professor in the Department of Applied Mechanics
+at IIT—Madras. Dr. Srinivasan joined IIT-Madras as an Associate Professor in July 2020.
+Before joining IIT Madras, he was an Assistant Professor at IIT Gandhinagar from
+December, 2011. Dr. Srinivasan after joining IIT—M has published 24 journal articles as a
+faculty in the department to Applied Mechanics in the last four and half years. These articles
+are published in high quality journals and have good number of citations (Please visit
+Research Profile section for details). Before joining IIT—M, he has published 43 journal
+articles with a total of 64 journal publications. He has graduated 8 PhDs, 2 MS by research
+and 24 M.Tech students. He has also guided 25 BTech students. Dr. Srinivasan is also
+mentoring 3 PDF currently. As per scopus, he has a total of 1491 citations (1856 as per
+google scholar) with an h-index of 20 (23 as per google scholar).
+
+ Educational Background
+
+ Year / Duration                  Degree                                     Details/comments
+
+ Aug 2008 — Jul 2011             Ph.D. in Chemical Engineering – Texas       Title:    Control     Loop       Performance
+                                 Tech University,                            Monitoring
+                                                                             and Diagnosis
+                                                                             Guide: Prof. Raghunathan Rengaswamy
+
+ Aug 2005 — Jun 2008             M.S. in Chemical Engineering,               Title: Time and Frequency Analysis of
+                                 Indian Institute of Technology Madras,      Closed Loop System Performance
+                                 Chennai                                     Guide: Prof. Arun K. Tangirala
+
+ Aug 2001 – June 2005            B.Tech. in Instrumentation and Control,     First Class with Distinction
+                                 Madras Institute of Technology, Chennai
+
+
+
+
+Work Experience
+
+ Year / Duration                   Academic Position                             Responsibility/ Details /
+                                                                                 Comments
+
+ July 2020 — Present               Associate Professor,                          Teaching, research guidance,
+                                   Department of Applied Mechanics and           project handling, administrative
+                                   Biomedical Engineering,                       duties, etc.
+                                   Indian Institute of Technology—Madras
+ Dec 2012 — July 2020              Assistant Professor,                          Teaching, research guidance,
+                                   Department of Chemical Engineering,           project handling, administrative
+                                    Indian Institute of Technology—Gandhinagar duties, etc.
+
+Academic Profile | Dr. Babji Srinivasan                                                                     Page 2 of 71
+ Summer 2014                       Visiting Assistant Professor,                   Research in the area of Data
+                                   Columbia University, New York.                  Science and ML for inverse
+                                                                                   problems
+
+ Jan 2012 — Nov 2012               Postdoctoral Research Scientist,                Research in the area of Data
+                                    Columbia University, New York                  Science and ML for inverse
+                                                                                   problems
+
+
+Academic References
+
+ Name and Affiliation                                              Contact
+
+ Prof. Venkat Venkatasubramaniam                                   Tel: +1-765-714-9660
+ Samuel Ruben-Peter G. Viele Professor of Engineering
+ Department of Chemical Engineering, Adjunct                       Email: venkat@columbia.edu
+ Professor, Department of Industrial Engineering,
+ Columbia University, New York, USA
+
+
+ Prof. Ravindra D. Gudi
+                                                                   Tel:+91-22-2576 7231
+ Professor, Dean Alumni & Corporate Affairs,
+ Department of Chemical Engineering, IIT Bombay                    email: ravigudi@iitb.ac.in
+
+ Prof. Debangsu Bhattacharyya
+ GE Plastics Professor - Department of Chemical
+                                                                   Tel: +1-304-293-9335
+ and Biomedical Engineering,
+ West Virginia University, West Virginia, USA                      Email: Debangsu.Bhattacharyya@mail.wvu.edu
+
+
+
+
+Academic Profile | Dr. Babji Srinivasan                                                                    Page 3 of 71
+ D.2.2                        Dr. Babji Srinivasan’s Teaching Profile
+Dr. Srinvasan has taught 4 PG core courses 1 UG course in the Department of Applied Mechanics.
+At IIT Gandhinagar, as an Assistant Professor, he has taught 4 UG core courses and 3 PG courses.
+He has floated 2 new PG courses at IIT-GN and has got the approval to teach 1 PG course at IIT-M.
+
+Dr. Srinivasan has received Young Faculty Recognition Award in 2022 for excellence in teaching and
+research at IITM. The following is his teaching profile.
+
+Teaching Statement:
+Teaching, an important activity as an academician, I feel is one of the best and unique experiences
+which gives significant advantage to faculties compared to other professions. The opportunity to
+interact with young minds help me rejuvenate and also well motivates to explore exciting areas in
+research. As a faculty in Applied Mechanics, I have taught both undergraduate and the post
+graduate courses (Core and elective courses). Details of the courses taken are tabulated later.
+Objectives of teaching and expected outcomes are different for an undergraduate class and for a post
+graduate class. Even for the same subject, teaching varies for different batches of students. A few
+steps that I follow to motivate and engage students in class is given next.
+
+At IIT – M, I taught a fundamental core course Engineering Mechanics to the undergraduates of IIT—
+M. The challenges in AM1100 which is credited mostly by the first-year students are to keep them
+motivated throughout the course. It is important to keep them engaged by providing real world
+examples and inspire them to understand the problem rather than just solve it. I try to provide
+various applications that can be related to the concepts that they learn in the class. For instance, I
+teach them necessary concepts about truss using structures in airport terminals, aircraft hangers,
+sports stadia roofs and auditoriums. They also learn about friction and stability which helps to
+understand the various assumptions (such as equal load distribution, no friction etc.) made in truss
+analysis. This way they learn to solve using crude models but also learn the limits/scope of such
+models. I had to first time teach this course during COVID in online mode. Hence, for continuous
+assessment, I introduced time-constrained assignments for evaluation which requires students to
+solve practical problems in a limited time duration (open book and open notes). This approach for
+evaluation and providing practical application problems was well received and appreciated by
+students.
+
+At IIT-Gn, I have taught 4 UG courses: probability & random process, control theory, process control
+and process synthesis and design. All four are core courses with larger class strengths (40-90
+students). My experience as an Instructor to the undergraduate course is exciting with a lot of
+challenges. Unlike Masters students, I found that Undergraduate students look for more quizzes,
+practical examples with less interest towards research. My quiz questions provoked the students to
+think and appreciate the concepts. The students were able to perform well and they were very happy
+with this approach which was also reflected in their feedbacks. I found that it is essential to teach
+computing software, especially Matlab, to the chemical engineering students. A team of three
+faculties discussed on this issue and arranged for a hands-on workshop in Matlab for chemical
+engineering students (both Undergraduate and Post Graduate students). We had an overwhelming
+response with about 50 students attend the workshop.
+
+Teaching Profile | Dr. Babji Srinivasan                                                    Page 4 of 45
+With regard to teaching PG students, I found them highly motivated and energetic to learn new
+concepts. I have so far taught 4 PG core courses at IIT-M and 3 PG courses at IIT-GN. In all the
+courses, I had floated various projects (both hardware and software) that will require them to apply
+the concepts learnt in the class to real-world problems. For instance, I have floated a project on
+development of cost-effective eye tracking for monitoring the pupil diameter and eye gaze using
+low-cost camera system. It requires to not only develop hardware but also do coding to extract data
+and analytics. Further, in all the PG courses, I have conducted tutorial sessions on software like
+Python/Matlab to implement the concepts that they have learnt in the class using simple examples.
+
+ At IIT-M, I have also taught a web-enabled M. Tech course for two batches. The students are
+working professionals and they had keen interest to learn concepts. However, due to their gap in
+academics, they struggled in coping up with mathematics. I had extra tutorials and sessions on basic
+concepts on linear algebra, statistics etc. so that they could understand various concepts in the
+applied time series analysis course. This was well appreciated. I have also provided projects that
+required them use Python for developing time series models for datasets from various processes. As
+a part of retainer consultancy project with GITA private limited, I have taught advanced data
+analytics courses for more than 3000 professionals. My interactions with them led me to conclude
+that students understand better through small examples taken from the surroundings and also
+through small demonstrations of the concepts. I believe teaching is a two way system involving both
+students and their instructor. Teaching is enjoyable and is at its best only when both engage
+themselves equally. Teaching helped to not only to understand various concepts but also helped in
+my research. In the future, I would like to continue my current approach and augment it with
+various lab projects (utilizing the IoT lab setup from PHN technology private limited) to further
+enhance the learning of both students and myself.
+
+A few course that I taught are listed below:
+
+Courses taught at IIT—M:
+
+ Year               Semester              Course                                               TCF-Score
+
+                    Jul—Nov               AM5510 Biomedical Signals and Systems                -
+      2024
+                    Jan—June              AM5017 Statistics for Biomedical Engineers           0.79
+
+                    Jul—Nov               AM5016 Numerical methods in Biomedical Engineering   0.87
+      2023
+                    Jan- May              AM5140 Biomedical Instrumentation                    0.94
+
+                    Jul—Nov               AM5510 Biomedical Signals and Systems                0.94
+      2022
+                    Jan-May               AM1100 Engineering Mechanics                         0.86
+
+                    Jan—May               AM5140 Biomedical Instrumentation                    0.88
+      2021
+
+      2020
+                    Jul- Nov              AM5510 Biomedical Signals and Systems                0.88
+
+
+
+
+Teaching Profile | Dr. Babji Srinivasan                                                            Page 5 of 45
+NPTEL Courses
+AM5017 Statistics for Biomedical Engineers taught by Dr. Srinivasan was offered in NPTEL Jun-
+Nov 2024. There was a total of 907 registrations with 125 exam registrations.
+
+
+Web-Enabled Masters Courses
+Dr. Srinivasan has offered a course titled “Applied Time Series Analysis” for first year Web-enabled
+M.Tech students in the year 2023 and 2024.
+
+
+CCE Courses
+Dr. Srinivasan offered a course titled “Business Analytics Models” for second year BBA students of
+Gati Shakthi Viswhavidhyalaya in the year 2022 and 2023.
+
+
+Courses taught to Professionals
+As a part of retainer consultancy (RC) project with GITAA private limited (agreement with
+Intellipaat private limited, Dr. Srinivasan has offered several taught Advanced Data Analytics
+courses to more than 3000 professionals over a period of 4 years from 2021 onwards. I have got one
+of the highest rating as instructor and listed as core faculty for Advanced Data Analytics course in
+Intellipaat website.
+Courses taught at IIT—GN:
+
+
+
+  YEAR              COURSE           SEMESTER   COURSE NAME             INTR.
+                                                                        TYPE
+                                                                                  STUDENTS ENRL.
+
+  2013              ES 613           Sem-1      Modern Control Theory   LEC       13
+
+  2013              ES 334           Sem-2      Probability and         LEC       47
+                                                Random Processes
+
+  2013              ES 617           Sem-2      Design of Experiments   LEC       25
+
+  2014              ES631            Sem-1      Modern Control Theory   LEC       14
+
+  2014              ES332            Sem-1      Control Theory          LEC+TUT   87
+
+  2014              ES 334           Sem-2      Probability and         LEC       35
+                                                Random Processes
+
+  2014              ES 617           Sem-2      Design of Experiments   LEC       25
+
+  2015              ES 613           Sem-1      Modern Control Theory   LEC       13
+
+  2015              ES 334           Sem-1      Applied Multivariate    LEC       24
+                                                Data analysis
+
+  2015              ES 617           Sem-2      Design of Experiments   LEC       25
+
+  2016              CL422            Sem-1      Process Control         LEC       28
+
+Teaching Profile | Dr. Babji Srinivasan                                                    Page 6 of 45
+  2016              ES 617           Sem-1      Design of Experiments    LEC         19
+
+  2016              ES 613           Sem-2      Modern Control Theory    LEC         14
+
+  2017              ES332            Sem-1      Control Theory           LEC+TUT     74
+
+  2017              CL422            Sem-1      Process Control          LEC         23
+
+  2017              ES 617           Sem-2      Design of Experiments    LEC         29
+
+  2018              ES332            Sem-1      Control Theory           LEC         87
+
+  2018              CL425            Sem-2      Process Synthesis and    LEC         30
+                                                Design
+
+  2019              ES332            Sem-1      Control Theory           LEC+TUT     64
+
+  2019              ES 334           Sem-1      Applied Multivariate     LEC         15
+                                                Data analysis
+
+  2019              ES 617           Sem-2      Design of Experiments    LEC         24
+
+
+
+
+New Courses Floated at IIT—M:
+  Sl.    Course
+                          Course Title                 Comments
+         No.
+ No.
+
+
+                Physiological Control                  Course Details: Introduction to Physiological
+        AM 5565 Systems                                Control Systems, Elements of Control Systems
+                                                       Engineering, System Identification and Parameter
+   1                                                   Estimation, Control System Design, Application and
+                                                       advancements
+
+
+Best Three Courses at IIT—M:
+  Sl.     Course           Course Title            Comments
+          No.
+  No.
+
+
+                                                   .
+   1      AM5510
+                           Biomedical Signals     This is one of the fundamental core courses for
+                           and Systems            Biomedical Engineering M. Tech students
+
+
+
+
+Teaching Profile | Dr. Babji Srinivasan                                                         Page 7 of 45
+          Course outline:
+
+        Review of basic concepts in signals and systems, Introduction to models in physiological systems,
+        Introduction to random signals, Random signal analysis, HH Models for nerve action potential,
+        Nerve Communication Models, Sliding filament theory of muscle fibre, Hill muscle model,
+        Computer simulation of various models
+
+          Teaching plan:
+
+        Detailed teaching plan along with the dates is prepared and shared with the participants. However,
+        the plan is reviewed based on the progress in the class and the response of the students. Python is
+        also introduced among the students to make them have a feel of modelling of biomedical signals.
+        Coding projects are provided to develop an understanding of various models of biomedical
+        system.
+
+          Online content:
+
+        Google classroom and moodle is used to interact with students for assignments, handouts and class
+        presentations. Prototype based demo and some relevant projects delivered by the previous
+        students are shown to motivate students. During Covid lockdown, all the lectures were live
+        recorded and made available for view and download through google classroom. During Covid
+        lockdown, time constrained assignments (open-book and open-notes with limited duration of 2
+        hours to solve the assignment) was introduced and were shared online.
+
+          Group activity:
+
+        Group projects are given to all students. Projects involved providing a detailed report and codes as well.
+        For students who are interested to continue pursuing the projects, extra guidance is provided in the
+        form of separate project and code review meetings.
+
+          In Future:
+
+          In the future, I am planning to have a session to showcase the projects to the entire department. This
+          will motivate the students to pursue projects which will help in deepening their understanding.
+          Further, I am planning to utilize the IoT lab setup by PHN technologies (CSR grant) to introduce
+          hardware projects.
+
+
+   2      AM5016           Numerical Methods This is one of the fundamental core courses for
+                           in Biomedical     Biomedical Engineering M. Tech students
+                           Engineering
+
+          Course outline:
+
+          Introduction to Mathematical modeling, Review of Linear Algebra, Solution of linear algebraic
+          equations, Newton's methods for simultaneous nonlinear systems, Numerical Solution to ODEs,
+          Solution to System of ODEs, Introduction to PDEs, Different types of PDEs, Numerical Solution to
+          PDE using Finite difference Method, Numerical methods for Integration, Measurements, errors and
+          uncertainties, Introduction to descriptive and inferential statistics, Least squares, weighted least
+          squares and curve fitting
+
+          Teaching plan:
+
+
+Teaching Profile | Dr. Babji Srinivasan                                                                Page 8 of 45
+          Detailed teaching plan along with the dates is prepared and shared with the participants.
+          However, the plan is reviewed based on the progress in the class and the response of the students.
+          Special sessions on coding using Python is provided to help them implement various numerical
+          methods learnt in the class.
+
+          Online content:
+
+          Google classroom and moodle is used to interact with students for assignments, handouts and
+          class presentations. Codes utilized in the class and developed in the special sessions are also
+          shared with them.
+
+          Group activity:
+
+          Group projects are a must and involves implementing a numerical method used in recent journal
+          articles. Students appreciated this approach as they could extend their learning to various application
+          involving numerical approximation of equations. A detailed report descriping the problem, solution
+          approach along with code is submitted by students.
+
+          In Future:
+
+          I am planning to utilize the IoT lab setup by PHN technologies (CSR grant) to introduce more
+          hardware projects
+
+          AM5140
+                           Biomedical            This is one of the fundamental core courses for
+   3
+                           Instrumentati         Biomedical Engineering M. Tech students
+                           on
+
+          Course outline:
+
+          Introduction to Classes of Medical Instrumentation: Diagnostic, therapeutic and assistive devices,
+          Basics of electronic instrumentation, Basics of Operational Amplifiers, Instrumentation Amplifier,
+          Body temperature and blood pressure, Review of Electrodes, Biopotential amplifiers, Catheters,
+          automated chemical analysers, introduction to assistive devices, Design of medical safety equipment
+
+
+          Teaching plan:
+
+          Detailed teaching plan along with the dates is prepared and shared with the participants.
+          However, the plan is reviewed based on the progress in the class and the response of the students.
+          Special sessions on IoT is provided to help them understand the latest developments in
+          biomedical instrumentation.
+
+          Online content:
+
+          Google classroom and moodle is used to interact with students for assignments, handouts and
+          class presentations. During Covid lockdown, all the lectures were live recorded and made
+          available for view and download through google classroom. During Covid lockdown, time
+          constrained assignments (open-book and open-notes with limited duration of 2 hours to solve
+          the assignment) was introduced and were shared online
+
+
+Teaching Profile | Dr. Babji Srinivasan                                                                Page 9 of 45
+          Group activity:
+
+          Group projects are a must and involves both hardware and software components. I have utilized my
+          PCF and department funds to provide them few hardware components (such as ESP MCUs, sensors
+          etc.) for the project
+
+          In Future:
+
+          I am planning to utilize the IoT lab setup by PHN technologies (CSR grant) to introduce more
+          hardware projects
+
+
+
+
+Intention to take Existing Courses at IIT—M:
+  Sl.     Course No.                      Course Title
+
+  No.
+
+     1    AM5023                          Physiological measurements and instrumentation laboratory
+
+     2    AM5022                          Modeling and simulation lab
+
+     3    AM4010                          Biomedical Signal Processing
+
+
+Future Plans for New Courses:
+ Sl.      Course           Course Title                             Comments
+          No.
+ No.
+
+ 1        AMXXXX           Healthcare informatics                   Course Details:
+
+                                                                    Introduction to personal Health Informatics,
+                                                                    Introduction to Health Data Analytics,
+                                                                    Interoperability Key Standards in Health
+                                                                    Informatics, Data Management in Healthcare,
+                                                                    Information Design and Visual Analytics, AI and
+                                                                    ML for healthcare analytics
+
+
+
+
+                           ————————————— EoTP————————————
+
+
+
+
+Teaching Profile | Dr. Babji Srinivasan                                                                  Page 10 of
+                                                                                                         45
+ D.2.3                        Dr. Babji Srinivasan’s Research Profile
+
+
+Dr. Babji Srinivasan’s research interests lie in the broad area of Human Cyber Physical Systems
+(HCPS), that exhibit that high level of interconnections among, humans, physical & cyber giving
+rise to numerous challenges. Many artificial/man-made systems such as aviation systems, process
+industry, power plants, nuclear plants, sub-marine systems etc. are treated HCPS. In this field, Dr.
+Srinivasan focusses on developing a science-based understanding of the human’s strengths and
+weaknesses in the context of human-technology partnership. Specifically, my focus is on engineering
+human performance using various technologies.
+
+Dr. Srinivasan during his PhD focused on monitoring and performance assessment of cyber
+physical systems. Specifically, his thesis work focused on performance monitoring and diagnosis
+of control loops in large process industries. After interaction with various industries, Dr. Srinivasan
+realized that humans play a vital role in monitoring of cyber physical systems and hence, he started
+to develop interest in HCPS. From 2013, after joining IIT Gandhinagar as an Assistant Professor,
+he started to focus on understanding the cognitive behavior of humans in HCPS. Specifically, he
+used ideas of cognitive systems engineering along with various tools like eye tracking system and
+EEG to quantify various cognitive aspects (such as cognitive workload, information acquisition,
+situation awareness etc) of human behavior while performing complex tasks in HCPS.
+
+At IIT Madras, Dr. Srinivasan developed Human-In-The-Loop Cyber Physical Systems (HILCPS)
+Laboratory. His group has developed a completely indigenous eye tracking system (Indian Patent
+granted in 2022) for monitoring humans in HCPS. Currently, technology transfer is performed to
+a startup named ParvAI labs Private Limited (startup funded by Pravartak in IIT-M Research
+Park) for commercialization. Also, this company has obtained a purchase order for supplying eye
+tracking system to ISRO, SAC, Ahmedabad. His lab also houses screen-based eye tracking systems,
+multiple eye tracking glasses, cost effective EEG systems, motion capture systems, EMG system,
+force plates and various equipment to monitor cognitive and physical aspects of humans in HCPS.
+
+
+
+
+Research Profile | Dr. Babji Srinivasan                                                      Page 11 of 45
+                    Figure 1: Details of Dr. Srinivasan in Scopus database from 2009—2024
+
+During the past couple of years, Dr. Srinivasan has also ventured into understanding the physical
+aspects of humans, especially in the context of sports. In this regard, Dr. Srinivasan has developed
+an IoT and vision laboratory to develop various sports tech products. For instance, smartboxer
+product developed at Srinivasan’s lab is now deployed in Inspire Institute of Sports (IIS) Ballari
+where some of the elite boxers and coaches are utilizing this system. Dr. Srinivasan lab has also
+developed cost-effective mobile based tracking products for various racket sports such as Cricket,
+Badminton and Tennis. His group along with collaborators have conceived the concept of
+Eduswasth, a framework to quantify Physical Education (PE) system in India along the lines of
+New Education Policy (NEP). Dr. Srinivasan’s group has developed various cost-effective IoT
+devices and products for quantifying the activities during PE.
+
+As per IIT M IRINS website, Dr. Babji has published 1 book, 17 book chapters, 64 referred peer
+reviewed international journals (Scopus and Thomson Reuter indexed) and 30 conference
+publications. He also has 1 patent to his credit and has filed for 2 more patents. As per Scopus
+details shown in Figure 1, Dr. Srinivasan’s H—index is 20 and has a total citation count of 1491 (ID-
+36198763500). His Google Scholar H—index is 23 with 1856 citations.
+
+
+
+
+                     Figure 2: Details of Dr. Srinivasan in Scival database from 2014—2023
+
+
+
+After joining IIT Madras as an Associate Professor in July 2020, Dr. Srinivasan has published 24
+journal articles and 21 conference proceedings. Figure 3, provides the details of Dr. Srinivasan’s
+publication details along with metrics from 2021- 2024 with total scholarly output of 43 (as per
+Scival). Average citation per publication during this period is 4.1 with a total citation count of 175
+during this period.
+
+Dr. Srinivasan has received the Young Faculty Recognition Award in the year 2022 from IIT _
+Madras. He has also received Distinguished Alumnus Award from his alma mater Madras
+
+Research Profile | Dr. Babji Srinivasan                                                      Page 12 of 45
+Institute of Technology in the year 2023. More details on his awards and recognitions are given in Section
+D.2.5.
+
+
+
+
+                     Figure 3: Details of Dr. Srinivasan in Scival database from 2014—2023
+
+
+
+Next few sections will summarise Dr. Srinivasan’s contribution to the research and development
+at IITM.
+
+
+
+ Laboratory Development:
+
+
+Dr. Srinivasan has developed the ‘Human In Loop cyber physical System’ (HILCPS) laboratory in
+the Department of Applied Mechanics and Biomedical Engineering, IIT-Madras in late 2020. The
+laboratory is currently housing the following equipment’s.
+
+
+
+                                                                                         Funding
+ Equipment                                   Specification / Capacity
+                                                                                         agency
+
+
+
+ Multiscreen eye tracking system                                                         New Faculty
+                                             Smarteye pro eye tracking system
+                                                                                         Startup Grant
+                                                                                         (NFSG)
+
+                                                                                        DRDO
+Wearable Eye tracking glass                  VPS eye tracking glass system
+
+
+
+                                                                                        DRDO
+Wearable Eye tracking glass                  Pupil Neon eye tracking glass system
+
+
+
+Research Profile | Dr. Babji Srinivasan                                                        Page 13 of 45
+                                                                                            DRDO
+ITEM Tool Kit software for reliability      ITEM tool kit proprietary software
+analysis
+
+                                                                                          DOTS and PHN
+IoT lab with various hardware               IoT lab containing various micro controller
+                                            units, sensors, small 3D printers, Robots etc technologies
+                                            (worth more than Rs. 50,00,000/-)
+
+                                                                                            DOTS
+Single electrode and two electrode EEG      Neurosky and Muse
+system
+
+                                                                                            DAE
+Dhrushti AI – Indigenous eye tracking       Multi screen eye tracking system developed by
+system                                      Dr. Srinivasan group
+
+
+                                            Xsens Technology, MVN awinda, Nevada
+                                                                                            Centre of
+IMU based Motion tracking
+                                                                                            Excellence for
+                                                                                            Sports Science and
+                                                                                            Analytics (CESSA)
+
+                                                                                            CESSA
+                                            Delsys, Trigno Avanti Research System, USA,
+                                            FDA Approved
+ 16-Channel Wireless data acquisition for
+ measurement of Movement dynamics
+ (EMG and IMU system)
+
+                                            Bertec                                          CESSA
+Force Plates
+
+
+
+                                            Monarch                                         CESSA
+Ergometer (provides heart rate, peak
+speed, power, energy expended etc
+during cycling)
+
+                                            Statsport                                       CESSA
+Heart rate monitor
+
+
+
+                                            Nexa Xip , u-SLA, resin printer                 CESSA
+3D printer – SLA
+
+
+
+                                                                                            CESSA
+3D printer – FDM                            Elegoo Neptune 4 max, FDM printer, build
+                                            volume 420mm*420mm*400mm, open type
+
+
+
+A list of current and past students and their achievements is given in D.2.6 A brief description
+on his past, current and future research interests are given next.
+
+
+
+Research Profile | Dr. Babji Srinivasan                                                             Page 14 of 45
+     Past / Current Research Interests:
+  Currently, Dr. Srinivasan has been involved in developing science-based understanding of the
+  human’ strengths and weaknesses in the context of Human Cyber Physical Systems (HCPS). He
+  has also been recently venturing into understanding the physical aspects and performance of
+  athletes in various sports. His broad research areas include:
+
+ -     Behavioural Informatics
+ -     Monitoring and assessment of humans in Cyber Physical Systems
+ -     IoT & vision-based approaches for Sports Analytics and physical education
+ -     Cognitive Systems Engineering
+
+
+  Behavioural Informatics for operators in high-risk industries
+
+
+    Statistics show that about 70% of the accidents in process industries are caused by improper
+decisions taken by humans (termed human errors). Typically, human errors play a major role in
+accidents across various high-risk industries (such as aviation, process, nuclear and military). Some of
+the common reasons that are widely attributed to this include: (i) larger scale and complexity of
+modern industries, (ii) reduction in staffing levels as well as increase in the proportion of relatively
+inexperienced operators as older operators retire, and (iii) deployment of sophisticated automation
+and complex automation strategies without a concomitant increase in operations personnel’s cognitive
+ability. Therefore, there is a need to develop deeper understanding of human errors in process
+operations as well as strategies to prevent them.
+
+
+
+
+     Figure 4: Behavioral Informatics Platform for assessing the cognitive performance of humans in
+                                           high-risk industries
+
+
+ Research Profile | Dr. Babji Srinivasan                                                    Page 15 of 45
+As shown in Figure 4, Dr. Srinivasan’s group is involved in developing behavioral analytics platform
+to study the cognitive behaviour of humans in various high-risk cyber physical systems. Specifically,
+his group focusses on utilizing minimally invasive sensors (such as eye tracking systems, video and
+voice analytics, one/two dry electrode EEG systems) to obtain data that is subsequently used to
+develop various cognitive metrics (shown in Figure 4). Further, these metrics are then used to perform
+cognitive studies (shown in Figure 4) to understand the cognitive workload, training adequacy, HMI
+design, decision making and situation awareness of operators.
+
+Dr. Srinivasan’s group has been working in this area for past 11 years and graduated 5 PhD students in this
+research area. At IIT-Madras, Dr. Srinivasan has graduated two PhD students in this research area. One student
+who graduated received the prestigious KR award from IIT M for this research while the other student received
+the IR award at IIT M. He is currently guiding 1 PhD and 4 Masters students in this research area. At IIT M,
+Dr. Srinivasan’s research in this field has led to 11 Journal articles, 1 patent, 2 patents (disclosed to IITM, to be
+filed), 5 book chapter and 2 conference proceedings in the past 4 years. In the past 4 years, for conducting research
+in this area at IITM, Dr. Srinivasan (as a PI and Co-PI) has received grants worth Rs. 3,63,93,000/- from 6
+projects.
+
+Two recent studies conducted at IITM in this research area are described below.
+
+  Development of operator mental models using multi-scale data
+
+ Recent work carried out by PhD student at IIT Madras focused on developing mental models of
+operators working in high-risk industries. As shown in Figure 5, in a typical Human-automation
+environment, operators are expected to monitor the process for abnormalities, situational assessment
+to understand the current state of the system and plan/implement response to ensure smooth
+operation of the system. In order to perform these tasks, it is important for the operator to develop a
+correct mental model of the system.
+
+
+
+
+                      Figure 5: Human-technology collaboration environment in industries
+
+Dr. Srinivasan’s group has been working in this area for past 11 years and graduated 5 PhD students
+in this research area. At IIT-Madras, Dr. Srinivasan has graduated two PhD students in this research
+ Research Profile | Dr. Babji Srinivasan                                                                Page 16 of 45
+area. Recent work carried out by PhD student at IIT Madras focused on developing mental models of
+operators working in high-risk industries. As shown in Figure 5, in a typical Human-automation
+environment, operators are expected to monitor the process for abnormalities, situational assessment
+to understand the current state of the system and plan/implement response to ensure smooth
+operation of the system. In order to perform these tasks, it is important for the operator to develop a
+correct mental model of the system.
+
+Operators develop mental models during comprehensive training programs conducted using various
+modes: classroom training, simulator training and on-job training. Operators are also assessed for their
+performance during training. However, traditional approaches are subjective (based on expert
+opinion) and action based (based on response by the operator). They seldom consider the cognitive
+aspects of the operator. In this regard, we utilized the eye tracking system to understand the cognitive
+behavior of operator in high-risk industries. Dr. Srinivasan’s group along with his collaborator (Dr.
+Rajagopalan Srinivasan) has developed an indigenous eye tracking system that surpasses the
+capabilities of existing multi-screen state-of-the-art eye tracking system from Smarteye (housed at IIT
+Madras for comparative studies with DhrushtiAI).
+
+
+
+
+       Figure 6: Left: DhrushtiAI – Indigenous Multi-screen eye tracking system developed at IIT
+                   Madras. Patent number: 421055, Right: Basic eye tracking measures
+
+  In this regard, we utilized the eye tracking system to understand the cognitive behavior of operator
+  in high-risk industries. We have then utilized eye tracking measures to develop a training
+  evaluation strategy for operators using multiscale data.
+
+  Finally, an HMM model of the operator involving various cognitive states was developed. We
+  developed three important axioms using the developed HMM model and validated those using
+  experimental results. For instance, axiom one states that successful development of the correct
+  mental model would result in state transition probability that tends to zero for irrelevant areas of
+
+
+ Research Profile | Dr. Babji Srinivasan                                                    Page 17 of 45
+interest. Figure 8 shows the various cognitive states used in the HMM model along with
+experimental results.
+
+
+
+
+           Figure 7: Left: Training evaluation strategy, Right: Results from experimental trials
+
+
+
+
+        Figure 8: Left: HMM model with various states, Right: Results from experimental trials
+
+Human Digital Twin to enhance operator performance
+
+Human digital twin (HDT) can simulate a control room operator’s behavior, even during various
+abnormal situations. HDT can be used to generate a large database of human behavior during
+abnormalities which can then be used to spot and rectify flaws in novice operator’s mental models.
+Therefore, Dr. Srinivasan’s group developed an HDT using the ACT-R (Adaptive Control of
+Thought-Rational) cognitive architecture. It can mimic a human operator as they monitor the
+process and intervene during abnormal situations.
+
+Research Profile | Dr. Babji Srinivasan                                                       Page 18 of 45
+The HDT’s behavior during process abnormalities can be explained in two phases: Problem
+identification and Problem-solving. In the problem identification phase, the digital twin
+familiarizes itself with the abnormality in the process. It requires locating the source of disturbance
+and its deviation (high or low) by attending to the alarm panel and/or tags. The problem-
+identification phase has four goals and 13 production rules which are fired during process
+abnormalities (Figure 9). Once the digital twin familiarizes itself with the nature of the abnormality,
+it moves to the problem-solving phase (Figure 9). This phase can be described as a continuous cycle
+of Conceptualization, Experimentation, and Reflection. Each of these phases has its own
+production rules, as shown in Figure 9. The problem-solving phase is cognitively more complex
+than the problem-identification phase. A summary of the production rules used in various phases
+are give in Figure 9.
+
+
+
+
+                   Figure 9: Production rules in the human digital twin of process operator
+
+ In these simulations, we varied the reward and penalty parameters to provide feedback to the
+HDT. We validated the HDT using the eye gaze behavior of 10 human subjects who completed 110
+similar disturbance rejection tasks as that of the HDT. The results indicate that the HDT exhibits
+
+Research Profile | Dr. Babji Srinivasan                                                       Page 19 of 45
+  similar gaze behaviors as the human subjects (Figure 10), even when dealing with abnormal
+  situations. These indicate that the HDT’s cognitive capabilities are comparable to those of human
+  operators. As possible applications, the proposed HDT can be used to generate a large database of
+  human behavior during abnormalities which can then be used to spot and rectify flaws in novice
+  operator’s mental models.
+
+
+
+
+    Figure 10: Gaze transition analysis during diagnosis and execution phase (A) two tuple gaze
+   transition for human participants for successful trials (B) three tuple gaze transition for human
+     participants for successful trials (C) two tuple gaze transition for the human digital twin for
+    successful trials (D) three tuple gaze transition for the human digital twin for successful trials
+
+  Vision and IoT (Internet of Things) approaches for Sport Analytics & Physical Education
+
+After joining IIT M, Dr. Srinivasan’s group has started to focus on developing techniques to enhance
+the performance of athletes in various sports. His work is a part of the Centre of Excellence in Sports
+Science and Analytics (CESSA) initiative at IIT M. His research in this area has led to development of
+various sports tech products. Specifically, we have developed vision & IoT based sports tech products
+for boxing (combat sports), tennis, badminton and cricket.
+
+Currently, Dr. Srinivasan is guiding two PhD students and 2 Masters students in this research area. He is also
+mentoring 2 postdoctoral students. At IIT M, Dr. Srinivasan’s research in this field has led to 2 Patents (filed),
+2 patents disclosed to IITM (to be filed), 5 conference proceeding and 3 Journal articles under review. Apart from
+the funding support from centre, Dr. Srinivasan (as a PI and Co-PI) has received grants worth Rs. 68,33,000/-
+from 3 projects
+
+Tech intervention in sports, particularly in India, has not gained popularity especially at grass root
+level due to exorbitant cost. Further, even at elite level, certain tech products are not accessible due to
+the confidential nature (specifically for Olympic sports). For instance, iboxer system developed at
+Sheffield Hallam university in UK has supported several boxers who have won medals in olympics.
+However, access to this system is restricted and is not for sale. Similarly, products like Swingvision
+that help improve grass-root tennis players performance are not available in India and also well works
+well mostly with iPhone resulting in huge cost. Therefore, Dr. Srinivasan’s research group initially
+
+ Research Profile | Dr. Babji Srinivasan                                                             Page 20 of 45
+focused on developing affordable cost-effective solutions for elite (wherever appropriate) and
+grass-root players.
+
+Two of the recent works (resulted in sports tech product) in this field are described below.
+
+Smartboxer: System and method for analyzing the performance of boxers
+
+Smartboxer system is an advanced video-data analytics system for sports, specifically designed for
+automating the analysis of combat sports like boxing. This system leverages vision-based technology
+and context building principles to capture and analyze athlete movements using fixed cameras
+without requiring human intervention. By focusing on movement-pattern dynamics, the systems fills
+a significant gap in existing sports analytics, which traditionally emphasize majorly on tactical
+components such as punch analytics, and gears incorporating sensors to capture the force. Despite
+the advancements in computer vision, several limitations hinder the automated analysis of sports
+videos, especially in dynamic environments like boxing training sessions. These challenges include:
+    • Side Camera Angle: Most sports videos are captured using a plurality of cameras, often from
+       sideview positions. Unconventional angles, such as overhead views, present difficulties for
+       standard detection and tracking algorithms.
+    • Complex Backgrounds: The presence of crowds and other players can complicate the isolation
+       and tracking of individual athletes.
+    • Fast Movements and Occlusions: Combat sports involve rapid movements and frequent
+       occlusions, making continuous and accurate tracking challenging.
+    • Dynamic Object Counts: The number of visible objects can vary significantly, complicating the
+       task of maintaining consistent identities and trajectories.
+
+Smartboxer system addresses these challenges by introducing a vision-based system that automates
+the analysis of boxing training sessions using only one camera positioned at overhead views. The
+system operates without human intervention, providing several innovative contributions:
+    • Automated Analysis Pipeline: An end-to-end image processing pipeline that automates the
+       segmentation, detection, and tracking of athletes' movements in training sessions.
+    • Detailed Movement-Pattern Analytics: Extraction of valuable insights at both preliminary and
+       granular levels, showcasing the potential for application in longitudinal studies and strategic
+       analysis in training sessions and actual matches
+
+The hardware setup) in the SmartBoxer system consists of overhead-view acquisition device, interface
+unit and a desktop computer. The acquisition device captures the acquisition from overhead-view.
+The interface unit (wired/wireless) help to capture start and end of boxing matches concurrently
+without time delay or lag. The interface unit transmits the captured video data from the acquisition
+device to the desktop computer. The desktop computer helps to load the SmartBoxer application for
+user.
+
+The algorithm behind the SmartBoxer System’s bout segmentation and continuous detection and
+tracking is illustrated in Fig. 10 (SmartBoxer System Approach). The raw input video from the
+acquisition device is fed to SmartBoxer system for processing as shown in Fig. 3. For the segmentation
+stage, the input video is converted to frames. Individuals inside the ring are identified based using
+movement detection and hard threshold clustering techniques. Movement detection has been
+performed by utilizing frame subtraction, background subtraction and adaptive thresholding
+techniques. Background subtraction technique (mixture of Gaussian) K-NN is employed. Hard
+threshold clustering (k-means clustering) is employed to perform clustering. Once the individuals are
+ Research Profile | Dr. Babji Srinivasan                                                       Page 21 of 45
+clustered to form contours, we employ a contour selection criterion as a pre-processing stage to filter
+out only those contours which are our regions-of-interest. The contour selection criterion uses
+orientation and aspect ratio to filter out the repetitive and overlapping contours. Moreover, this
+contour selection criterion is used to split the anchor boxes when they are merged. Once automatic
+segmentation is performed. Bouding boxers are stored to to remap them in frames with 0/1/2
+detections. The bounding boxes are fed as input to the start-bout conditions and end-bout conditions.
+The start-bout conditions are cues that are extracted from the anchor boxes and if these cues fall within
+certain threshold, we assume that the bout has started. For instance, presence of three contours at the
+vicinity of three corners of the boxing ring for a certain duration (10 seconds) is a cue for start of the
+bout. After applying the cues, we would obtain the start time frame and end-time frame of a particular
+bout.
+
+
+
+
+ Figure 11: Left: Smartboxer algorithm, Right: Implementation in Inspire Institute of Sports, Ballari
+
+The start-time frame of the bout video is used as an indicator for initiating the contour descriptors
+from the succeeding frames till the end-time frame. In other words, the tracking gets initiated once
+the start event is determined and will continue till the end event is determined. The contour
+descriptors incorporate various features including color, contour size, aspect ratio, etc. Similarity
+matching techniques are employed to determine the closeness of the contours of a particular frame
+against succeeding frame. Similarity matching technique (cosine similarity), is employed to perform
+this operation. Once the closeness is determined, we employ ID allotment to fix an ID to each of the
+detected contours. As IDs are fixed to each of the contours throughout the video, determination of the
+referee and boxers is through context - the two contours whose distance lie within a certain pixel
+distance are the boxers, while the remaining contour whose distance from the two contours is greater
+than certain pixels is the referee. As the ID remains fixed throughout the video, the boxers contours
+corresponding IDs and the referee’s contours corresponding ID are noted. Moreover, we perform ID
+order remapping to reshuffle the contours based on the ID allotment. This step helps for proper ID
+allotment in successive frames. This process is repeated till the end of frames. As a result, we would
+obtain the ID information of each contour in each frame resulting in continuous detection and
+tracking. The ID information contains the positions (x-coordinate, y-coordinate, width and height) of
+each boxer with respect to every frame. We store the ID information and use them for calculating the
+metrics.
+
+     We calculate four metrics as illustrated in Fig. 12. (Analytics Measurement) that reflect the
+movement-pattern dynamics exhibited by boxers. They are as follows:
+
+
+
+Research Profile | Dr. Babji Srinivasan                                                       Page 22 of 45
+        •    Zone management is a histogram analytic that reflects the positions of each boxer with respect
+             to its N-strategic zones of interest (for example, 8 zones). The centroid information of each
+             boxer is calculated from the ID information. Using such centroid information, we map and
+             group their positional information against predefined zones. Accordingly, the count
+             information gets reflected as a histogram in zone management.
+
+        •    In the case of Hotspot, the centroid information of each boxer is used directly. Hotspot
+             resembles the footprints of each boxer’s position inside the ring.
+
+        •    Engagement-disengagement index is a metric that determines the level of engagement or dis-
+             engagement during the bout. Here, the Euclidean distance of boxer 1 and boxer 2 gets
+             measured. Also, the Euclidean distance of boxer 1 in current frame and previous frame is also
+             measured. Similarly, Euclidean distance of boxer 2 in current and previous frame gets
+             measured. Based on certain threshold and distance between both boxers, level of engagement
+             and disengagement is measured.
+        •    Directional tendency histogram is a histogram analytic used to reflect the number of instances
+             the boxer has moved ‘front’, ‘back’, ‘left’, ‘right’. Distance between the centroid of a boxer from
+             its previous frame is initially measured. Then, the angle is estimated using the inverse tangent
+             of the measure distance. Based on predefined angle ranges, we say whether a boxer has
+             moved towards a particular direction. Similarly, the direction histogram of the next boxer is
+             also measured.
+
+
+
+
+                                              Figure 12: Smartboxer metrics
+
+
+
+
+.
+    Research Profile | Dr. Babji Srinivasan                                                         Page 23 of 45
+ Performance assessment of players in racket sports using mobile camera
+
+ Manual analysis of sports videos is labor-intensive and time-consuming, especially for extended
+ training sessions in fast-paced games involving small inanimate objects. Using image processing
+ techniques can eliminate the need for complex neural network-based AI, reducing both costs and
+ processing time for effective insight extraction and long-term performance tracking. Further, the
+ trajectory of the ball or shuttle in sports, although provides valuable insights into the force, technique,
+ accuracy, and play patterns applied by athletes, can be very difficult to obtain from existing off the
+ shelf neural networks like YOLO or SAM (including recent version SAM 2). Specifically, data capture
+ using a single camera in mobile phone with limited resolution, constraints on the angle and lighting
+ conditions make the problem all the more challenging and difficult to solve using off the shelf
+ network. Therefore, we have developed an advanced video-data analytics system for sports,
+ specifically engineered to automate the analysis of sports involving the movement of inanimate small
+ objects (such as balls and rackets) central to the gameplay. This system leverages vision-based
+ technology to capture and analyze object trajectories using mobile phone cameras, eliminating the
+ need for manual intervention. By concentrating on the movement-pattern dynamics of objects, such
+ as the ball or shuttlecock in racquet sports, the developed method addresses a critical gap in existing
+ sports analytics.
+
+ The hardware setup of the system consists of a mobile phone camera, stable camera mount and ball
+ tracking application. The mobile phone camera captures the acquisition of the ball with respect to the
+ field of context. It helps to capture start to end of the match/training session concurrently without
+ time delay or lag. The ball tracking application installed on the mobile phone transmits the captured
+ video data from the acquisition device to the cloud, where the algorithm detects and tracks the shuttle.
+ The output video and analyzed metrics are then sent back to the application from the cloud. The
+ developed algorithm for ball tracking and player performance analytics comprises of: static
+ background extraction, gradient detection, morphological operations, intersection point detection,
+ extreme point detection and quadrilateral point detection. The algorithm for small object tracking
+ starts by initializing essential components such as video input handling, background subtraction for
+ motion detection, color filtering for isolating objects based on their hue, and contour detection for
+ identifying object boundaries. We also develop various metrics that can be used to improve the
+ performance of players.
+
+
+
+
+Figure 13: Small object tracking :(a) Shuttle detection and tracking in badminton court; (b) Cricket ball
+                            trajectory detection and tracking in cricket field
+
+  Research Profile | Dr. Babji Srinivasan                                                       Page 24 of 45
+ Current / Future Research Interests:
+
+
+For the next 5 to 10 years, Dr. Srinivasan is going to continue his current research as there are a lot
+of challenges still need to be addressed in the current research topics. Cognitive engineering team
+would work on establishing behavioral analytics platform incorporating multiple sensors and fusion
+approaches to understand various cognitive constructs of humans in different work environments.
+Further, we plan to develop several cost-effective eye tracking systems for deployment in
+transportation and other sectors. With regard to sports and physical education, my group and
+collaborators have conceived the idea of Eduswasth, a framework to quantify physical education
+along the lines of new education policy. My group will extensively work on creating this framework
+by developing various tech products.
+
+Specifically with regard to research in behavioral analytics, the group would like to focus on
+extending the indigenous eye tracking system capabilities to perform gaze analysis involving large
+scale displays. Further, would like to create analytics platform that fuses information from various
+sensors (cognitive, physiological and physical sensors) to understand the behavior of humans in
+various domains. In this regard, we have already started working with National Institute of Ocean
+Technology (NIOT) and Civil Aviation Research Organization (CARO) to setup test beds that can
+provide information about human operators using various sensors which can then enable conduct
+several studies. Also, we would like to perform automated AOI recognition for eye gaze data from
+wearable glasses. Unlike fixed eye tracking systems, glasses pose unique challenges in the sense
+
+Short term plan:
+
+My short term plan, specifically with regard to research in behavioral analytics are:
+
+      •    Extending extending the indigenous eye tracking system capabilities to perform gaze
+           analysis involving large scale displays
+
+      •    Perform automated AOI recognition for eye gaze data from wearable glasses. Unlike fixed
+           eye tracking systems, glasses pose unique challenges in the due to dynamic environments.
+
+With regard to extending the indigenous eye tracking system, currently we have developed a novel
+methodology that integrates 3D gaze data from an existing remote eye-tracking system with a 3D
+model of the environment. By employing the raycasting technique, this approach can accurately
+identifies 3D gaze points on objects within the environment. This approach can help track eye gaze
+of operators in an environment which has large screen displays (Figure 14) without the need of any
+additional hardware. We are in the process of validating the results in laboratory environment.
+Subsequently, this method will be validated in industrial settings.
+
+
+
+
+Research Profile | Dr. Babji Srinivasan                                                     Page 25 of 45
+ Fig. 14. The Simulated control room environment consists of a 72-inch large screen display (LSD)
+   with a nine-point calibration screen, a three-monitor setup with 22-inch screens, and a three-
+                                     camera remote eye tracker.
+
+ With regard to extending the indigenous eye tracking system, currently we have developed a novel
+methodology that integrates 3D gaze data from an existing remote eye-tracking system with a 3D
+model of the environment. By employing the raycasting technique, this approach can accurately
+identifies 3D gaze points on objects within the environment. This approach can help track eye gaze
+of operators in an environment which has large screen displays (Figure 14) without the need of any
+additional hardware. We are in the process of validating the results in laboratory environment.
+Subsequently, this method will be validated in industrial settings. Figure 15 shows the overall
+methodology developed to identify the gaze points in 3D eye tracking system using multicamera
+system.
+
+
+
+
+      Fig. 15. Flowchart demonstrating the proposed methodology: (a) Overall methodology for
+             obtaining 3D gaze points (b) Detailed steps of the photogrammetry technique
+
+
+
+Research Profile | Dr. Babji Srinivasan                                                 Page 26 of 45
+Most often, the environment of human operators will be dynamic (such as locopilots in trains, field
+operators in industries) and hence the user's field of view (FoV) are not static and cannot be
+predefined as in fixed eye trackers. Therefore, till date, Areas of Interest (AOIs) are to be provided
+manually. This is currently a pain point in commercial products as well. In order to overcome this
+challenge, we developed a Scale-Invariant-Feature-Transform (SIFT) based method to automate the
+gaze-Areas of interest (AOI) mapping. This approach needs to be tested for use in lab and industrial
+environments.
+
+
+
+
+  Fig. 16. Top Left: Eye tracking glasses, Automatic Tracking of Moving Coordinates of AOI. Top
+   Right: Reference feature extraction and annotation. Bottom: Linear transformation of reference
+                        AOI coordinates to sample frame from World video.
+
+
+In the area of sports analytics and physical education, we plan to extend the current capabilities of
+smartboxer system to have punch analytics. Also, we are currently in the process of extending the
+algorithms to MMA (Mixed Martial Arts). Our group is focused on developing and validating
+various metrics such as speed, small object (ball/shuttle) position, bounce point etc in consultation
+with various coaches.
+
+ Long term plan:
+
+In the field of HCPS, I would like to focus on developing behavioral analytics platform that
+combines information from various sensors (cognitive, physical and physiological) resulting in
+enhanced performance of the overall system. For instance, my group has submitted a proposal to
+National Institute of Ocean Technology (NIOT) to develop Integrated Behavioral informatics
+platform to enhance performance of crew members in submersible vehicle MATSYA 6000. Figure 17
+
+
+
+
+Research Profile | Dr. Babji Srinivasan                                                    Page 27 of 45
+    shows the overall behavioral analytics platform to be established at NIOT for various environments
+    (lab, physical twin and real word).
+
+
+
+
+           Fig. 17. Crew performance and HMI studies using Human Behavioural Informatics Platform
+
+    My group is also working with Civil Aviation Research Organization (CARO) to develop a similar
+    platform for Air traffic controllers. Apart from conducting behavioral studies using information from
+    various sources and multi-models, Dr. Srinivasan has also planned to develop various cost-effective
+    devices and algorithms that can accelerate in engineering the human performance in various
+    domains.
+
+    Eduswasth: A comprehensive framework to enhance Physical Education Ecosystem
+
+    With regard to sports and physical education (PE), my group will focus on Eduswasth, a
+    comprehensive framework to enhance PE ecosystem. According to a recent study in Lancet, 50% of
+    Indian adults do not meet the World Health Organization's recommended physical activity
+    guidelines. Some of the current challenges in physical education are:
+
+•      Lack of scientific and quantifiable methods to assess students' performance in PE classes or sports
+
+•      Lack of scientific approach for talent scouting (potential are overlooked)
+
+•      No standardized methods available to track and monitor the progress of students in sports
+
+
+
+
+    Research Profile | Dr. Babji Srinivasan                                                     Page 28 of 45
+In this regard, we plan to develop a system that can quantify PE using technology driven products.
+Figure 20 shows the various PE tests typically to be conducted as per New Education Policy (NEP) at
+various stages in school. We would like to introduce tech products at these stages to quantify PE with
+regard to oneself rather than comparing across students (as it may lead to erroneous results due to
+physical build etc of individuals). My group focuses on developing and deployment of various tech
+products to quantify these PE activities in schools.
+
+
+
+
+                                    Fig. 18. Physical Education tests at various stages in school
+
+
+  Details of Best Papers
+Dr. Srinivasan has published 67 journal articles till date with 24 journal articles after joining IIT M. He
+has also received 1 patent from IIT Madras and has filed for 2 more patents. All articles and patents are
+prepared with equal effort and deserve equal importance. A selection is made based on area of research
+and those that changed existing understanding in the literature. This selection is given below.
+
+Three articles are uploaded in the web portal.
+
+
+  No.
+                       Article Title                             Authors           Publication Details
+
+           Metrics for objectively assessing                                   Process Safety and
+                                             Shahab, M. A.,                    Environmental
+           operator training using eye gaze
+    1                                        Srinivasan, B*., &                Protection, 156, 508-520.
+           patterns
+                                             Srinivasan, R*.
+                                                                               (2021)
+                                                        *Corresponding author Impact Factor: 6.9
+                                                                              Citations: 16
+
+
+  This work is about developing metrics for assessing operator training using eye gaze patterns.
+  Typically, operators rely on their knowledge of cause-and-effect relationships during abnormal
+  situation management in industries Novice operators develop such process knowledge during
+  training. Hence, holistic assessment of operators’ training is essential to ensure process safety.
+
+
+
+ Research Profile | Dr. Babji Srinivasan                                                                 Page 29 of 45
+ Currently, during training, operators’ process understanding is evaluated using criteria such as
+ successful completion, task-based measures, and operator actions that ignore their cognitive
+ behavior. In this work, we propose an eye-tracking-based approach that uses the operator’s
+ attention allocation during different pre-specified training scenarios along with process data, alarm
+ information, and operator actions. Our approach is based on the precept that an operator would
+ focus their attention on those variables on the human-machine interface that they believe have a
+ direct causal relationship to the situation at hand. Also, expert operators seek time-based
+ information for proactive monitoring. Accordingly, to quantify the progress of a novice operator’s
+ learning, we developed two metrics — association metric and salience metric — using
+ correspondence analysis of operators' eye gaze. To evaluate the applicability of the metrics, we
+ conducted experiments with ten participants who performed 486 tasks. Statistical studies reveal
+ that the proposed metrics can quantify operators’ learning and thus can be used to objectively
+ evaluate training effectiveness.
+
+  Contribution:
+
+I am the primary PhD guide for the student author who was involved in this work. I have guided him all the
+way and elaborate discussion took place as this was an important contribution to the human performance
+engineering community. Although several frameworks that exist to assess training programs, almost all of
+them are subjective. This work is an early attempt to assess operator training performance using quantitative
+metrics. This work is in collaboration with Prof. Rajagopalan Srinivasan who is an expert in the area of process
+safety. While his contribution is primarily in safety related aspect, I contribute in the area of developing eye
+tracking metrics and data analysis. This work has already received good attention and hope it will continue to
+get cited by various research groups working in this area.
+
+
+
+  Sl.
+          Article Title                             Authors                  Publication Details
+  No.
+
+          Graph neural network-based
+                                      Madbhavi, R., Natarajan,               IEEE Transactions on
+          distribution system   state
+   2                                  B., & Srinivasan, B*                   Industrial
+          estimators.
+                                                                             Informatics, 19(12),
+                                             *Corresponding author           11630-11639. (2023)
+
+                                                                             Impact Factor: 11.7
+
+                                                                             Citations: 14
+
+         In this work, a novel computationally efficient state estimation algorithm without requiring
+         any prior knowledge about the system is developed using graph neural networks. While
+         current state-of-the-art techniques provide superior performance over conventional
+         approaches, they have poor scalability and require large computational times. These
+         limitations can be overcome by utilizing deep learning models such as deep neural networks
+         (DNNs). However, DNNs are prone to over-fitting and cannot incorporate structural
+         information of networks. Furthermore, current model-based approaches require detailed
+
+
+
+
+Research Profile | Dr. Babji Srinivasan                                                             Page 30 of 45
+         knowledge of network parameters that may be unavailable in large systems. Therefore, new
+         models with comparable performance are desired that either do not require network
+         parameters or that can work using partial knowledge of these parameters. Recently, graph
+         neural networks (GNNs) have become popular deep learning models that extend neural
+         models to graph structures and incorporate structural information of the networks through
+         graph structures. Therefore, in this work we proposed a GNN-based state estimators by
+         modeling the state estimation problem in distribution systems as node-level prediction
+         problems on their graph representations with state measurement matrices and tensors as
+         input features. Feature scaling and pseudo-measurement generation phases are introduced to
+         enhance their performance. These approaches are evaluated on the IEEE 33, 37-node systems,
+         and an unbalanced three-phase 559-node system. The proposed approach provide comparable
+         performance to sparsity-aware state estimators without requiring prior knowledge of the
+         network parameters.
+
+          Contribution:
+
+         I am the sole PhD guide for the student author who was involved in this work. I have guided him all
+         the way and elaborate discussion took place as this was an important contribution to the human
+         performance engineering community. Although there are several estimation algorithms, they have poor
+         scalability and require large computational times, especially when applied to cyber physical systems like
+         smart grid. In this work, we developed an efficient GNN based algorithm and performed simulation
+         studies using large networks. This work is in collaboration with Prof. Balasubramaniam Natarajan who
+         is an expert in the area of smart grids While his contribution is primarily in smart grid (simulation and
+         network selection), I contribute in the area of developing GNN models.
+
+          HMM-based models of control                                          Journal of Loss Prevention in the
+                                                                               Process Industries, 76, 104748.
+          room                 cognition Shahab, M. A., Iqbal, M.
+                       operator's
+                                                                               (2022).
+   3      during process abnormalities. 1. U., Srinivasan, B*., &
+          Formalism       and     model Srinivasan, R*                         Impact Factor: 3.6. Citations:
+                                           *Corresponding Author               15
+          identification
+
+ Operators’ mental models play a central role in safety-critical domains like process industries.
+ Accurate mental models, i.e., a correct understanding of the process and its causal linkages, are
+ prerequisites for safe operation. Mental models are often defined and explained in abstract terms
+ that make their interpretation subjective and prone to bias. In this work, we propose a Hidden
+ Markov Model (HMM) based formalism to characterize control room operators’ mental models
+ while handling abnormal situations. We showed that a suitable HMM representing the operator’s
+ mental model – including the states, state transition probabilities, and emission probability
+ distributions – can be identified experimentally using data of the operator’s control actions, eye
+ gaze, and process variable values. This HMM can be used for the quantitative assessment of
+ operators’ mental models as illustrated using various case studies. We discussed the potential
+ applications of the model in identifying various cognitive errors and human reliability assessment.
+
+
+
+
+Research Profile | Dr. Babji Srinivasan                                                               Page 31 of 45
+ Contribution:
+
+ I am the primary PhD guide for the two student authors who were involved in this work. I have guided
+ them all the way and elaborate discussion took place as this was an important contribution to the human
+ performance engineering community. Although several model frameworks exist, almost all of them are
+ qualitative. This work is an early attempt to develop quantitative mental models using HMM and eye
+ tracking. This work is in collaboration with Prof. Rajagopalan Srinivasan who is an expert in the area of
+ process safety. While his contribution is primarily in safety related aspect, I contribute in the area of
+ developing HMM models and data analysis. This work has already received good attention and hope it will
+ continue to get cited by various research groups working in this area.
+
+
+
+ Student names (for all publications with regard to details of best papers) are underlined while
+ my name is in bold letters.
+
+
+
+
+Research Profile | Dr. Babji Srinivasan                                                        Page 32 of 45
+ D.2.4                        Dr. Babji Srinivasan’s Publications
+
+
+Dr. Babji Srinivasan has published 1 book, 17 book chapters, 64 referred peer reviewed international
+journals (Scopus and Thomson Reuter indexed) and 34 conference publications. He also has 1 patent
+granted to his credit. His H—index is 23 and has a total citation count of 1491 as reported in Scopus
+(ID-36198763500). His ORCID is https://orcid.org/ 0000-0001-9048-8692.His Google Scholar H—
+index is 23 with 1856 citations (https://scholar.google.com/citations?user=VZg52LwAAAAJ&hl=en).
+
+In the last 3 year, Dr. Babji Srinivasan has published 16 international journal articles; 13
+international Scopus listed conferences from 2021. He is also granted a patent in 2022. Details of
+these publications are given at the end of the academic profile as Publication List (at the end of this
+document) and also uploaded as a separate excel file.
+
+
+
+ D.2.5                        Awards / Honors / Patents / Prizes
+
+
+ D.2.5.1: Awards and Honors
+
+
+ Awards/ Honors                    Details / Comments                                           Year
+
+Distinguished                      Madras Institute of Technology, Chennai.
+Alumnus Award
+                                                                                                2024
+
+
+
+                                  Guided recipient of the KR Award and IR Award at IIT
+                                  Madras, 2023.
+ KR Award & IR                                                                                  2023
+ Award
+
+                                   Young Faculty Recognition Award — IITM
+
+                                   The award is given to young faculty within 40 years for
+ YFRA — IITM                                                                                    2022
+                                   teaching and research work carried out in the institute.
+
+                                   This award is given to faculty group of IITM.
+
+                                  Department of Science and Technology, Government of
+ INSPIRE Faculty                  India,
+ Award                                                                                        2014-2019
+
+
+
+
+Research Profile | Dr. Babji Srinivasan                                                        Page 33 of 45
+ Best Section Paper               AIChE 2012 Conference, Pittsburgh, USA.
+                                                                                                 2012
+ Award –AIChE
+
+                                   A fellowship program at the University of Texas at Austin
+                                   that supports graduate students.
+
+ Harrington Graduate
+ Research Scholarship
+                                                                                                 2011
+
+
+
+D.2.5.2: Patent Applications
+
+ Invention Title                                       Details / Comments                        Year
+
+                                                       Patent Granted                          2022
+ Device and Method for multi-user eye-
+ tracking                                              Grant number; 421055
+
+                                                       Patent applied                          2024
+ System and method for user gait analysis
+                                                      Application Number: 202441084729
+
+
+
+                                                       Patent applied
+ A system and method for analyzing
+ performance of players in sports sessions             Application Number: 202441069990        2024
+
+
+
+                                                       Patent in progress
+ Method and apparatus for                                                                      2024
+ understanding the short term and long
+ term human behavior in transportation
+ application
+
+
+
+
+Research Profile | Dr. Babji Srinivasan                                                         Page 34 of 45
+ D.2.6                       Dr. Babji Srinivasan’s Research Guidance
+Mentoring Post-doctoral Researchers
+
+
+  Sl.    Scholar Name                     Research Area                           Status
+
+  No.
+
+   1     Dr. Anish Monsley                Development of Smartboxer system        2022 — 2024
+                                          for performance enhancement of
+                                          boxers
+
+   2    Dr. Haseena S                     Development of automated PPE            2023 – 2024
+                                          monitoring system
+
+   3    Dr. Anish Viswakarma Development of sports specific deep                  2023
+                                          network models
+
+   4    Dr. Md. Umair Iqbal               SONAR operator reliability analysis     2023-2024
+                                          using eye tracking system
+
+   5. Dr. Sivashankar S                   Development of compact form factor 2021 – 2022
+                                          IoT device along with platform
+
+
+
+Ph. D. Thesis Completed / Submitted
+
+
+  Sl.    Scholar Name                          Thesis Title                              Status
+
+  No.
+
+   1     Dr. Md. Aatif Shahab                     Doctoral thesis: Data-driven    Awarded in 2024
+                                               Cognitive Measures for Performance
+         Currently, Postdoctoral               Assessment of Industrial Operators
+         Research Scientist at                      Guide: Dr. Babji Srinivasan
+                                                                                         Graduated from IIT
+         Massachusetts Institute of
+                                                   Co-Guide: Prof. Rajagopalan           Madras
+         Technology (MIT)                                 Srinivasan
+
+
+
+
+Student Guidance | Dr. Babji Srinivasan                                                              Page 35 of 45
+Control room operators, often considered the nerve center of industrial operations, are stationed in
+front of panels. They sift through a deluge of data, making decisions that steer the larger process. To
+understand their cognitive dynamics, his work employed screen-based eye tracking. This allowed
+to delve deep into their attention patterns. Quantitative measures were developed using Fixation
+Transition Entropy (FTE), Correspondence Analysis (CA), and Hidden Markov Model (HMM) to
+objectively evaluate operator performance. The FTE provides quantitative information about the
+operator’s eye gaze transitions on the Human-Machine Interface (HMI). Metrics developed using
+Correspondence Analysis (CA) – association and salience metrics – went a step further, pinpointing
+the specific process variables that captivated their attention, especially during process abnormalities.
+With the intent of understanding the underlying cognitive frameworks opera tors rely on, the
+Hidden Markov Model (HMM) provided a mathematical blueprint of their evolving thought
+processes during operations. Two axioms of learning are derived from the proposed HMM-based
+mental models. These axioms help evaluate operator training in terms of understanding causal
+relationships and proactive monitoring strategies.
+
+His work has resulted in 6 journal articles and 3 conference proceedings. He received the Institute
+research award for the year 2023.
+
+
+
+   2     Dr. Rahul Madbhavi               Doctoral Thesis : Advanced           Awarded in 2024
+                                          estimation strategies for sparsely
+         Currently, Postdoctoral          observed cyber physical systems
+         Research Scientist at
+                                          Guide: Dr. Babji Srinivasan          Graduated from IIT
+         Kansas State University
+                                                                               Madras
+         (KSU)                            Co-Guide: None
+
+
+
+
+ Modernizing traditional systems (such as power, water, and gas distribution systems) with
+ sensing, computation, control, and communication infrastructure has led to the development of
+ smart systems. This modernization has been motivated by the need for improved reliability,
+ resiliency, operational efficiency, and safety. However, various challenges, such as limited
+ measurements, low observability, and bidirectional power flow due to renewables, introduce
+ challenges in the control and operation of these systems. To ensure the safe operation of
+ distribution systems, grid operators require knowledge of the system states obtained using state
+ estimators to take corrective actions. However, the low-observability conditions result in the poor
+ performance of current state-of-the-art techniques. In his research, Madbhavi has developed novel
+ state estimators that utilize spatiotemporal correlations, network topology, and power flow
+ constraints to improve state estimation performance under low-observability conditions. He also
+ has tackled problems such as topology identification, meter placement, and error analysis to aid
+ the developed state estimators.
+
+
+
+
+Student Guidance | Dr. Babji Srinivasan                                                      Page 36 of 45
+His work has resulted in 4 journal articles and 4 conference proceedings. He was also involved in
+development of indigenous eye tracking system DhrushtiAI at IIT M for monitoring humans in HCPS. He
+has received the prestigious KR award from IIT M in the year 2023.
+
+   3     Dr. Md. Umair Iqbal              Doctoral thesis: Cognitive Workload Awarded in 2023
+                                          Analysis of Control Room Operators
+         Currently, Postdoctoral          using Electroencephalography (EEG)
+         Research Scientist at                     and Eye-Tracking
+                                                                              Graduated from IIT
+         University of Wisconsin               Guide: Dr. Babji Srinivasan
+                                                                              Gandhinagar
+         Madison                              Co-Guide: Prof. Rajagopalan
+                                                       Srinivasan
+
+
+ Traditional methods of operator assessment often ignore cognitive aspects of operators'
+ performance. Evaluation is carried out based on metrics such as the number of errors committed
+ during a task, reaction time, number of successes and failures, and expert judgments (Lees, 2001).
+ Such metrics fail to unravel the underlying reasons for shortcomings in operator performance;
+ factors such as cognitive workload, the correctness of mental models, and the impact of HMI
+ design on performance are overlooked. With advances in sensor technology, it is now possible to
+ acquire various physiological data that can provide critical insights into an operator's cognitive
+ performance. The potential of EEG and eye-tracking in providing critical insights into cognitive
+ aspects of human performance (such as thought process) has been demonstrated in several
+ domains (Srinivasan et al., 2018). In this research, Umair demonstrates the potential of eye-tracking
+ and EEG in assessing the cognitive workload of control room operators’ performance. He assessed
+ the benefits of the fusion of eye-tracking and EEG-based metrics in assessing the cognitive
+ workload of operators and performance. Some aspects of performance may not be sensitive to the
+ metrics obtained from one sensor, while the other sensor-based metrics can capture the same.
+ Results indicate that the fusion of metrics results in a marked improvement in assessing the
+ cognitive workload of control room operators compared to using features from EEG or eye
+ tracking alone.
+
+
+
+ During his tenure as a PhD student, he has authored 12 journal articles and 4 conference
+ proceedings.
+
+   4     Dr. Parag Patil                  Doctoral thesis: Fouling monitoring Awarded in 2023
+                                           and Foulant identification in Heat
+         Currently, Project                 Exchangers and Heat Exchanger
+         Engineer, Hexxcell Ltd,                       Networks
+                                                                              Graduated from IIT
+         UK                               Guide: Prof. Rajagopalan Srinivasan
+                                                                              Gandhinagar
+                                             Co-Guide: Dr. Babji Srinivasan
+
+
+
+
+Student Guidance | Dr. Babji Srinivasan                                                     Page 37 of 45
+ Heat exchangers are widely used in process industries. As operational time progresses, unwanted
+ material in the inlet streams (foulants) starts depositing in the heat exchangers (fouling). Since the
+ thermal conductivity of foulant is less than heat exchanger's material, the deposition reduces
+ overall heat transfer rate. Also, it reduces cross-sectional area for the fluids to pass through heat
+ exchangers, which increases the pressure drop. Thus, fouling affects the thermal and hydraulic
+ performance of heat exchangers. Further, in the case of HENs, it is observed that inlet temperatures
+ in downstream heat exchangers tend to vary due to fouling in upstream heat exchangers. As a
+ result, conventional approach based on overall heat transfer rate fails to indicate correct degree of
+ fouling. Hence, his work extended xTH monitoring charts for the HENs. Since the method
+ considers changing inlet conditions, it can accurately estimate the degree of fouling. We proposed
+ two charts for performance monitoring of the HENs: 'Network thermal performance monitoring
+ chart' for thermal performance and 'Network hydraulic performance monitoring chart' for
+ hydraulic performance. The proposed monitoring charts can be used for the HENs, with and
+ without temperature controllers. Overall, the proposed fouling monitoring and foulant
+ identification approaches can identify heat exchangers with excessive fouling and foulants, which
+ would help choose an accurate cleaning method. Such an approach can help shift small and
+ medium-scale industries from regular mechanical cleaning to condition-based cleaning, saving
+ cleaning time and associated costs.
+
+ His work has resulted in 3 journal articles and 3 conference proceedings.
+
+   5     Dr. Parag Patil                   Doctoral thesis: Estimation and     Awarded in 2022
+                                          Control Strategies for Smart Water
+         Currently, Data Scientist,        Grids: A Cyber-Physical Systems
+         Gyan Data Private                            Approach
+                                                                               Graduated from IIT
+         Limited, India                       Guide: Dr. Nitin Padhiyar
+                                                                               Gandhinagar
+                                           Co-Guide: Dr. Babji Srinivasan
+
+
+
+ The infrastructure of water distribution systems is of “vital importance” as they accommodate the
+ water supply needs of the society. A water distribution network (WDN) is designed with the
+ primary objective to supply the required quantity of water to a population at an adequate pressure.
+ Disruptions in water networks degrade its performance in terms of pressure losses and/or reduced
+ supply. This leads to the wastage of water and energy, driving the system to a non-optimal state.
+ The term Smart Water Grid has become popular in the water domain, which takes a cyber-physical
+ systems (CPS) approach. CPS, a newer concept, involves integrating the digital and physical
+ systems for intelligent monitoring and decision making using data. The first step to achieving the
+ resilient cyber-physical design of WDNs is the detection of abnormal situations. Hence, metrics
+ that provide an insight into the WDN’s performance at a nodal-level was developed. His study
+ focused on physical failures caused due to disruptions such as pipe bursts and operational failures
+ such as excess demand in WDN.
+
+ His work has resulted in 4 journal articles and 2 conference proceedings.
+
+
+
+Student Guidance | Dr. Babji Srinivasan                                                      Page 38 of 45
+   6     Dr. Punit Bhavsar                     Doctoral thesis: Cognitive      Awarded in 2019
+                                               engineering approaches to
+         Currently, Assistant             understand the cognitive behavior of
+         Professor in VNIT,               control room operators during plant
+                                                     abnormalities             Graduated from IIT
+         Nagpur
+                                                                               Gandhingar
+                                              Guide: Dr. Babji Srinivasan
+
+                                             Co-Guide: Prof. Rajagopalan
+                                                    Srinivasan
+
+
+
+ Process industries continue to suffer from accidents despite significant regulatory intervention and
+ major developments in process control, monitoring and supervision technologies over the last four
+ decades. Human error is widely agreed to be the major contributor to most accidents today. The
+ most common approach in practice today to tackle human error is to consider human failure
+ during process hazard analysis. The role of humans in the process and the expected types of
+ human failures are taken into account qualitatively in checklist analysis, HAZOP studies, etc.
+ These consider human error as the initiating event of incidents, one that has a given likelihood of
+ occurrence, similar to the way that a piece of hardware is expected to fail at some frequency. Recent
+ advancements such as eye tracking, EEG (Electroencephalography), fNIR imaging (functional
+ Near Infrared) and GSR (Galvanic Skin Response) act as a valuable tool to understand the cognitive
+ behavior of humans. His thesis focused on developing measures and methods from eye tracking
+ which can be used in near real time fashion to analyze cognitive behavior of control room operators
+ during abnormal conditions.
+
+ His work has resulted in 4 journal articles and 2 conference proceedings.
+
+   7     Dr. Laya Das                       Doctoral thesis: Assessing the    Awarded in 2018
+                                            Performance of Estimation and
+         Currently, Staff of               Control: from Data to Knowledge
+         Professorship for                    Guide: Dr. Babji Srinivasan     Graduated from IIT
+         Reliability and Risk
+                                                   Co-Guide: None             Gandhingar
+         Engineering, ETH Zurich,
+         Switzerland
+
+
+
+ Estimation and control constitute tasks of significant importance to industrial processes. This work
+ addresses the task of assessing the performance of estimation and control algorithms in the
+ presence of modeling uncertainties. The main theme of his work revolves around exploiting the
+ relation between predictability of the errors made by a given algorithm and the performance of
+ the algorithm. The predictability of individual estimation/control errors are used to quantify the
+ performance of an individual variable with respect to its estimation/control. Hurst exponent is
+ used to quantify the predictability of errors. With deteriorating performance, the predictability of
+ individual errors are observed to increase as suggested by the Hurst exponents. Modern systems
+ predominantly being large scale multivariate systems, it is desirable to have single index that can
+
+Student Guidance | Dr. Babji Srinivasan                                                     Page 39 of 45
+ quantify the performance of the overall system. The Hurst exponent however can only quantify
+ the performance with respect to a single variable. The Mahalanobis distance, which is a single
+ measure quantifying the degree of dissimilarity between a data point and a predefined mean and
+ covariance structure is used to address the multivariate performance assessment challenge. This
+ allowed extending the Hurst exponent to multivariate systems, while providing a single index of
+ performance.
+
+ During his tenure as a PhD student, he has authored 10 journal articles and 4 conference
+ proceedings.
+
+   8     Dr. Pardeep Kumar                          Doctoral thesis: Modeling and       Awarded in 2019
+                                                  Optimization Techniques for Efficient
+         Currently, Senior Project                     Lithography Simulation
+         Engineer, ST electronics,                    Guide: Prof. Nihar Mohapatra       Graduated from IIT
+         India.
+                                                     Co-Guide: Dr. Babji Srinivasan      Gandhingar
+
+
+
+ This work presented new methods and models in optical lithography to improve the efficiency of
+ full-chip level lithography simulation used for mask design in optical projection printing. For mask
+ design, Optical Proximity Correction (OPC) has become an integral part, specifically for sub-
+ wavelength optical lithography to improve pattern fidelity. The success of lithography simulation
+ to perform the OPC on an entire chip relies heavily on the performance of lithography process
+ models and the optimization algorithms. As feature sizes scale into the nanometer dimension, the
+ reduction of computational time for full-chip lithography simulation along with the incorporation
+ of new process effects into lithography models to improve the accuracy is still an open problem
+ for lithography industry. Any small enhancement in the performance of process models and
+ optimization algorithms can result in a valuable improvement in the OPC results and hence
+ increase the yield. This research work focused on the incorporation of new methods and models
+ for optical simulation, sample plan selection, resist simulation, and OPC simulation.
+
+ His work has resulted in 4 journal articles and 4 conference proceedings.
+
+
+
+
+Doctoral Scholars (PhD/DPhD) (Ongoing)
+
+
+  Sl.    Scholar Name                     Co-guide (if any)             Research Topic       Status Quo
+
+ No.
+
+                                          Guide: Dr. Babji Srinivasan   Development of
+                                                                      cost effective
+   1     V. Thasnimol                     Co-Guide: Prof. Rajagopalan                        Ongoing. We have
+                                                                      compact eye
+                                                 Srinivasan                                  already submitted
+                                                                      tracking devices
+                                                                                             a Patent
+                                                                        for use in           disclosure based
+                                                                                             on her work. She
+Student Guidance | Dr. Babji Srinivasan                                                              Page 40 of 45
+                                                                        transportation         has won a best
+                                                                        system                 paper award in
+                                                                                               IEEE Space
+                                                                                               conference.
+
+                                          Guide: Dr. Babji Srinivasan   Development of
+   2     A.S. Karthikeyan                                                                      Ongoing. Based
+                                                                        smart boxing system
+                                                                                               on his work a
+                                          Co-Guide: Dr. Ravi Hegde
+                                                                      for efficient training   patent is filed and
+                                          Rajagopalan Srinivasan, IIT
+                                                                                               one patent is
+                                                Gandhinagar
+                                                                                               disclosed to IITM.
+                                                                                               He has already
+                                                                                               authored 2
+                                                                                               conference
+                                                                                               proceedings.
+
+                                          Guide: Dr. Babji Srinivasan   IoT based analytics
+   3     M. Saravanan                                                                          Ongoing. He has
+                                                                        for enhancing the
+                                                                                               already published
+                                                                        performance of         3 conference
+                                                                        athletes               proceedings.
+
+
+Master of Science (M S) Students (completed) at IIT Madras
+
+
+   Sl.      Scholar Name           Co-Guide (if any)           Year of    Research Topic
+                                                               Graduation
+   No.
+
+    1       Karthikeyan S                 Guide: Dr. Babji       2024     Technological breakthroughs and
+                                            Srinivasan                    market adoption strategies of smart
+                                                                          insoles for diabetic foot neuropathy
+                                      Co-Guide: Prof.
+                                  Rajagopalan Srinivasan
+
+    2        Sriram A                     Guide: Dr. Babji       2024     Foundational model for fault
+                                            Srinivasan                    diagnosis of electrical motors
+
+
+
+
+Master of Science (MS) Scholar (Ongoing) at IIT Madras
+
+
+  Sl.    Scholar Name                     Co-guide (if any)     Research Topic
+
+  No.
+
+   1     Rohit S                            Guide: Dr. Babji    Towards enhancing operator performance
+                                              Srinivasan        integrating eye tracking and XAI technologies
+
+Student Guidance | Dr. Babji Srinivasan                                                                Page 41 of 45
+                                          Co-Guide: Prof.
+                                           Rajagopalan
+                                            Srinivasan
+
+   2     Bachupally Akhil                 Guide: Dr. Babji     Smart trainer: An AI powered IoT weight
+                                            Srinivasan         training module to enhance the performance of
+                                                               athletes
+
+
+   3     G. Naveen                        Guide: Dr. Babji     Large language model for healthcare
+                                            Srinivasan
+
+
+
+   4     Haider Altaf                     Guide: Dr. Babji     Understanding human cognition through
+                                            Srinivasan         multimodal data: Insights from eye tracking and
+                                                               voice analysis
+                                          Co-Guide: Prof.
+                                           Rajagopalan
+                                            Srinivasan
+
+Master of Technology (M Tech) Students
+
+          Sl.     Scholar Name              Institution      Year of      Research Topic
+                                                             Graduation
+         No.
+
+                                                                          EEG based emotion classification
+           1      Mayank Hitendra               IIT M           2023
+                  Pariaker
+
+                                                                          Olympic weightlifters’ performance
+           2      R. Pragathi                   IIT M           2023
+                                                                          assessment module using computer
+                                                                          vision
+
+           3      Ankit Tiwari                  IIT M           2022      Data imputation technique for
+                                                                          physiological and health measurement
+
+                                                                          Optimization of Time-based water
+           6      A. Nema                       IIT M           2020
+                                                                          recycling structure for a Textile Dyeing
+                                                                          Batch Plant
+
+                                                                          Robust Non-Intrusive Appliance
+           7      N. Patel                     IIT GN           2019
+                                                                          Consumption Identification Using
+                                                                          Multi-Scale Pattern Recognition
+
+
+
+
+Student Guidance | Dr. Babji Srinivasan                                                                Page 42 of 45
+                                                          Improvement of Energy Efficiency of
+           8      Jaideep Pal             IIT GN   2018
+                                                          Dairy Operations: Case study in
+                                                          Amul Dairy
+
+                                                          Agent based modeling of Indian
+           9      Sohini Dhar             IIT GN   2018
+                                                          residential grid
+
+                                                          Modeling and monitoring of biphasic
+          10      Saikat Sen              IIT GN   2018
+                                                          and triphasic anaerobic digesters
+
+          11      Proteek                 IIT GN   2018   Control loop performance assessment
+                  Chaudhary                               of nonlinear control loops
+
+          12      Sai. M.                 IIT GN   2018   Fault diagnosis of Electrical Machines
+                                                          used in Armored Battle tank
+
+          13      Amit Joshi              IIT GN   2018   Adaptive compression and estimation
+                                                          strategies for monitoring residential
+                                                          grids
+
+          14     Jay Sompura              IIT GN   2017   Alarm management system for
+                                                          Combine-Cycle gas turbine plant
+
+          15                              IIT GN   2017   Intelligent Power Management System
+                 Luxmi                                    with Fault Detection Capabilities for
+                                                          Armored Fighting Vehicles
+
+          16                              IIT GN   2016   Design of an anaerobic digester for
+                 Reshma Arable                            Hydrogen production
+
+          17                              IIT GN   2016   Performance assessment of nonlinear
+                 Gaurav Kumar                             state estimation algorithms
+
+          18     Deepika Rani             IIT GN   2016   State estimation approaches for fault
+                                                          diagnosis in anaerobic digesters:
+                                                          Application to Wastewater treatment
+                                                          plant in Amul Dairy
+
+          19     Sarojini Tiwari          IIT GN   2015   Modeling and optimization studies in
+                                                          Amul Dairy Industry
+
+          20     Sreejith. R              IIT GN   2014   Control of DSTATCOM using model
+                                                          based controllers
+
+
+
+
+Student Guidance | Dr. Babji Srinivasan                                                Page 43 of 45
+          21      Hrithwick               IIT GN   2014   Control strategies for cell lysis in
+                  Banerjee                                microfluidic devices
+
+          22      Chandresh               IIT GN   2014   Eye tracking approaches to understand
+                                                          the behavior of control room operators
+
+          23      Laya Das                IIT GN   2014   Performance Monitoring and diagnosis
+                                                          of state estimation approaches
+
+          24     Chittaranjan Behera      IIT GN   2014   Control & estimation approaches for
+                                                          development
+
+                                                          of efficient Biological Nitrogen
+                                                          Removal Process
+
+
+
+
+Student Guidance | Dr. Babji Srinivasan                                                   Page 44 of 45
+ D.2.7                        Dr. Babji Srinivasan’s Projects and Consultancy
+
+ D.2.7: Sponsored Research Projects:
+Dr. Babji has been involved in sponsored projects costed around 1698 lakh rupees along
+with a CSR project from FedEx worth 3813 lakh rupees.
+
+
+
+ Sl.      Project Title / Details                            Sponsoring Agency         Amount (INR) /
+                                                                                            Status
+ No.
+
+          Creating frameworks towards Carbon Net Zero
+          in logistics and supply chain                          FedEX Lab             Rs. 38,13,76,725
+   1
+          Institute: IIT M                                       CSR project
+
+                                                             Duration – 5 years
+
+        PI of one of the four verticals in the project: In this CSR project, Dr. Babji Srinivasan is the
+        PI of one of four the vertical which focusses on human wellness. Prof. Rajagopalan
+        Srinivasan is the Co-PI for this vertical.
+        Responsibility: The sub project titled “Holistic human-machine collaboration with
+        biomedical-cognitive measures in logistics and supply chain services” focuses on developing
+        cognitive measures for workers in warehouses and delivery partners. The proposed work
+        would develop science, technology, and advanced methods to enhance human-technology
+        partnership in warehouse management. Specifically,
+         Worker Health Management:
+                -Monitor signs of physical fatigue related effects using bio-signal measurements
+                -Estimate the cognitive workload, Vigilance level and mental fatigue using eye
+             gaze
+        Worker Training:
+                 -Synchronise data from the process, automation system and Human activities
+                 -Notify with visual/audio alarms and assistance to rectify the shortcomings.
+                 -Create new policies/ training methods to prepare the workers better for the task
+        Human-Machine Teaming:
+                 -Develop algorithms for COBOTS that can resolve human-human and human-
+                 machine conflicts of actions.
+                 - Switch task/work between humans as well as between humans and machines
+                 based on situation awareness of humans and the significance of task/work.
+
+
+
+
+Projects & Consultancy Profile | Dr. Babji Srinivasan                                           Page 45 of 45
+          Co-PI: Explainable AI(XAI) based Machine                 CVRDE, DRDO
+          Learning (ML) Approaches for Automatic                                            72,74,119
+   2                                                              Duration – 2 years
+          Target Recognition (ATR) in Main Battle
+          Tanks
+
+          Institute: IIT M
+
+          PI: Prof. Rajagopalan Srinivasan, Co-PI: Dr Babji Srinivasan
+          Responsibility: The project is focused on developing XAI algorithms using eye tracking for
+          Automatic target recognition. The scope of the proposed work includes:
+          1. Generate synthetic images for ATR based on few video recordings obtained from
+          CVRDE
+          2. Setting up customized gunner testbed with eye tracking facility3. Conduct experiments to
+          track the eye gaze of experts during target identification tasks
+          4. Identify eye tracking measures that can provide information about the importance of
+          various portions in the sequence of images for ATR
+          5. Develop machine learning algorithms for ATR
+          6. Develop explainable AI approaches for ATR algorithms developed by IIT Madras
+          7. Develop explainable AI approaches (such as LIME, DeepLift, Skater, SHAP) for CNN
+          based ATR algorithm developed by CVRDE so that the developed ATR can not only classify
+          the image for target identification but also provide reasons (such as nature of
+          the turret etc) for its decision.
+
+
+
+          Smart Trainer: An AI powered IoT weight             Sports Authority of
+          training module to enhance the                      India.
+          performance of athletics under the Scheme
+                                                              Duration – 2 years
+          of Human Resources Development in
+   3                                                                                        20,26,000
+          Sports (HRDS)
+
+          Institute: IIT M
+
+         PI: Dr Babji Srinivasan
+         Responsibility: This project focuses on developing an AI powered weight training module
+         using vision and IoT systems. Specifically, we have used RGBD cameras to track the motion
+         of weight trainers during their sessions. The major deliverables of this project are:
+               •    Novel computation techniques for finding joint angles, centre of gravity, velocity,
+                    weights’ trajectory, range of motion, one-repetition maximum (1RM) and repetition
+                    volume.
+               •    Development of IoT and CV based software for athletic performance improvement
+                    We are in the process of developing various
+
+
+
+
+Projects & Consultancy Profile | Dr. Babji Srinivasan                                            Page 46 of 45
+          PI: Development of Physics Informed Machine
+          Learning Models for the Prediction of Fatigue in
+          Calf Muscles                                            SERB, India
+   4      Institute: IIT M                                     Duration – 3 years      18,41,400 (IIT M
+                                                                                           portion)
+
+                                                                                        18,41,400 (NIT
+                                                                                       Trichy, Portion)
+
+          PI: Dr Babji Srinivasan, Co-PI: Dr. Karthick S, Assistant Professor, NIT Trichy
+
+         Responsibility: This work focuses on development of various machine learning models to
+         identify fatigue in calf muscles using multiple sensors. Finally, we would like to have cost-
+         effective IMU sensors as a surrogate for identifying/provide indication of fatigue. While data
+         analysis and model development will happen at IITM, data generation using physical
+         models will be performed at NIT Trichy.
+
+
+          Centre of Excellence in Sports Science and                 MOE
+          Analytics
+   5                                                           Duration – 5 years        14,00,00,000
+          Institute: IIT M
+
+          PI: Prof. Mahesh Panchagnula Co-PI: Dr Babji Srinivasan, Prof. Arun K. Thittai, Prof.
+          Nandan Sudarshan, Prof. Rajagopalan Srinivasan (from EE department) and Dr. Manish
+          Anand
+
+          Responsibility: As a Co-PI of this centre, Dr. Srinivasan has developed multiple IoT and
+          vision based products which include: Smartboxer, PusthigAI (smart exercise trainer) and
+          vision based system for racket sports to track the player and small objects. In this regard, he
+          has already filed two patents and disclosed two more to IIT Madras.
+
+
+
+          PI: Explainable Transfer learning for Condition      Viking Analytics,
+          Monitoring of Electrical Machines
+                                                                    Sweden
+          Institute: IIT M                                                                  43,00,000
+   6                                                           Duration – 3 years
+
+
+         PI: Dr Babji Srinivasan
+
+
+         Responsibility: This project focusses on developing condition monitoring techniques for
+         electrical machines using semi-supervised approaches while synthetic generating data using
+         a combination of simulations and generative AI. Also, we are developing foundation models
+         to perform condition monitoring for a class of commonly used electrical machines.
+
+
+
+
+Projects & Consultancy Profile | Dr. Babji Srinivasan                                           Page 47 of 45
+         A framework for data label propagation in            Viking Analytics,
+        industrial settings using active learning                  Sweden                13,92,000
+   7    approaches
+                                                              Duration – 1 year
+          Institute: IIT M
+
+
+
+          PI: Dr Babji Srinivasan
+
+          Responsibility: This project involved development of active learning approaches for data
+          label propagation in industrial settings. Specifically we focused on using active learning
+          approaches to reduce the labelling time taken by experts for condition monitoring of
+          machines. The labelled data set from this work is subsequently used for development of
+          foundation models for conditioning monitoring of electrical machines.
+
+          .
+
+                                                                 DART lab
+
+          Development of a VR-based Testbed and an            Duration – 1 year          6,32,500
+
+   8      Experimental Protocol to Understand the
+          Behavior of Human-Machine Teams in High-
+          risk Industries
+
+          Institute: IIT M
+
+          PI: Dr Babji Srinivasan, Co-PI: Prof. Rajagopalan Srinivasan
+
+          Responsibility: This is an internal project supported by DART lab at IIT Madras. The
+          objective of the project is to develop a VR based testbed for understanding the Human-
+          Machine teams in high risk industries.
+
+
+
+   9    Indian Dataset for Automatic Facial Emotion              DART lab
+        Recognition. Institute: IITM
+                                                              Duration – 1 year          5,30,000
+
+
+
+          PI: Dr Babji Srinivasan, Co-PI: Prof. Rajagopalan Srinivasan
+
+         Responsibility: This is an internal project supported by DART lab at IIT Madras. The
+         objective of the project is to develop a dataset for automatic facial emotion recognition
+         algorithms. Specifically, existing emotion recognition algorithms fail to capture the emotions
+         of Indians (as the dataset available is specifically for Western people). Hence, we have taken
+         this project.
+
+
+
+
+Projects & Consultancy Profile | Dr. Babji Srinivasan                                        Page 48 of 45
+  10      AI based Smart PPE Monitoring in                    Pfizer India Pvt Ltd
+          Research Laboratories
+                                                               Duration – 1 year          44,00,000
+          Institute: IITM
+
+          PI: Prof. Rajagopalan Srinivasan; Co-PI: Dr. Babji Srinivasan
+
+         Responsibility: This is a project funded by Pfizer India Ltd to develop a smart PPE
+         monitoring tool for their research laboratories. This project involves deployment of AI
+         models in edge camera to reduce data transfer and cloud usage. Multiple cameras
+         (depending on the lab setting) were used to identify the PPEs and the results from multiple
+         cameras are finally collated to provide the PPE monitoring results. We also developed the
+         front-end and back-end for this system.
+
+
+
+  11 Evaluating and Enhancing the Overall                       DRDO (NPOL)              1,32,48,000
+     Reliability of a Submarine Sonar System using
+     RBD, FMECA and Eye-tracking                              Duration – 2 years
+
+        Institute: IIT M
+
+          PI: Prof. Rajagopalan Srinivasan; Co-PI: Dr. Babji Srinivasan
+
+          Responsibility: This is a project funded by DRDO and we worked with NPOL to perform
+          reliability analysis of various SONAR subsystems. Also, as a part of this project, we
+          established the feasibility of eye tracking studies to perform cognitive workload, HMI and
+          reliability analysis of SONAR operators. The phase II of this project is also now approved
+          and we are awaiting funds to start the phase II of this project which focuses on utilizing eye
+          tracking systems along with aural analytics for enhancing the performance of SONAR
+          operators.
+
+  12      PI: Smart Boxer: An Integrated Cost-                Inspire Institute of        29,66,102
+          Effective IoT and Vision-based System to              Sports Science
+          Advance Boxing Training and Fight                   Duration – 2 years
+          Analytics Institute: IIT M
+
+
+          PI: Dr. Babji Srinivasan; Co-PI: Dr. Ravi Hegde, IIT GN
+
+         Responsibility: This is a project funded by Inspire Institute of Sports Science (IIS) along with
+         funds from CESSA to develop a smartboxer system that can combine vision based analytics
+         with IoT devices (such as IMUs and pressure sensors) to provide advanced analytics, both
+         movement and punch analytics, for coaches to help train the boxers.             This project is
+         successfully implement at IIS and many elite coaches and boxers use this system.
+
+
+
+
+Projects & Consultancy Profile | Dr. Babji Srinivasan                                          Page 49 of 45
+  13      PI: DOTS: An IOT platform for application in            DOT IoT              64,66,102
+          health care industries                            technologies Pvt Ltd
+
+          Institute: IIT M                                   Duration –1.5 years
+
+          PI: Dr Babji Srinivasan;
+
+          Responsibility: This is a project funded by DOT IoT technologies Pvt Ltd founded by Mr.
+          Vellayan Murugappa (CMD of many companies in Murugappa Conglomerate). The objective
+          of the project is to develop a compact IoT device within built sensors that can communicate
+          through modes such as WiFi, Lora, Blue tooth etc., The device was successfully developed
+          and deployed at locations such as MIOT for further testing.
+
+
+
+
+  14 PI: Fundamental limitations for unordered                SERB MATRICS               6,36,734
+     signal sensing in the presence of noise                        call
+        Institute: IIT M                                     Duration – 2 years
+
+          PI: Dr Babji Srinivasan
+
+          Responsibility: This is a project funded by SERB MATRICS call. The objective of the project
+          is to conduct studies to understand the limitations of unorder signal sensing in the presence
+          of noise. In this regard, we have developed an unordered signal sensing algorithm that can
+          be used to identify Man-in-the-middle attacks in large cyber physical systems such as power
+          networks.
+
+
+  15 PI: Cognitive, Workload Assessment of Teams                    IITM                25,00,000
+     Operating in Human-In-The Loop Cyber
+     Physical Systems using Physiological and                Duration – 2 years
+     Behavioural Measures
+
+        Institute: IIT M
+
+
+
+          PI: Dr Babji Srinivasan
+
+          Responsibility: This is an internal NFSG project funded by IIT Madras. With the project
+          funds, Dr. Srinivasan has procured the smarteye system which is now used to understand
+          the cognitive workload of teams operating in industrial environment. Further, the developed
+          indigenous DhrustiAI eye tracking system at IIT M is now benchmarked with the smarteye
+          system.
+
+
+
+
+Projects & Consultancy Profile | Dr. Babji Srinivasan                                        Page 50 of 45
+  16      Co-PI: Cost effective Eye Tracking Approaches to       DAE (BRNS)             35,75,900
+          Analyze Human-Machine-Interface in Nuclear
+                                                              Duration – 2 years
+          Power Plants
+
+        Institute: IIT GN
+
+          PI: Prof. Rajagopalan Srinivasan Co-PI: Dr. Babji Srinivasan
+
+          Responsibility: This is a project funded by BRNS to develop indigenous cost-effective eye
+          tracking system. We initially started this project at IIT GN and Dr. Srinivasan moved to IIT
+          Madras before completion of the project. With partial funding support from this project, we
+          have developed a preliminary eye tracking system. Subsequently, after a few years, we have
+          developed the indigenous DhrustiAI eye tracking system.
+
+  17 Intelligent power management system (IPMS)                    DRDO                 65,48,000
+     for monitoring, diagnosis & prognostics of
+     electric loads in armored fighting vehicles             Duration – 2 years
+
+        Institute: IIT GN
+
+          PI: Dr Babji Srinivasan, Co-PI: Dr. Ragavan K.
+
+         Responsibility: This project is funded by DRDO to develop a power management system
+         along with electrical load diagnosis algorithm for their Arjun Main Battle Tanks. We
+         successfully delivered the hardware system to CVRDE Aavadi. This was well appreciated
+         and based on the prototype they have now taken up a project worth 42 crores of rupees to
+         manufacture IPMS system for their tanks. The diagnosis algorithm was also well received
+         and a subsequent project is now going to be awarded to my group.
+
+
+  18      Towards sustainable Water Cyber Physical           WIN Foundation,           1,45,60,000
+          Systems                                                   USA
+
+          Institute: IIT GN                                  Duration – 2 years
+
+
+
+          PI: Dr Babji Srinivasan, Co-PI: Prof. Pranab Mohapatra
+
+          Responsibility: This project is funded by Win Foundation USA to develop estimation and
+          control algorithms for water networks in Gujarat. As a part of this project, we have developed
+          water meters to collect data from various societies. Initial prototype was installed at IIT Gn.
+          We have also developed state estimation algorithms to identify leaks and develop methods
+          to optimize water flow in pipeline networks.
+
+
+
+
+Projects & Consultancy Profile | Dr. Babji Srinivasan                                         Page 51 of 45
+  19     Data driven control loop performance                       DST               26,20,000
+        assessment & diagnosis tool: Implementation in
+        waste water treatment system                         Duration – 3 years
+
+        Institute: IITGN
+
+          PI: Dr Babji Srinivasan,
+
+          Responsibility: This is an young scientist fellowship project by DST. Using this project, I
+          have developed various performance assessment algorithms to understand the efficiency o
+          controllers in cyber-physical systems.
+
+
+
+  20     Advanced Optimization and Control of       INSPIRE                           35,00,000
+        household energy management in Future Smart fellowship
+        Grid Systems: Implementation in a Lab scale
+        setup                                       Duration – 5 years
+
+        Institute: IITGN
+
+          PI: Dr Babji Srinivasan,
+
+          Responsibility: This is an INSPIRE fellowship project funded by DST for five years. As a
+          part of this project, I have developed smart energy meters to measure the energy
+          consumption of household. We have also utilized the collected data to develop non-intrusive
+          load monitoring algorithm to identify the nature and efficiency of appliances in the
+          household from the smart meter data. I have also developed agent-based models to
+          understand the overall energy system in the presence of high renewable penetration.
+
+
+
+
+ Industrial Consultancy Projects:
+Dr. Srinivasan is a PI of 35 Lakh retainer consultancy project
+
+
+
+ Sl.      Project Title / Details                       Sponsoring Agency           Amount (Lakh
+                                                                                    INR) / Status
+ No.
+
+          Training in Advanced Analytic                 Gnanam Institute For
+   1                                                                                   35,00,000/-
+                                                        Training In Advanced
+                                                        Analytics Private Limited
+
+
+
+
+Projects & Consultancy Profile | Dr. Babji Srinivasan                                       Page 52 of 45
+D.2.8                       Dr. Babji Srinivasan’s Internationalization
+
+
+Dr. Srinivasan has bought 142 Lakh equivalent of Indian currency as international projects.
+
+ International Projects/Funds:
+
+
+ Sl.      Project Title / Details                                 Sponsoring Agency            Amount / Status
+ No.
+
+                                                                  DST SPARC                       85,29,650
+         PI: Optimization Strategies for Efficient
+       1 Water and Energy Utilization in Batch
+         Processes: Case Studies in Pharmaceutical
+         and Textile Industries
+
+          Collaborating Partner: Prof. Thokogani
+          Majozi, University of Witwatersrand,
+          South Africa
+
+         PI: Explainable Transfer learning for                                                    43,00,000
+                                                                  Viking Analytics,
+       2 Condition Monitoring of Electrical
+         Machines                                                 Sweden. International
+                                                                  Consultancy Project
+
+
+         PI: A framework for data label propagation Viking Analytics, Sweden.                      13,92,000
+         in industrial settings using active learning International Consultancy
+       3                                              Project
+         approaches
+
+
+
+
+ International Conferences and Workshops
+
+
+  Sl.     Conference Name                        Responsibility                       Details/ Comments
+
+  No.
+
+   1      PSE (Process Systems                   Conference Treasurer                 Held on Dec 2022
+          Engineering Conference)
+          Asia 2022
+
+
+
+
+International Relations | Dr. Babji Srinivasan                                                            Page 53 of 45
+     2    SPARC-2021                             Conference Coordinator            Held on May 2021
+
+                                                 International Symposium on
+                                                 Water, Energy & Nexus,
+
+
+     3    Brainstorming Session                  Conference Coordinator           Held on Jun 2019
+          on Human Factors and
+                                                 Defense Research &
+          Human Reliability
+                                                 Development Organization
+                                                 (DRDO) Headquarters, Delhi,
+                                                 India,
+
+     4    UK-India Water, Food and Conference Coordinator                         Held on March 2015
+
+          Energy Nexus Scientific                Ahmedabad, India
+          Seminar
+
+
+
+International Collaborations and Visits:
+
+ Sl.      Department and Institute Name                       Details/ Comments
+
+ No.
+
+ 1        Championed the MOU with                             My collaborator Prof. Balasubramaniam
+
+          Kansas State University,                            Natarajan, Department of electrical and
+                                                              computer science from Kansas State University
+                                                              has visited IIT M multiple times to carryout
+                                                              collaborative projects
+
+ 2        Organized the visit of Dr. Jean Mullopa This visit is a part of SPARC project to carryout
+          from University of Witwatersrand, South collaborative research
+          Africa
+
+
+
+
+International Relations | Dr. Babji Srinivasan                                                          Page 54 of 45
+ D.2.9                      Dr. Babji Srinivasan’s Other Activities
+Details of book chapter and books published are given in the publication section.
+
+Continuing Education Programs Conducted:
+
+  Sl.    Course Title                                     Co-Coord (if any)       Details/ Comments
+
+  No.
+
+   1     Business Analytics Models                        Coordination            Taught Business Analytics
+                                                                                  Models to students of Gati
+                                                                                  Shakthi Viswavidhyalaya in
+                                                                                  year 2022 and 2023
+
+
+
+
+National Joint / Industrial Workshop Conducted:
+
+  Sl.    Workshop Title                            Co-Coord (if any)          Details/ Comments
+
+  No.
+
+   1     Indian Process Systems                  Conference secretary              Held on August 2019
+         Engineering Conference
+
+
+
+
+National Conferences and Workshop Activities | Dr. Babji Srinivasan                                   Page 55 of 45
+ D.2.10                       Dr. Babji Srinivasan’s Important Service Roles
+
+Administrative Responsibilities:
+
+ Sl.      Responsibility (Institute and/or departmental level)                           Period
+
+ No.
+
+   1      Warden of Alakananda Hostel – IIT M                                   September 2023 – till
+                                                                                date
+
+          Responsibility: Daily visit to the Hostel to understand the various issues in hostel (including
+          hostel, supply of food during emergencies, managing the facilities). Also, conduct and attend
+          disciplinary committees at hostel level, CCW chairman level and institute level. As a warden,
+          it is also important to ensure that accounts are taken care properly and pass bills as per IIT
+          Madras norms. Conduct General Body Meetings (GBMs) hostel meetings to facilitate smooth
+          use of infrastructure funds by various secretaries in consultation with the students. In any
+          unfortunate incident, warden acts as the first messenger to inform parents and take
+          necessary action such as informing the hospital and admitting students if required. Warden
+          is assisted by an assistant manager, two assistant wardens and three staff (due to the size of
+          Alakananda hostel)
+
+   2      Faculty Search Committee Member for Applied Mechanics and             October 2024 – till date
+          Biomedical Engineering Department - IITM
+
+          Responsibility: I have recently taken this position. My responsibility would include:
+          publicizing the vacancies to attract good application pool, help faculties perform quick
+          screening based on the expertise, convey the search committee conclusions to the faculty
+          members and help HoD take appropriate decisions for shortlisting.
+
+   3      Admissions Committee Chair & Member for Applied Mechanics             (July 2020 – July 2023)
+          and Biomedical Engineering Department – IIT M
+
+          Responsibility: As a chair & member of admissions committee, I was involved in screening
+          the applications based on inputs from Head of the Labs (HoL) of the three groups in the
+          department. I introduced the idea of single google form where all information relevant to
+          shortlisting (such as application), g-meet links, Whatsapp group links (for faculty separately
+          and one with TAs) and waiting list to see the progress of the interviews. This was well
+          appreciated by the faculty. Also, I have provided statistics based on the data that helped in
+          including candidates with sciences background for the interivews.
+
+   4      Convenor, Curriculum Task Force (CTF) – IIT M                         2024
+
+
+
+
+Administrative Activities | Dr. Babji Srinivasan                                               Page 56 of 45
+          Responsibility: As a convener of CTF, I was involved in convening the various sub-
+          committee meetings. I was also part of the sub-committee that looked at reducing the stress
+          levels of first year students while providing more opportunities to take up industrial
+          internships at 6th/8th Semester for B.Tech and Dual degree students respectively. Our sub-
+          committee recommended having a provision of 6th/8th semester off for interested students to
+          pursue industrial internships. Based on our recommendation, the departments were allowed
+          to choose mandatory courses for first year students and the overall credit for first year
+          students was reduced.
+
+   5      Board of Academic Council representative for the department,       September 2023 –
+          IIT M                                                              November 2024
+
+          Responsibility:
+
+        Attending BAC meeting and communicating between department and the institute for proper
+        functioning of BAC. Informing department about the decisions/discussions taken in the BAC
+        and to take departmental concerns to BAC. Appraisal of new courses to BAC from the
+        department.
+
+   6      Faculty Advisor, M. Tech Electrical Engineering, IITGN             2017, 2016, 2015, 2014,
+                                                                             2013 and 2012 batches.
+
+
+
+          Responsibility: Advise new M. Tech students to take up appropriate courses and help them
+          in all academic related matters.
+
+   7      Faculty Advisor, M. Tech Chemical Engineering, IITGN               2013 Batch, July 2013
+
+          Responsibility: Advise new M. Tech students to take up appropriate courses and help them
+          in all academic related matters.
+
+
+
+   8      M. Tech thesis Seminar organizer in Electrical Engineering         2015 batch
+          Discipline, IITGN
+
+
+          Responsibility: MTech thesis evaluation and grading as part of the departmental committee
+
+
+   9      Coordinator for PhD Candidate Selection Committee, Electrical      2017 and 2018
+          Engineering
+
+
+          Responsibility: Conduct PhD interviews and ensure selection of candidates based on
+          discussion with faculty
+
+  10      PhD Candidate Selection Committee, Member, Chemical                2015, 2016, 2017 and
+          Engineering                                                        2018
+
+
+
+Administrative Activities | Dr. Babji Srinivasan                                             Page 57 of 45
+          Responsibility: Conduct PhD interviews and ensure selection of candidates based on
+          discussion with faculty
+
+  11      M. Tech Candidate Selection Committee, Member, Chemical                2013 and 2014
+          Engineering, Electrical Engineering
+
+          Responsibility: Conduct PhD interviews and ensure selection of candidates based on
+          discussion with faculty
+
+  13      Senate Library Committee, Member                                       September 2013 – Jan
+                                                                                 2014
+
+          Responsibility: Attend library committee meetings to evaluate various requests for purchase of
+          books and article for the institute library
+
+                                                                                 August 2013
+  14      Scrutinizing Committee, Member for post of Junior Accountant
+          and Junior Assistant
+
+          Responsibility: Shortlisting of candidate applications based on the selection criteria
+
+
+
+
+Editing / Reviewing Responsibilities in Journals
+
+
+ Sl.      Editorial / Reviewing responsibilities
+
+ No.
+
+ 1        PhD thesis Reviewer: NIT, Tiruchirappalli – 2014 & 2018.
+
+
+ 2      PhD thesis Reviewer: NIT Warangal - 2018
+
+
+ 3      Masters thesis Reviewer: NIT, Tiruchirappalli - 2014
+
+ 4      Masters thesis Reviewer: NIT, Trivindrum – 2015, 2016, 2017
+
+ 5      Masters thesis Reviewer: University of Witwaterstrand, South Africa – 2018
+
+
+ 6      Masters thesis Reviewer: IIT Madras
+
+ 7        PhD thesis Reviewer: IIT, Bombay
+
+ 8      Reviewer for Journals:
+
+                      1.      AIChE
+
+                      2.      Computers and Chemical Engineering Journal
+
+
+Administrative Activities | Dr. Babji Srinivasan                                               Page 58 of 45
+                      3.      Frontiers Journals
+
+                      4.      MDPI Journals
+
+                      5.      Chemical Engineering Journal
+
+                      6.      Journal of Process Control
+
+                      7.      Control Engineering Practice
+
+                      8.      Industrial Engineering and Chemistry Research
+
+                      9.      PLOS ONE
+
+                      10.     Environmental Science and Technology
+
+                      11.     Chemical Engineering Research and Design
+
+                      12.     Engineering Applications of Artificial Intelligence
+
+                      13.     Journal of Aerospace Information Systems
+
+                      14.     IEEE Transactions on Automatic Control
+
+                      15.     IEEE Transactions on Affective Computing
+
+                      16.     IEEE Transactions on Control System Technology
+
+                      17.     IEEE Transactions on Industrial Informatics
+
+                      18.     IEEE Transactions on Signal Processing
+
+                      19.     IEEE Transactions on Smart Grid
+
+                      20.     Automatica
+
+                      21.     Chemosphere
+
+                      22.     Journal of Chemometrics
+
+                      23.     Chemical Engineering Sciences
+
+                      24.     Journal of Chemometrics and Intelligent laboratories
+
+                      25.     Journal of Loss Prevention in Process Industries
+
+                      26.     Process Safety and Environment Protection
+
+                      27.     Chaos
+
+                      28.     ISA Transactions
+
+                      29.     Journal of environmental engineering and clean energy
+
+
+
+
+                                 ——————————— EoAP ——————————
+
+Administrative Activities | Dr. Babji Srinivasan                                      Page 59 of 45
+LIST OF
+PUBLICSTIONS
+APPENDIX-1: BOOK
+
+                      Raghunathan Rengaswamy and Babji Srinivasan, “Process Control Fundamentals: Analysis, Design,
+                      Assessment and Diagnosis”, CRC press, 2020.
+
+                      Book Chapters
+
+                       1.    Altaf, H., Maiti, J., Srinivasan, B., & Srinivasan, R. (2024). Understanding Cognitive Behavior in
+                             Collaborative Control Rooms through Eye Tracking. In Computer Aided Chemical
+                             Engineering (Vol. 53, pp. 3079-3084). Elsevier
+                       2.    Pathak, A., Srinivasan, B., & Srinivasan, R. (2024). Enhancing Human Operators Trust in MPC
+                             Controllers Through an Explainable AI Methodology. In Computer Aided Chemical
+                             Engineering (Vol. 53, pp. 1969-1974). Elsevier
+                       3.    Shahab, M. A., Srinivasan, B., & Srinivasan, R. (2023). Enhancing Human Machine Interface
+                             design using cognitive metrics of process operators. In Computer Aided Chemical Engineering (Vol.
+                             52, pp. 3513-3518). Elsevier.
+                       4.    Shahab, M. A., Srinivasan, B., & Srinivasan, R. (2022). Self-Organizing Map Based Approach for
+                             Assessment of Control Room Operator Training. In Computer Aided Chemical Engineering (Vol.
+                             49, pp. 1477-1482). Elsevier.
+                       5.    Patil, P., Srinivasan, B., & Srinivasan, R. (2022). Cleaning schedule for heat exchanger networks
+                             subjected to maintenance constraints. In Computer Aided Chemical Engineering (Vol. 49, pp. 511-
+                             516). Elsevier.
+                       6.    Shahab, M. A., Srinivasan, B., & Srinivasan, R. (2021). Evaluating Control Room Operator
+                             Training Outcomes Through Eye Gaze Augmented Multi-Scale Data. In Computer Aided Chemical
+                             Engineering (Vol. 50, pp. 1307-1312). Elsevier.
+                       7.    Bhavsar, P., Srinivasan, B., & Srinivasan, R. (2018). Eye tracking as a tool to enhance operator
+                             learning in safety critical domains. In Computer Aided Chemical Engineering (Vol. 44, pp. 2347-
+                             2352). Elsevier.
+                       8.    Patil, P., Srinivasan, B., & Srinivasan, R. (2018). Process fault detection in heat recovery steam
+                             generator using an Artificial Neural Network simplification of a dynamic first principles model. In
+                             Computer Aided Chemical Engineering (Vol. 44, pp. 2065-2070). Elsevier.
+                       9.    Iqbal, M. U., Srinivasan, B., & Srinivasan, R. (2018). Towards obviating human errors in real- time
+                             through eye tracking. In Computer Aided Chemical Engineering (Vol. 43, pp. 1189-1194). Elsevier.
+                       10. Srinivasan, B., Pal, J., and Srinivasan, R. (2018). Enhancement of energy efficiency at an Indian
+                           milk processing plant using exergy analysis. In Sustainable Energy Technology and Policies (pp.
+                           425- 450). Springer, Singapore.
+                       11. Sompura, J., Shankar, P., Gamit, S., Srinivasan, B., & Srinivasan, R. (2017). Lessons learnt from
+                           alarm management in a combined-cycle gas turbine power plant. In Computer Aided Chemical
+                           Engineering (Vol. 40, pp. 2461-2466). Elsevier.
+                       12. Das, L., Srinivasan, B., & Srinivasan, R. (2017). Cognitive behavior based framework for operator
+                           learning: knowledge and capability assessment through eye tracking. In Computer Aided Chemical
+                           Engineering (Vol. 40, pp. 2977-2982). Elsevier.
+                       13. Rani, Mallavarappu Deepika; Das, Laya and Srinivasan, Babji, “Fault diagnosis of anaerobic
+                           digester system using nonlinear state estimator: application to India’s largest dairy unit”, in Lecture
+                           Notes in Civil Engineering, vol. 4, Springer International Publishing, 2017, pp. 272-277, ISBN: 978-
+                           3-319-58421-8.
+
+
+                       14. Kodappully, M., Srinivasan, B., & Srinivasan, R. (2016). Cognitive Engineering for Process Safety:
+                           Effective Training for Process Operators Using Eye Gaze Patterns. In Computer Aided Chemical
+                           Engineering (Vol. 38, pp. 2043-2048). Elsevier.
+
+
+
+
+    Administrative Activities | Dr. Babji Srinivasan                                                                 Page 60 of 45
+15. Patel, N., Srinivasan, B., & Srinivasan, R. (2016). Non-intrusive Appliance Load
+Monitoring for Electrical Energy Systems Simulation and Analysis–A case study in India.
+In Computer Aided Chemical Engineering (Vol. 38, pp. 2061-2066). Elsevier
+
+16. Patel, N., Abhinav, R., Srinivasan, B., & Srinivasan, R. (2015). Structural Similarities
+    and Differences between Smart Grids and Process Industry Supply Chains: India Case
+    Study. In Computer Aided Chemical Engineering (Vol. 37, pp. 2387-2392). Elsevier.
+
+17. Srinivasan, B., Spinner, T., & Rengaswamy, R. (2012). A reliability measure for
+model based stiction detection approaches. IFAC Proceedings Volumes, 45(15), 750-755.
+Journal Publications
+
+         Published/Accepted
+
+    1.   Iqbal, M. U., Srinivasan, B., & Srinivasan, R. (2024). Multi-class classification of control room
+         operators’    cognitive    workload      using     the    fusion      of     eye-tracking      and
+         electroencephalography. Computers & Chemical Engineering, 181, 108526. Impact Factor (JCR
+         2022): 3.83. Citations: 6
+
+    2.   Madbhavi, R., Natarajan, B., & Srinivasan, B. (2023). Graph neural network-based distribution
+         system state estimators. IEEE Transactions on Industrial Informatics, 19(12), 11630-11639. Impact
+         Factor (JCR 2022): 12.3. Citations: 14
+
+    3.   Balaji, B., Shahab, M. A., Srinivasan, B., & Srinivasan, R. (2023). ACT-R based human digital
+         twin to enhance operators’ performance in process industries. Frontiers in Human
+         Neuroscience, 17, 1038060. Impact Factor (JCR 2022): 2.9. Citations: 11
+
+    4.   Patil, P., Srinivasan, B., & Srinivasan, R. (2023). Performance monitoring of heat exchanger
+         networks using excess thermal and hydraulic loads. Chemical Engineering Research and
+         Design, 200, 225-243. Impact Factor (JCR 2022): 3.7. Citations: 0
+
+    5.   Bhavsar, A., Srinivasan, B., & Srinivasan, R. (2023). Freshwater minimization in multistage
+         multiproduct batch processes through intentional waiting. Chemical Engineering Research and
+         Design, 196, 204-213. Impact Factor (JCR 2022): 3.7. Citations: 0
+
+    6.   Tharzeen, A., Natarajan, B., & Srinivasan, B. (2023). Phasor data correction and transmission
+         system state estimation under spoofing attacks. Electric Power Systems Research, 221, 109435.
+         Impact Factor (JCR 2022): 3.3. Citations: 3
+
+    7.   Madbhavi, R., & Srinivasan, B. (2022). Data-driven dictionaries to enhance the performance of
+         compressive sensing-based state estimators. International Journal of Advances in Engineering
+         Sciences and Applied Mathematics, 1-14.
+
+    8.   Madbhavi, R., Natarajan, B., & Srinivasan, B. (2022). Meter placement approaches for matrix
+         completion-based distribution system state estimator. Electric Power Systems Research, 213,
+         108687. Impact Factor (JCR 2022): 3.3. Citations: 2
+
+    9.   Patil, P., Srinivasan, B., & Srinivasan, R. (2022). A simple model-based methodology to
+         characterize foulants in heat exchangers using excess thermal and hydraulic loads. Chemical
+         Engineering Research and Design, 185, 326-343. Impact Factor (JCR 2022): 3.7. Citations: 2
+
+    10. Srinivasan, R., Srinivasan, B., & Iqbal, M. U. (2022). Human factors in digitalized process
+        operations. In Methods in Chemical Process Safety (Vol. 6, pp. 417-459). Elsevier.
+
+    11. Haq, A., Srinivasan, B., & Bonvin, D. (2022). Real-time optimization of wastewater treatment
+        plants via constraint adaptation. Processes, 10(5), 990. Impact Factor (JCR 2022): 3.5. Citations: 5
+
+    12. Srinivasan, B., Iqbal, M. U., Shahab, M. A., & Srinivasan, R. (2022). Review of virtual reality
+        (VR) applications to enhance chemical safety: from students to plant operators. ACS Chemical
+        Health & Safety, 29(3), 246-262. Impact Factor (JCR 2022): 3.0. Citations: 19
+
+    13. Patil, P., Srinivasan, B., & Srinivasan, R. (2022). Monitoring fouling in heat exchangers under
+        temperature control based on excess thermal and hydraulic loads. Chemical Engineering Research
+        and Design, 181, 41-54. Impact Factor (JCR 2022): 3.7. Citations: 11
+
+    14. Shahab, M. A., Iqbal, M. U., Srinivasan, B., & Srinivasan, R. (2022). HMM-based models of
+        control room operator's cognition during process abnormalities. 1. formalism and model
+        identification. Journal of Loss Prevention in the Process Industries, 76, 104748. Impact Factor
+        (JCR 2022): 3.6. Citations: 15
+
+    15. Shahab, M. A., Iqbal, M. U., Srinivasan, B., & Srinivasan, R. (2022). HMM-based models of
+        control room operator's cognition during process abnormalities. 2. Application to operator
+        training. Journal of Loss Prevention in the Process Industries, 76, 104749. Impact Factor (JCR
+        2022): 3.6. Citations: 10
+16. Shahab, M. A., Iqbal, M. U., Srinivasan, B., & Srinivasan, R. (2021). Metrics for objectively
+    assessing operator training using eye gaze patterns. Process Safety and Environmental
+    Protection, 156, 508-520. Impact Factor (JCR 2022): 6.9 Citations: 16
+
+17. Croft, J., Alam, M. N., Machakaire, N., Srinivasan, B., Srinivasan, R., & Majozi, T. (2021).
+    Synthesis of an optimal schedule and water network for a multipurpose multiproduct textile
+    industry through a sequential MILP-NLP technique. Industrial & Engineering Chemistry
+    Research, 60(45), 16363-16377. Impact Factor (JCR 2022): 4.2. Citations: 2
+
+18. Mankad, J., Natarajan, B., & Srinivasan, B. (2021). Integrated approach for optimal sensor
+    placement and state estimation: A case study on water distribution networks. ISA transactions.
+    Impact Factor (JCR 2022): 6.3 Citations: 20
+
+19. Iqbal, M. U., Shahab, M. A., Choudhary, M., Srinivasan, B., & Srinivasan, R. (2021).
+    Electroencephalography (EEG) based cognitive measures for evaluating the effectiveness of
+    operator training. Process Safety and Environmental Protection, 150, 51-67. Impact Factor (JCR
+    2022): 6.9 Citations: 31
+
+20. Nath, B., Barai, S., Kumar, P., Srinivasan, B., & Mohapatra, N. R. (2021). A novel ML augmented
+    DRC framework for identification of yield detractor patterns. IEEE Transactions on Semiconductor
+    Manufacturing, 34(3), 379-386. Impact Factor (JCR 2022): 1.12. Citations: 31
+
+21. Nema, A., Srinivasan, B., Majozi, T., & Srinivasan, R. (2021). A simple strategy to maximize
+    water-reuse in multistage, multiproduct batch processes. Chemical Engineering Research and
+    Design, 168, 327-339. Impact Factor (JCR 2022): 3.7. Citations: 10
+
+22. Iqbal, Mohd Umair, Babji Srinivasan, and Rajagopalan Srinivasan (2020). "Dynamic assessment
+    of control room operator's cognitive workload using Electroencephalography (EEG)." Computers
+    & Chemical Engineering 141: 106726. Impact Factor (JCR 2022): 3.83 Citations: 50
+
+23. Madbhavi, R., Natarajan, B., & Srinivasan, B. (2020). Enhanced tensor completion based
+    approaches for state estimation in distribution systems. IEEE Transactions on Industrial
+    Informatics, 17(9), 5938-5947. Impact Factor (JCR 2022): 12.3. Citations: 21
+
+24. Mankad, J., Borse, D., Das, L., Padhiyar, N., & Srinivasan, B. (2020). Development of operational
+    resilience metrics for water distribution systems. In Resilience, Response, and Risk in Water
+    Systems (pp. 19-41). Springer, Singapore.
+
+25. Das, L., Garg, D., & Srinivasan, B. (2020). Neural Compression: A machine learning approach to
+    compress high frequency measurements in smart grid. Applied Energy, 257, 113966. Impact
+    Factor (JCR 2022): 7.17. Citations: 25
+
+26. Banerjee, H., Roy, B., Chaudhury, K., Srinivasan, B., Chakraborty, S., & Ren, H. (2019).
+    Frequency-induced morphology alterations in microconfined biological cells. Medical & biological
+    engineering & computing, 57(4), 819-835.
+
+27. Das, Laya; Mohammed, Umair Bhavsar, Punit; Srinivasan, Babji and Srinivasan, R (2018),
+    “Towards Preventing Accidents in Process Industries by Inferring the Cognitive State of Control
+    Room Operators through Eye Tracking”, ACS sustainable chemistry and engineering 6(2), 2517-
+    2528. Impact Factor (JCR 2022): 7.1 Citations: 25
+
+28. Bhavsar, Punitkumar; Srinivasan, Babji and Srinivasan, R, “Quantifying situation awareness of
+    control room operators using eye-gaze behavior”, Computers & Chemical Engineering, vol. 106,
+    pp. 191-201, Nov. 2017. Impact Factor (JCR 2022): 3.83. Citations: 68
+
+29. Bhavsar, Punitkumar; Srinivasan, Babji and Srinivasan, R (2016), “Pupillometry based real-time
+    monitoring of operator’s cognitive workload to prevent human error during abnormal situations”,
+    Industrial & Engineering Chemistry Research, vol. 55, no. 12, pp. 3372–3382. Impact Factor (JCR
+    2022): 4.2. Citations: 62
+
+30. Sharma, Chandresh; Bhavsar, Punit; Srinivasan, Babji and Srinivasan, R (2015), “Eye gaze
+    movement studies of control room operators: a novel approach to improve process safety”,
+    Computers & Chemical Engineering, DOI: 10.1016/j.compchemeng.2015.09.012, Impact
+    Factor (JCR 2022): 3.83 Citations: 73
+31. Madhu, K.; Srinivasan, Babji and Srinivasan, R (2015), “Towards predicting human error: eye
+    gaze analysis for identification of cognitive steps performed by control room operators”, Journal of
+    Loss Prevention in the Process Industries, 42, 35-46. Impact Factor (JCR 2022): 3.6. Citations: 46
+
+32. Ullah, M. F., Das, L., Parmar, S., Rengaswamy, R., & Srinivasan, B. (2019). On developing a
+    framework for detection of oscillations in data. ISA transactions, 89, 96-112. Impact Factor (JCR
+    2022): 6.3. Citations: 7
+
+33. Munikoti, S., Das, L., Natarajan, B., & Srinivasan, B. (2019). Data-driven approaches for diagnosis
+    of incipient faults in dc motors. IEEE Transactions on Industrial Informatics, 15(9), 5299-5308.
+    Impact Factor (JCR 2022): 12.3. Citations: 58
+
+34. Dawar, R., Barai, S., Kumar, P., Srinivasan, B., & Mohapatra, N. R. (2019). Random forest-based
+    robust classification for lithographic hotspot detection. Journal of Micro/Nanolithography, MEMS,
+    and MOEMS, 18(2), 023501. Impact Factor (JCR 2022): 2.3 Citations: 5
+
+35. Sai, M., Upadhyay, P., & Srinivasan, B. (2019). Fault detection and isolation in electrical machines
+    using deep Neural networks. Defence Science Journal, 69(3), 249-253
+
+36. Sompura, J., Joshi, A., Srinivasan, B, & Srinivasan, R. (2018). A practical approach to improve
+    alarm system performance: Application to power plant. Chinese Journal of Chemical Engineering.
+    Impact Factor (JCR 2022): 0.93. Citations:6
+
+37. Kumar, P., Srinivasan, B., & Mohapatra, N. R. (2018). Sample plan selection techniques for
+    lithography process model building. Journal of Micro/Nanolithography, MEMS, and MOEMS,
+    17(4), 043501. Impact Factor (JCR 2022): 2.3. Citations: 3
+
+38. Joshi, A., Das, L., Natarajan, B., & Srinivasan, B. (2018). A framework for efficient information
+    aggregation in smart grid. IEEE Transactions on Industrial Informatics, 15(4), 2233-2243. Impact
+    Factor (JCR 2022): 12.3 Citations: 23
+
+39. Das, L., Kumar, G., Rengaswamy, R., & Srinivasan, B. (2018). A novel approach for
+    benchmarking and assessing the performance of state estimators. ISA transactions, 80, 137-145.
+    Impact Factor (JCR 2022): 6.3. Citations: 31
+
+40. Das, L., Kumar, G., Rani, M. D., & Srinivasan, Babji. A novel approach to evaluate state
+    estimation approaches for anaerobic digester units under modeling uncertainties: Application to an
+    industrial dairy unit. Journal of Environmental Chemical Engineering, 5(4), 4004-4013, 2017.
+    Impact Factor (JCR 2022): 7.4. Citations: 2
+
+41. Das, Laya; Rengaswamy, R and Srinivasan, Babji (2017), “Data Mining and Control Loop
+    Performance Assessment: The Multivariate Case”, AIChE. Impact Factor (JCR 2022): 4.16
+    Citations: 18
+
+42. Buabeng-Baidoo, Esther; Mafukidze, Nielsen; Pal, Jaideep; Tiwari, Sarojini; Srinivasan, Babji;
+    Majozi, Thokozani and Srinivasan, Rajagopalan (2017), “Study of water reuse opportunities in a
+    large-scale milk processing plant through process integration”, Chemical Engineering Research and
+    Design, DOI: 10.1016/j.cherd.2017.02.031, vol. 121, pp. 81-91. Impact Factor (JCR 2022): 3.7.
+    Citations: 49
+
+43. Spinner, Tim; Srinivasan, Babji and Rengaswamy, R (2017), “On the detection of valve
+    nonlinearities in otherwise linear closed-loop systems”, IEEE Transactions on Automatic Control,
+    DOI: 10.1109/TAC.2016.2592690, vol. 62, no. 2, pp. 955-960. Impact Factor (JCR 2022): 6.2.
+    Citations: 2
+
+44. Spinner, Tim; Babji Srinivasan and Rengaswamy, R, “Optimal back-off point determination and
+    controller weight selection for multivariate systems under finite-horizon control”, Journal of
+    Process Control, 2016. Impact Factor (JCR 2022): 3.3. Citations: 4
+
+45. Tiwari, Sarojini, Chitta Ranjan Behera, and Babji Srinivasan (2016). "Simulation and
+    experimental studies to enhance water reuse and reclamation in India's largest dairy industry."
+    .Journal of Environmental Chemical Engineering DOI: 10.1016/j.jece.2015.12.001vol. 4, no. 1, pp.
+    605-616. Impact Factor (JCR 2022): 7.4. Citations: 26
+46. Das, Laya; Srinivasan, Babji and Rengaswamy, R (2015), “A novel framework for integrating
+    data mining with control loop performance assessment”, AIChE Journal, DOI:10.1002/aic.15042.
+    Impact Factor (JCR 2022): 4.16. Citations: 17
+
+47. Das, Laya; Srinivasan, Babji and Rengaswamy, R (2015), “Multivariate control loop performance
+    assessment with Hurst exponent and Mahalanobis distance”, IEEE Transactions on Control
+    Systems Technology, DOI: 10.1109/TCST.2015.2468087, no. 99. Impact Factor (JCR 2022): 1.98
+    Citations: 23
+
+48. Srinivasan, Babji; Spinner, Tim and Rengaswamy, Raghunathan (2015), “A new measure to
+    improve the reliability of stiction detection techniques”, Industrial and Engineering Chemistry
+    Research, DOI: 10.1021/acs.iecr.5b00939. Impact Factor (JCR 2022): 4.2. Citations: 6
+
+49. Kumar; Pardeep; Srinivasan; Babji and Mohapatra, N., (2015) “Fast and accurate lithography
+    simulation using cluster analysis in resist model building”, Journal of Micro/Nanolithography,
+    MEMS, and MOEMS, DOI: 10.1117/1.JMM.14.2.023506, vol. 14, no. 2. Impact Factor (JCR
+    2022): 2.3 Citations: 16
+
+50. Zhang, Yugang; Pal, Suchetan; Srinivasan, Babji; Vo, Thi; Kumar, Sanat and Gang, Oleg
+    (2015),“Selective transformations between nanoparticle superlattices via the reprogramming of
+    DNA-mediated interactions”, Nature Materials, DOI: 10.1038/nmat4296. Impact Factor (JCR
+    2022): 41.2 Citations: 160
+
+51. Vo, Thi; Venkatasubramanian, Venkat; Kumar, Sanat; Srinivasan, Babji; Pal, Suchetan; Zhang,
+    Yugang and Gang, Oleg (2015), "Stoichiometric control of DNA-grafted colloid self- assembly",
+    Proceedings of the National Academy of Sciences of the United States of America. (PNAS), DOI:
+    10.1073/pnas.1420907112, vol. 112, no. 16, pp. 4982-4987. Impact Factor (JCR 2022): 9.4.
+    Citations: 57
+
+52. Behera, Chitta Ranjan; Srinivasan, Babji; Chandran, K and Venkatasubramanian, V,(2015)
+    “Model based predictive control for energy efficient biological nitrification process with minimal
+    nitrous oxide production”, Chemical Engineering journal, DOI:10.1016/j.cej.2015.01.044. Impact
+    Factor (JCR 2022): 2.15. Citations: 12
+
+53. Srinivasan, Babji; Nallasivam, Ulaganathan and Rengaswamy, Raghunathan (2015), “An
+    integrated approach for oscillation diagnosis in linear closed loop systems”, Chemical Engineering
+    Research and Design DOI: 10.1016/j.cherd.2014.07.004, vol. 93, pp. 483-495. Impact Factor (JCR
+    2022): 3.7 Citations: 13
+
+54. T. Spinner, Babji Srinivasan, R. Rengaswamy (2014), Data-Based Automated Diagnosis and
+    Iterative Retuning of Proportional-Integral (PI) Controllers, Control Engineering Practice. Vol 29,
+    Pg: 23-41, 2014. Impact Factor (JCR 2022): 5.4 Citations: 36
+
+55. Babji Srinivasan, T. Vo, Z. Yugang, O. Gang, S. Kumar, V. Venkatasubramanian (2013) ,
+    Designing of DNA grafted particles that self-assemble into desired crystalline structures using the
+    genetic algorithm, PNAS (Proceedings of National Academy of Sciences), 2013. Impact Factor
+    (JCR 2022): 9.4. Citations: 77
+
+56. Babji Srinivasan, T. Spinner, R. Rengaswamy (2012), Control loop performance assessment using
+    Detrended Fluctuation Analysis, Automatica, 48(7), pp 1359 -1363, 2012. Impact Factor (JCR
+    2022): 2.52. Citations: 74
+
+57. Babji Srinivasan, U. Nallasivam, R. Rengaswamy (2012). Root cause analysis of linear oscillatory
+    closed loop systems, Industrial Engineering and Chemistry Research, 51(42), pp 13712-13720,
+    2012. Impact Factor (JCR 2022): 4.2. Citations: 21
+
+58. Babji Srinivasan, R. Rengaswamy (2012). Automatic oscillation detection and characterization in
+    closed loop systems, Control Engineering Practice, 20(8), pp 733-746, 2012. Impact Factor (JCR
+    2022): 5.4. Citations: 67
+
+59. M. Jeevan, Babji Srinivasan, B. Swastika, S.A. Vanapalli and R. Rengaswamy (2011). Design of
+    a model-based feedback controller for active sorting and synchronization of droplets in a
+    microfluidic loop, AIChE, 58(7), pp 2120 - 2130, 2011. Impact Factor (JCR 2022): 4.16. Citations:
+    26
+60. U. Nallasivam, Babji Srinivasan K. Vidyashankar, N.M. Karim, R. Rengaswamy (2011).
+    Computationally efficient identification of Global ARX parameters with Guaranteed Stability,
+    IEEE transactions on Automatic Control, 56(6), pp 1406-1411, 2011. Impact Factor (JCR 2022):
+    6.2. Citations: 10
+
+61. S. Subramanian, Babji Srinivasan, J. Zhao, R. Rengaswamy, G.B. Mckenna. (2011) Application
+    of Empirical mode decomposition in the field of Polymer Physics, Journal of Polymer Science –
+    Part B, 49, pp 277-290, 2011. Impact Factor (JCR 2022): 0.94. Citations: 4
+
+62. U. Nallasivam, Babji Srinivasan, R. Rengaswamy (2010). Stiction identification in nonlinear
+    control loops, Computers & Chemical Engineering, 34 (11), pp 1890-1898, 2010. Impact Factor
+    (JCR 2022): 3.83. Citations: 21
+
+63. K. Villez, Babji Srinivasan, R. Rengaswamy, S. Narasimhan, V. Venkatasubramanian (2010).
+    Resilient Control in view of valve stiction: Extension of Kalman based FTC, Computers &
+    Chemical Engineering, 28, pp 547-552, 2010. Impact Factor (JCR 2022): 3.83. Citations: 2
+
+64. Babji Srinivasan, A.K. Tangirala (2010). Source separation in systems with correlated sources
+    using NMF, Journal of Digital system processing, 20(2), pp 417-432, 2010. Citations: 13
+Conference Publications
+
+          1.   Shajahan, T. V., Srinivasan, B., & Srinivasan, R. (2024, July). Real-Time Fatigue
+               Monitoring System in Diverse Driving Scenarios. In 2024 IEEE Space, Aerospace and
+               Defence Conference (SPACE) (pp. 124-127). IEEE.
+
+          2.   Baghel, V., Rithihas, N., Sarvanan, M., Srinivasan, B., & Hegde, R. S. (2024, May).
+               Efficient boxing punch classification: fine-grained skeleton-based recognition made light.
+               In Fifth International Conference on Computer Vision and Computational Intelligence
+               (CVCI 2024) (Vol. 13169, p. 1316902). SPIE.
+
+          3.   Shanmugasundaramurthi, K. A., Baghel, V., Kirupakaran, A. M., Srinivasan, B., & Hegde,
+               R. S. (2024, May). AI-based, automated longitudinal performance monitoring of multiple
+               boxers in large scale videos. In Fifth International Conference on Computer Vision and
+               Computational Intelligence (CVCI 2024) (Vol. 13169, pp. 91-98). SPIE.
+
+          4.   Rajakumar, V., Rethinam, P., Manoharan, S., Kirupakaran, A. M., Hegde, R. S., &
+               Srinivasan, B. (2024, July). 3D Markerless Velocity Based Weight Training System for
+               Athletes: Detection, Estimation and Validation. In 2024 IEEE International Workshop on
+               Sport, Technology and Research (STAR) (pp. 228-233). IEEE.
+
+          5.   Anbalagan, S., Agarwal, D., Natarajan, B., & Srinivasan, B. (2023, December).
+               Foundational models for fault diagnosis of electrical motors. In 2023 IEEE International
+               Conference on Power Electronics, Smart Grid, and Renewable Energy (PESGRE) (pp. 1-
+               6). IEEE.
+
+          6.   Manoharan, S., Warburton, J., Hegde, R., Srinivasan, R., & Srinivasan, B. (2023,
+               November). Punch Types and Range Estimation in Boxing Bouts Using IMU Sensors.
+               In 2023 IEEE International Conference on Internet of Things and Intelligence Systems
+               (IoTaIS) (pp. 97-102). IEEE.
+
+          7.   Rethinam, P., Manoharan, S., Kirupakaran, A. M., Srinivasan, R., Hegde, R. S., &
+               Srinivasan, B. (2023, September). Olympic Weightlifters' Performance Assessment
+               Module Using Computer Vision. In 2023 IEEE International Workshop on Sport,
+               Technology and Research (STAR) (pp. 8-12). IEEE.
+
+          8.   Madbhavi, R., Natarajan, B., & Srinivasan, B. (2023, May). Distribution System Topology
+               Identification Using Graph Neural Networks. In 2023 IEEE PES GTD International
+               Conference and Exposition (GTD) (pp. 151-155). IEEE.
+
+          9.   Anbalagan, S., Natarajan, B., & Srinivasan, B. (2023, April). A Physics Based Deep
+               Learning Approach for Cross Domain Bearing Fault Detection. In 2023 IEEE Kansas
+               Power and Energy Conference (KPEC) (pp. 1-4). IEEE.
+
+          10. Madbhavi, R., & Srinivasan, B. (2022, September). Enhancing Performance of
+              Compressive Sensing-based State Estimators using Dictionary Learning. In 2022 IEEE
+              International Conference on Power Systems Technology (POWERCON) (pp. 1-6). IEEE.
+
+          11. Mankad, J., & Srinivasan, B. (2022, May). Gradient boosting trees for fault identification
+              in water distribution networks. In 2022 International Conference on Machine Learning, Big
+              Data, Cloud and Parallel Computing (COM-IT-CON) (Vol. 1, pp. 155-160). IEEE.
+
+          12. Shahab, M. A., Srinivasan, B., & Srinivasan, R. (2021, December). Analysis of Control
+              Room Operators’ Competence using Cognitive Engineering Approaches to Improve
+              Process Safety. In 2021 International Conference on Maintenance and Intelligent Asset
+              Management (ICMIAM) (pp. 1-6). IEEE.
+13. Agarwal, D., Srivastava, P., Martin-del-Campo, S., Natarajan, B., & Srinivasan, B. (2021,
+    June). Addressing uncertainties within active learning for industrial IoT. In 2021 IEEE 7th
+    World Forum on Internet of Things (WF-IoT) (pp. 557-562). IEEE.
+
+14. Gurav, S., Kumar, P., Ramshankar, G., Mohapatra, P. K., & Srinivasan, B. (2020,
+    October). Machine learning approach for blockage detection and localization using pressure
+    transients. In 2020 IEEE International Conference on Computing, Power and
+    Communication Technologies (GUCON) (pp. 189-193). IEEE.
+
+15. Madbhavi, R., Joshi, A., Munikoti, S., Das, L., Mohapatra, P. K., & Srinivasan, B. (2020,
+    October). Sensor placement for leak localization in water distribution networks using
+    machine learning. In 2020 IEEE International Conference on Computing, Power and
+    Communication Technologies (GUCON) (pp. 95-100). IEEE.
+
+16. Agarwal, D., Kumari, M., Srinivasan, B., Rajappan, P., & Chinnachamy, J. (2020,
+    January). Fault diagnosis and degradation analysis of pmdc motors using fea based models.
+    In 2020 IEEE International Conference on Power Electronics, Smart Grid and Renewable
+    Energy (PESGRE2020) (pp. 1-6). IEEE.
+
+17. Agarwal, D., Ramu, S., Nagarajan, M., Rajappan, P., Chinnachamy, J., & Srinivasan, B.
+    (2020, February). IPMS for load sharing, monitoring and diagnosis of electrical loads in
+    AFVs. In 2020 7th International Conference on Signal Processing and Integrated Networks
+    (SPIN) (pp. 956-961). IEEE.
+
+18. Joshi, A., Das, L., Natarajan, B., & Srinivasan, B. (2019, March). Effect of transformation
+    in compressed sensing of smart grid data. In 2019 IEEE PES GTD Grand International
+    Conference and Exposition Asia (GTD Asia) (pp. 177-182). IEEE.
+
+19. Sreejith, R.; Pindoriya, Naran and Srinivasan, Babji, "A novel control algorithm based
+    DSTATCOM for load compensation", in the 12th European Workshop on Advanced
+    Control and Diagnosis (ACD2015), University of West Bohemia, Pilsen, CZ, Nov. 19-20,
+    2015.
+
+20. Das, Laya; Srinivasan, Babji and Rengaswamy, R, "On-line performance monitoring and
+    control of the PEM fuel cell using a fast EIS approach", in the 2015 American Control
+    Conference, Hilton Palmer House, Chicago, US, Jul. 1-3, 2015.
+
+21. Srinivasan, Babji and Tiwari, Sarojini, "Modeling and optimization of effluent treatment
+    plant in a dairy industry for water reuse", in the WEF-EESS Asia-Pacific, Wastewater
+    Treatment and Reuse Conference 2015, Singapore, SG, Jun. 28 - Jul. 1, 2015
+
+22. Das, Laya; Srinivasan, Babji and Rengaswamy, R, "Data driven approach for performance
+    assessment of linear and nonlinear Kalman filters", in the 2014 American Control
+    Conference, Portland, US, Jun. 4-6, 2014.
+
+23. Madhu, K; Srinivasan, Babji and Srinivasan, R, "Towards the development of an operator
+    Cognitive assessment model for process control applications", in the 2nd International
+    Conference on Safety, IIT Gandhinagar, IN, Dec. 2-4, 2014.
+
+24. Sharma, C.; Bhavsar, Punitkumar Kanubhai; Srinivasan, Babji and Srinivasan,
+    R, "Cognitive studies in process control using eye gaze tracking information", inthe 2nd
+    International Conference on Safety, IIT Gandhinagar, IN, Dec. 2-4, 2014.
+
+25. ChittaRanjan Behera, Babji Srinivasan, K. Chandran, V. Venkatasubramanian. A
+    Reliability Measure for Model Based Stiction Detection Approaches, accepted for
+    presentation in ICAER, IIT-Bombay 2013. Corresponding Author, Complete work done at
+    IITGn
+
+26. Laya Das, Babji Srinivasan, R. Rengaswamy. Data driven approach for performance
+    assessment of linear and nonlinear Kalman filters, ACC (American Control Conference),
+    2014, Portland USA. Corresponding Author, Complete work done at IITGn
+27. Chandresh Sharma, PunitKumar, Babji Srinivasan, R. Srinivasan, Understanding
+    cognitive behavior of process operator during abnormal situation through eye tracker
+    studies, AICHE Annual Conference, 2014.
+
+28. T. Spinner, Babji Srinivasan, R. Rengaswamy. Detection of Stiction in Interacting
+    Systems using a Hammerstein Model Approach. ADCONIP 2014 May 28 – 30, Hiroshima,
+    Japan
+
+29. Babji Srinivasan, U. Nallasivam, R. Rengaswamy. Diagnosis of root cause for oscillations
+    in closed-loop chemical process systems. IFAC, 2011, Milano, Italy.
+
+30. Babji Srinivasan, U. Nallasivam, R. Rengaswamy. Multiple root cause analysis of linear
+    oscillatory closed-loop single-input single-output systems. ADCONIP, May 23-26, 2011
+    Hangzhou, China.
+
+31. U. Nallasivam, Babji Srinivasan, R. Rengaswamy. Stiction identification in nonlinear
+    process control loops. ADCHEM, July 12 – 15, 2009, Istanbul, Turkey.
+
+32. Babji Srinivasan, A. K. Tangirala. Issues in spectral source separation techniques for
+    plant-wide oscillation, International conference on signal and image processing, September
+    24 – 26, 2008, Heidelberg, Germany.
+
+33. Babji Srinivasan, A. Gupta, A. K. Tangirala. Source separation in multivariate interacting
+    systems using Non negative matrix factorization, Signal processing, Communication,
+    Control and Instrumentation, January 3 – 5, 2008, Pune, India.
+
+34. Babji Srinivasan, P. Gorai K. Tangirala. Detection of Nonlinearities in processes using
+    Hilbert-Huang Transform, National Conference of Frontiers in Chemical Engineering,
+    December 12 – 14, 2007, IIT - Guwahati, India.
+
+ Other Conference Talks
+
+
+    1. Choudhary, M., Iqbal, M. U., Srinivasan, B., & Srinivasan, R. (2020, November).
+       Emerging Cognitive Engineering Approaches to Enhance Control Room Operator
+       Capabilities in Chemical Industries. In 2020 Virtual AIChE Annual Meeting.
+       AIChE.
+
+    2. Das, L., Srinivasan, B., & Srinivasan, R. (2017, October). How Does a Control
+       Room Operator Identify the Process? Insights Using a Cognitive Engineering
+       Approach. In 2017 AIChE Annual Meeting. AIChE.
+
+    3. Bhavsar, Punitkumar Kanubhai; Parmar, Sweta; Srinivasan, Babji and
+       Srinivasan, R, "Attention aware systems in process control rooms through
+       real-time pupillometry", in the AIChE Annual Meeting, Salt Lake City, US, Nov.
+       8-13, 2015.
+
+    4. Bhavsar, Punitkumar Kanubhai; Srinivasan, Babji and Srinivasan, R,
+       ”Performance Monitoring of Control Room Operators through Eye Gaze Analysis",
+       in the AIChE Annual Meeting, Salt Lake City, US, Nov. 8-13, 2015.
+
+    5. Madhu Kodapully; Srinivasan, Babji and Srinivasan, R, “Event Driven
+       Multivariate Analysis of Eye Gaze Data for Behavior Analysis in Process
+       Operations", in the AIChE Annual Meeting, Salt Lake City, US, Nov. 8-13, 2015.
+
+    6. Sharma, C.; Bhavsar, Punitkumar Kanubhai; Srinivasan, Babji and Srinivasan,
+       R,"Understanding Cognitive behavior of process operators during abnormal
+       situations through eye tracker studies", in the AIChE Annual Meeting, Atlanta, US,
+       Nov. 16-21, 2014.
+ 7. Thi Vo, Babji Srinivasan, Sanat Kumar, Oleg Gang and Venkat
+    Venkatasubramanian Quantitative Modeling of DNA Grafted Nanoparticle Self-
+    Assembly - Status - Annual Meeting of AIChE 2013, San Fransisco, CA, USA
+
+ 8. Hritwick Banerjee, Babji Srinivasan, Modelling, optimization and control of
+    droplet based microfluidic technology for single-cell high-throughput screening
+    Microfluidics & Lab on a Chip Conference , Bangalore, India.
+
+ 9. Babji Srinivasan, K. Chandran, V. Venkatasubramanian. Multiple neural network
+    model predictive control for BNR in waste water treatment plants. Annual meeting
+    of AIChE, Pittsburgh October 28 - November 2, 2012
+
+ 10. G. Greeshma, Babji Srinivasan, A.H. Park, V. Venkatasubramanian. A Hybrid
+     model based HAZOP analysis of Geological sequestration of Carbon dioxide (Best
+     Paper Of the Session & invited for publication in AIChE) Annual meeting of
+     AIChE, Pittsburgh October 28 - November 2, 2012
+
+ 11. B. Swastika, Babji Srinivasan, M. Jeevan, R. Rengaswamy, S.A. Vanapalli.
+     Experimental and Simulation Studies of Nonlinear Dynamics of Droplets in a
+     Microfluidic Loop Device. Annual meeting of AIChE, November 7-12, 2010, Salt
+     lake city, USA.
+
+ 12. Babji Srinivasan, U. Nallasivam and R. Rengaswamy. Diagnosis of Source of
+     Oscillations in Linear Closed-Loop Chemical Processes. Annual meeting of AIChE,
+     November 7-12, 2010, Salt lake city, USA.
+
+ 13. Babji Srinivasan, U. Nallasivam and R. Rengaswamy. Detection of valve stiction
+     in closed- loop nonlinear systems using Volterra and stable AR model identification.
+     Annual meeting of AIChE, November 8-13, 2009, Nashville, USA.
+
+
+
+Student names (for all publications) are underlined while my name is in
+bold letters.
+

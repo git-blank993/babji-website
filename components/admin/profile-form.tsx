@@ -112,11 +112,13 @@ export function ProfileForm({ initialData }: { initialData: Profile }) {
                         <div className="space-y-2">
                             <Label htmlFor="profilePhotoUrl">Profile Photo</Label>
                             <Input id="profilePhotoUrl" type="file" accept="image/*" onChange={(e) => handleImageChange(e, 'profilePhotoUrl')} />
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
                             {formData.profilePhotoUrl && <img src={formData.profilePhotoUrl} alt="Profile" className="h-20 w-20 object-cover rounded-full mt-2" />}
                         </div>
                         <div className="space-y-2">
                             <Label htmlFor="aboutImage">About Image</Label>
                             <Input id="aboutImage" type="file" accept="image/*" onChange={(e) => handleImageChange(e, 'aboutImage')} />
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
                             {formData.aboutImage && <img src={formData.aboutImage} alt="About" className="h-20 w-auto object-cover rounded mt-2" />}
                         </div>
                     </div>

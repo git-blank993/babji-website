@@ -9,7 +9,9 @@ import { Textarea } from "@/components/ui/textarea"
 import { createBlog, updateBlog } from "@/lib/actions"
 import { TiptapEditor } from "@/components/editor/tiptap-editor"
 
-export function BlogForm({ initialData }: { initialData?: any }) {
+import { Blog } from "@/lib/db/schema"
+
+export function BlogForm({ initialData }: { initialData?: Partial<Blog> }) {
     const router = useRouter()
     const [loading, setLoading] = useState(false)
     const [formData, setFormData] = useState({

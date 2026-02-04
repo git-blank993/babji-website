@@ -1,0 +1,1015 @@
+                                                     Babji Srinivasan
+                                                        Curriculum Vitae
+                                                        November 2024
+
+
+Contents
+ Babji Srinivasan ............................................................................................................................ 2
+ Research Program ......................................................................................................................... 5
+   Graduate Theses Supervised .....................................................................................................6
+ Teaching Highlights......................................................................................................................9
+ Professional Service ................................................................................................................... 10
+   Conference Organizing Committees....................................................................................... 10
+   External Examiner for Dissertations ....................................................................................... 10
+   Reviewer for Journals ............................................................................................................. 10
+   Service to IIT Madras ............................................................................................................. 11
+   Service to IIT Gandhinagar .................................................................................................... 11
+ Publications and Presentations.................................................................................................... 12
+   Patents..................................................................................................................................... 12
+   Journal Publications ................................................................................................................ 12
+   Books ...................................................................................................................................... 16
+   Book Chapters ........................................................................................................................ 17
+   Refereed Conference Proceedings .......................................................................................... 17
+   Abstracts in Conferences ........................................................................................................21
+
+
+
+
+                                                                     1                                  Babji Srinivasan / Nov 2024
+                                  Dr. Babji Srinivasan
+Associate Professor
+Department of Applied Mechanics and Biomedical Engineering
+Indian Institute of Technology Madras
+Chennai, India
+
+Tel: 044-22574085; 7600030106
+Email: babji.srinivasan@iitm.ac.in
+Website: https://home.iitm.ac.in/babji.srinivasan/babji.html
+
+Education
+• Ph.D. in Chemical Engineering – Texas Tech University, 2011
+• M.S. in Chemical Engineering – Indian Institute of Technology Madras, 2008
+• B.Tech. in Instrumentation and Control – Madras Institute of Technology, 2005
+
+Employment History
+• Indian Institute of Technology Madras
+   Associate Professor - Department of Applied
+      Mechanics and Biomedical Engineering                           July 2020 – to date
+• Indian Institute of Technology Gandhinagar
+   Assistant Professor - Department of Chemical                      Dec 2012 – Jun 2020
+      Engineering
+• Columbia University, New York
+   Visiting Assistant Professor                                      Summer 2024
+• Columbia University, New York
+      Postdoctoral Research Scientist                                Jan 2012 – Nov 2012
+
+Academic Leadership
+• Co-PI, Centre of Excellence for Sports Science and Analytics, IIT Madras
+           Development of various sports tech products for various sports academies and
+              sports authority of India
+• Co-PI, FedEx SMART Centre, IIT Madras
+              Development of Holistic human-machine collaboration with biomedical-
+              cognitive measures in logistics and supply chain services
+
+Research Interests
+• Sports Analytics
+• Human Cyber-Physical Systems
+• Cognitive Systems Engineering
+• Behavioral Informatics
+
+
+
+
+                                              2                  Babji Srinivasan / Nov 2024
+Research Program Highlights
+• Publications: 64 Journal articles, 60 conference proceedings and 1 undergraduate text
+   book.
+• Research Impact (Google Scholar): 1835 citations Hindex: 23, I10 Index of 43.
+• Research Funding: Secured over 20 research grants totaling more than ₹25,00,00,000/-.
+• Industry Collaborations: Active collaborations with organizations including Pfizer India,
+   NPOL, DAE, CVRDE, SAI, RCB Bangalore, Airport Authorities of India (AAI), FedEX
+   India, Inspire Institute of Sports, VisitAI, Viking Analytics, DOT IoT Technologies, and
+   several startups.
+• Academic Collaborations: Partnerships with institutions such as Kansas State University,
+   Columbia University, University of the Witwatersrand, Texas Tech University and the
+   Technical University of Denmark.
+
+Awards and Honors
+• Distinguished Alumnus Award (Madras Institute of Technology, Chennai), 2024
+• KR Award & IR Award– Guided recipient of the KR Award and IR Award at IIT
+  Madras, 2023.
+• Young Faculty Recognition Award (YFRA) Fellow – IIT Madras, 2022.
+• INSPIRE Faculty Award – Department of Science and Technology, Government of
+  India, 2014-2019.
+• Best Section Paper Award – AIChE 2012 Conference, Pittsburgh, USA.
+• Harrington Graduate Research Scholarship – Texas Tech University
+
+Market Adoption of Developed Technology
+• Eye tracking system to be use in ISRO and Civil Aviation Research Organization
+  (CARO) Hyderabad
+• Intelligent Power Management System (IPMS) deployed in Arjun Main Battle Tanks,
+  CVRDE, Aavadi.
+• Smartboxer system deployed in Inspire Institute of Sports, Bellary
+• POPEYE (PPE monitoring system) deployed in Pfizer India Pvt Ltd.
+
+Invited Lectures
+• Invited Lecture at ABB Bangalore, Control and Optimization Research Group "Data
+   analytics in process industries", 2013.
+• Expert Lecture at Nirma Institute of Technology, M.Tech and Faculty of Electronics and
+   Instrumentation Department, "Control loop performance monitoring", 2013.
+• Invited Lecture at Praxair, Sunny Buffalo, New York, Control and Optimization Research
+   Group "Multivariate Control loop performance assessment"
+• Plenary Speaker, EPSCICON 2014 held at Vidya Academy of Science and Technology,
+   Thrissur, Kerala
+• Keynote lecture in DST-PURSE Sponsored National Conference on Recent Trends in
+   Instrumentation and Control (RTIC-2015) during 13th and 14th March, 2015.
+• Invited lecture in Government Engineering College Kozhikode on Cognitive engineering
+
+                                           3                      Babji Srinivasan / Nov 2024
+    approaches for understanding the behavior of control room operators, 2016.
+•   Invited lecture in CVRDE AVADI on Advanced prognostics and diagnosis of electrical
+    machines in armored fighting vehicles, 2016.
+•   Keynote speaker in Chintan Shivir conducted at Gandhinagar by Gujarat Water board,
+    2017.
+•   Invited speaker for Workshop on International Symposium on Process Safety, February
+    2019
+•   Invited speaker for Workshop on Human Factors and Human Reliability at DRDO
+    Bhawan, Delhi, June 2019
+•   International Technical Committee Member – European Symposium on Computer- Aided
+    Chemical Engineering, May 2019, Netherlands.
+•   Invited keynote speaker at the PSE ASIA (Process SystemsEngineering ASIA) 2020
+    Conference, Taipei, Taiwan.
+•   Plenary Speaker, Khelo India Sports Conference, 2022.
+•   Keynote Speaker, Bihar Sports Conclave, 2022.
+•   Keynote Speaker, TASCON (Tamil Nadu Sports Conclave), 2023
+•   Invited Conference Chair, Kridayantra, Rajalakshmi Engineering College, 2024
+
+
+                                   Research Program
+Sponsored & Consultancy Projects
+S.No.                Project Title                        Funding           Amount        Duration
+                                                          Agency                           in years
+    1.   PI: Holistic human-machine                      FedEX Lab          90,00,000     5
+         collaboration with biomedical-cognitive
+         measures in logistics and supply chain
+         services.
+    2.   Co-PI: Explainable AI(XAI) based              CVRDE, DRDO          85,83,460     2
+         Machine Learning (ML) Approaches for
+         Automatic Target Recognition (ATR) in
+         Main Battle Tanks
+    3.   PI: Smart Trainer: An AI powered IoT          Sports Authority     20,26,000     2
+         weight training module to enhance the             of India
+         performance of athletics under the
+         Scheme of Human Resources
+         Development in Sports (HRDS)
+    4.   PI: Development of Physics Informed             SERB, India        18,41,400     2
+         Machine Learning Models for the
+         Prediction of Fatigue in Calf Muscles
+    5.   Co-PI: Creating frameworks towards                 FedEX          38,13,76,725   5
+         Carbon Net Zero in logistics and supply
+         chain
+    6.   Co-PI: Centre of Excellence in Sports              MOE            14,00,00,000   5
+         Science and Analytics
+    7.   PI: Explainable Transfer learning for         Viking Analytics,    43,00,000     3
+         Condition Monitoring of Electrical                Sweden
+         Machines
+
+                                                   4                       Babji Srinivasan / Nov 2024
+8.   PI: A framework for data label                 Viking Analytics,       13,92,000     1
+     propagation in industrial settings using           Sweden
+     active learning approaches
+
+9.  PI: Development of a VR-based Testbed               DART lab             6,32,500     1
+    and an Experimental Protocol to
+    Understand the Behavior of Human-
+    Machine Teams in High-risk Industries
+10. PI: Indian Dataset for Automatic Facial             DART lab             5,30,000     3
+    Emotion Recognition
+
+11. PI: Training in Advanced Analytics               GITAA Pvt Ltd          35,00,000     3
+12. Co-PI: AI based Smart PPE Monitoring             Pfizer India Pvt       44,00,000     1
+    in Research Laboratories                               Ltd
+13. Co-PI: Evaluating and Enhancing the              DRDO (NPOL)           1,32,48,000    2
+    Overall Reliability of a Submarine Sonar
+    System using RBD, FMECA and Eye-
+    tracking
+14. PI: SmartBoxer: An Integrated Cost-             Inspire Institute of    29,66,102     2
+    Effective IoT and Vision-based System             Sports Science
+    to Advance Boxing Training and Fight
+    Analytics
+15. PI: DOTS: An IOT platform for                       DOT IoT             64,66,102     2
+    application in health care industries           technologies Pvt
+                                                          Ltd
+16. PI: Fundamental limitations for                 SERB MATRICS             6,36,734     2
+    unordered signal sensing in the presence              call
+    of noise
+17. PI: Cognitive, Workload Assessment of                  IITM             25,00,000     3
+    Teams Operating in Human-In-The Loop
+    Cyber Physical Systems using
+    Physiological and Behavioral Measures
+
+18. Co-PI: Cost effective Eye Tracking                DAE (BRNS)            35,75,900     2
+    Approaches to Analyze Human-
+    Machine-Interface in Nuclear Power
+    Plants
+19. PI: Optimization Strategies for Efficient         DST- SPARC            85,29,650     2
+    Water and Energy Utilization in Batch
+    Processes: Case Studies in
+    Pharmaceutical and Textile Industries
+20. PI: Intelligent power management                      DRDO              65,48,000     2
+    system (IPMS) for monitoring, diagnosis
+    & prognostics of electric loads in
+    armored fighting vehicles
+21. PI: Towards sustainable Water Cyber             WIN Foundation,        1,45,60,000    2
+    Physical Systems                                     USA
+22. PI: Data driven control loop                         DST                26,20,000     3
+    performance assessment & diagnosis
+
+
+                                                5                          Babji Srinivasan / Nov 2024
+      tool: Implementation in waste water
+      treatment system
+
+
+Graduate Theses Supervision
+
+                                  Doctor of Philosophy
+
+ 1. V. Thasnimol       PhD,     Primary Guide    Development of cost            Ongoing
+                       IITM                      effective compact eye
+                                                 tracking devices for use in
+                                                 transportation system
+ 2.      A.S.          PhD,     Primary Guide    Development of                 Ongoing
+      Karthikeyan      IITM                      smartboxing system for
+                                                 efficient training
+ 3. M. Saravanan       PhD,     Sole Guide       IoT based analytics for        Ongoing
+                       IITM                      enhancing the
+                                                 performance of athletes
+ 4.   Mohammed         PhD,     Primary Guide    Cognitive Workload              2023
+      Umair Iqbal      IITM                      Assessment of Teams
+                                                 Operating in Complex
+                                                 Dynamic Environments
+                                                 using Physio-Behavioral
+                                                 Measures
+ 5.   Aatif Sahab      PhD,     Primary Guide    Thesis Title: Data-driven        2023
+                       IITM                      cognitive measures for
+                                                 performance assessment
+                                                 of industrial operators
+ 6.    Rahul           PhD, Sole Guide           Thesis Title: Advanced           2023
+      Madbhavi        IITGN                      estimation strategies for
+                                                 sparsely observed cyber-
+                                                 physical systems
+ 7.   Parag Patil      PhD, Co-Guide             Monitoring fouling and          2023
+                      IITGN                      foulant identification in
+                                                 heat exchangers and heat
+                                                 exchanger networks
+ 8. Jaivik Makand      PhD, Co-Guide             Thesis Title: Estimation         2022
+                      IITGN                      and Control Strategies for
+                                                 Smart Water Grids: A
+                                                 Cyber-Physical Systems
+                                                 Approach
+ 9.    Pardeep         PhD, Co-Guide             Thesis Title: Modeling           2019
+       Kumar          IITGN                      and Optimization
+                                                 Techniques for Efficient
+                                                 Lithography Simulation
+
+
+
+                                             6                 Babji Srinivasan / Nov 2024
+10. Punit Kumar        PhD, Primary Guide         Thesis Title: Cognitive         2019
+                      IITGN                       engineering approaches to
+                                                  understand the behavior of
+                                                  control room operators in
+                                                  abnormal situations
+11.   Laya Das         PhD, Sole Guide            Thesis Title: Assessing        2018
+                      IITGN                       the performance of
+                                                  Estimation and
+                                                  Estimation: From Data to
+                                                  Knowledge
+
+
+                                          11
+                                  Masters by Research
+
+1.        Rohit S         IITM      Towards        enhancing      operator     Ongoing
+                          (M.S)     performance integrating eye tracking
+                                    and XAI technologies
+2.      Bachupally        IITM      Smart trainer: An AI powered IoT           Ongoing
+          Akhil           (M.S)     weight training module to enhance the
+                                    performance of athletes
+3.       G. Naveen         IITM     Large language model for healthcare        Ongoing
+                          (M.S)
+4.       M. Dinesh         IITM   Smart foul detection and performance         Ongoing
+          Kumar          (M.Tech) analytics for arm wrestling
+5.         P.R.            IITM   Stroke prediction using facial images:       Ongoing
+        Kaviyarasan      (M.Tech) Leveraging AI for diagnosis
+6.        Vignesh          IITM   3D markerless velocity based weight          Ongoing
+                         (M.Tech) training system for athletes: Detection,
+                                  estimation and validation
+7.      Haider Altaf       IITM   Understanding human cognition                Ongoing
+                         (M.Tech) through multimodal data: Insights from
+                                  eye tracking and voice analysis
+8.     S. Karthikeyan      IITM   Technological      breakthroughs     and       2024
+                          (M.S)   market adoption strategies of smart
+                                  insoles for diabetic foot neuropathy
+9.       A. Sriram         IITM   Foundational model for fault diagnosis         2024
+                          (M.S)   of electrical motors
+10.      Mayank            IITM   EEG based emotion classification               2023
+         Hitendra        (M.Tech)
+         Pariaker
+11.     R. Pragathi        IITM   Olympic weightlifters’ performance             2023
+                         (M.Tech) assessment module using computer
+                                  vision
+12.     Ankit Tiwari       IITM   Data    imputation     technique   for         2022
+                                  physiological and health measurement
+
+                                         7                     Babji Srinivasan / Nov 2024
+13.       A. Nema        IITGN Optimization of Time-based water                2020
+                       (M.Tech) recycling structure for a Textile Dyeing
+                                Batch Plant
+14.        N. Patel      IITGN Robust        Non-Intrusive    Appliance        2019
+                       (M.Tech) Consumption Identification Using
+                                Multi-Scale Pattern Recognition
+15.     Jaideep Pal      IITGN Improvement of Energy Efficiency of             2018
+                       (M.Tech) Dairy Operations: Case study in Amul
+                                Dairy
+16.    Sohini Dhar     IITGN    Agent based modeling of Indian                 2018
+                       (M.Tech) residential grid
+17.     Saikat Sen       IITGN Modeling and monitoring of biphasic             2018
+                       (M.Tech) and triphasic anaerobic digesters
+18.       Proteek        IITGN Control loop performance assessment of          2018
+        Chaudhary      (M.Tech) nonlinear control loops
+19.       Sai. M.      IITGN    Fault diagnosis of Electrical Machines         2018
+                       (M.Tech) used in Armored Battle tank
+20.     Amit Joshi       IITGN Adaptive compression and estimation             2018
+                       (M.Tech) strategies for monitoring residential
+                                grids
+21.    Jay Sompura       IITGN Alarm management system for                     2017
+                       (M.Tech) Combine-Cycle gas turbine plant
+22.       Luxmi          IITGN Intelligent Power Management System             2017
+                       (M.Tech) with Fault Detection Capabilities for
+                                Armored Fighting Vehicles
+23.   Reshma Arable      IITGN Design of an anaerobic digester for             2016
+                       (M.Tech) Hydrogen production
+24.    Gaurav Kumar      IITGN Performance assessment of nonlinear             2016
+                       (M.Tech) state estimation algorithms
+25.     Deepika Rani     IITGN State estimation approaches for fault           2016
+                       (M.Tech) diagnosis in anaerobic digesters:
+                                Application to Wastewater treatment
+                                plant in Amul Dairy
+26.    Sarojini Tiwari IITGN    Modeling and optimization studies in           2015
+                       (M.Tech) Amul Dairy Industry
+27.     Sreejith. R      IITGN Control of DSTATCOM using model                 2014
+                       (M.Tech) based controllers
+28.       Hrithwick      IITGN Control strategies for cell lysis in            2014
+           Banerjee    (M.Tech) microfluidic devices
+29.      Chandresh       IITGN Eye tracking approaches to understand           2014
+                       (M.Tech) the behavior of control room operators
+30.       Laya Das       IITGN Performance Monitoring and diagnosis            2014
+                       (M.Tech) of state estimation approaches
+31.    Chittaranjan      IITGN Control & estimation approaches for             2014
+          Behera       (M.Tech) development
+                                of efficient Biological Nitrogen
+
+                                       8                     Babji Srinivasan / Nov 2024
+                                       Removal Process
+
+ In addition to the above graduate students, I have mentored 6 PDFs & > 25 B.Techs
+
+                                 Teaching Highlights
+
+Academic Courses
+    1. Biomedical Signals and Systems (IITM)
+    2. Numerical methods in Biomedical Engineering (IITM)
+    3. Biomedical Instrumentation (IITM)
+    4. Statistics for Biomedical Engineers (IITM)
+    5. Engineering Mechanics (IITM)
+    6. Control Theory (IITGN)
+    7. Applied Multivariate Data Analysis (IITGN)
+    8. Probability and Random Processes (IITGN)
+    9. Modern Control Theory (IITGN)
+    10. Design of Experiments (IITGN)
+    11. Process Control (IITGN)
+    12. Process Synthesis and Design (IITGN)
+
+Continuing Education Short Courses
+    1. Coordinator Short course on "Data analytics: Applications in Modeling, Control and
+       Signal processing"
+    2. Coordinator Winter workshop on "Control and dynamic systems"
+    3. Instructor, Various modules of Advanced Data Analytics,
+    4. Gnanam Institute For Training In Advanced Analytics Private Limited. (Taught
+       more than 2000 professionals)
+    5. Instructor, Simplilearn, Basics of data analytics
+    6. Instructor, Data analytics and ML, Ford India Pvt Ltd.
+    7. Business Analytic Models – Gati Shakthi Vidhyalaya, Vadodara
+
+                                Professional Service
+Conference Organizing Committees
+     1. Conference Treasurer, 10th Asian Symposium on Process Systems Engineering
+        (PSEAsia 2022), Dec 2022
+     2. Conference Coordinator, SPARC International Symposium on Water,
+        Energy & Nexus, May 2021
+     3. Conference Coordinator, Brainstorming Session on Human Factors and Human
+        Reliability, Defense Research & Development Organization (DRDO) Headquarters,
+        Delhi, India, Jun 2019
+     4. Conference Coordinator, UK-India Water, Food and Energy Nexus Scientific Seminar,
+        Ahmedabad, India, March 2015
+     5. Conference secretary, Indian Process Systems Engineering Conference, August 2019
+
+                                            9                      Babji Srinivasan / Nov 2024
+External Examiner for Dissertations
+      1.PhD thesis Reviewer, NIT Tiruchirappalli – 2014 & 2018.
+      2.PhD thesis Reviewer, NIT Warangal - 2018
+      3.Masters thesis Reviewer. NIT Tiruchirappalli – 2014
+      4.Masters thesis Reviewer. IIST Thrivandrum– 2015, 2016 & 17.
+      5.Masters thesis Reviewer. University of Witwaterstrand, South Africa – 2018
+      6.Masters thesis Reviewer. IIT Madras
+      7. PhD thesis Reviewer. IIT Bombay
+
+Reviewer for Journals
+       1.    AIChE
+       2.    Computers and Chemical Engineering Journal
+       3.    Frontiers Journals
+       4.    MDPI Journals
+       5.    Chemical Engineering Journal
+       6.    Journal of Process Control
+       7.    Control Engineering Practice
+       8.    Industrial Engineering and Chemistry Research
+       9.    PLOS ONE
+       10.   Environmental Science and Technology
+       11.   Chemical Engineering Research and Design
+       12.   Engineering Applications of Artificial Intelligence
+       13.   Journal of Aerospace Information Systems
+       14.   IEEE Transactions on Automatic Control
+       15.   IEEE Transactions on Affective Computing
+       16.   IEEE Transactions on Control System Technology
+       17.   IEEE Transactions on Industrial Informatics
+       18.   IEEE Transactions on Signal Processing
+       19.   IEEE Transactions on Smart Grid
+       20.   Automatica
+       21.   Chemosphere
+       22.   Journal of Chemometrics
+       23.   Chemical Engineering Sciences
+       24.   Journal of Chemometrics and Intelligent laboratories
+       25.   Journal of Loss Prevention in Process Industries
+       26.   Process Safety and Environment Protection
+       27.   Chaos
+       28.   ISA Transactions
+       29.   Journal of environmental engineering and clean energy
+
+
+
+                                            10                       Babji Srinivasan / Nov 2024
+Service to IIT Madras
+          1. Warden of Alakananda Hostel (September 2023 – till date)
+          2. Faculty Search Committee Member for Applied Mechanics and Biomedical
+             Engineering Department (October 2024 – till date)
+          3. Admissions Committee Chair & Member for Applied Mechanics and Biomedical
+             Engineering Department (July 2020 – July 2023)
+          4. Convenor, Curriculum Task Force, IIT Madras, 2024
+          5. Board of Academic Council representative for the department (September 2023 –
+             till date)
+
+Service to IIT Gandhinagar
+
+          1. Faculty Advisor, M. Tech Electrical Engineering 2017, 2016, 2015, 2014, 2013 and
+             2012 batches.
+          2. Faculty Advisor, M. Tech Chemical Engineering 2013 Batch, July 2013
+          3. M. Tech thesis Seminar organizer in Electrical Engineering Discipline, July 13 - till
+             date
+          4. Coordinator for PhD Candidate Selection Committee, Electrical Engineering, May
+             2013
+          5. PhD Candidate Selection Committee, Member, Chemical and Electrical
+             Engineering, May 2013
+          6. M. Tech Candidate Selection Committee, Member, Chemical and Electrical
+              Engineering, May 2013.
+          7. Safety Committee, Discipline Coordinator, April 2013 – Dec 2013
+          8. Senate Library Committee, Member, September 2013 – Jan 2013
+          9. Scrutinizing Committee, Member for post of Junior Accountant and Junior Assistant,
+              August 2013
+          10. Organizing Committee, Member, Process COntrol Consortium (PCOC), Texas Tech
+             University, USA
+
+                           Publications and Presentations
+Patents
+    1. R. Srinivasan, B. Srinivasan, R. Madbhavi, S. Sriram, V. Thasnimol “Device and Method
+       for multi-user eye-tracking” Patent Granted. Grant Number: 421055
+    2. B. Srinivasan, R. Srinivasan Syamkumar K. S., A. S. Karthikeyan, M. Saravanan
+       “System and method for user gait analysis”, (Filed in 2024). Application Number:
+       202441084729
+    3. B. Srinivasan, R.S. Hegde, R. Srinivasan, A.M. Kirupakaran, R. Kumar, K.
+       Shanmugasundaramurthi. “ A system and method for analyzing performance of players
+
+                                               11                       Babji Srinivasan / Nov 2024
+      in sports sessions” Application Number: 202441069990 (Filed in 2024)
+   4. R. Srinivasan, B. Srinivasan, V.S Thasnimol, “Method and apparatus for understanding
+      the short term and long term human behavior in transportation application”(Patent in
+      progress, 2024).
+
+
+Journal Publication
+       1. Iqbal, M. U., Srinivasan, B., & Srinivasan, R. (2024). Multi-class classification of
+           control room operators’ cognitive workload using the fusion of eye-tracking and
+           electroencephalography. Computers & Chemical Engineering, 181, 108526.
+       2. Madbhavi, R., Natarajan, B., & Srinivasan, B. (2023). Graph Neural Network-
+           Based Distribution System State Estimators. IEEE Transactions on Industrial
+           Informatics.
+       3. Balaji, B., Shahab, M. A., Srinivasan, B., & Srinivasan, R. (2023). ACT-R based
+           human digital twin to enhance operators’ performance in process
+           industries. Frontiers in Human Neuroscience.
+       4. Patil, P., Srinivasan, B., & Srinivasan, R. (2023). Performance monitoring of heat
+           exchanger networks using excess thermal and hydraulic loads. Chemical
+           Engineering Research and Design, 200, 225-243.
+       5. Bhavsar, A., Srinivasan, B., & Srinivasan, R. (2023). Freshwater minimization in
+           multistage multiproduct batch processes through intentional waiting. Chemical
+           Engineering Research and Design, 196, 204-213.
+       6. Tharzeen, A., Natarajan, B., & Srinivasan, B. (2023). Phasor data correction and
+           transmission system state estimation under spoofing attacks. Electric Power
+           Systems Research, 221, 109435.
+       7. Madbhavi, R., & Srinivasan, B. (2022). Data-driven dictionaries to enhance the
+           performance of compressive sensing-based state estimators. International Journal
+           of Advances in Engineering Sciences and Applied Mathematics, 1-14.
+       8. Madbhavi, R., Natarajan, B., & Srinivasan, B. (2022). Meter placement approaches
+           for matrix completion-based distribution system state estimator. Electric Power
+           Systems Research, 213, 108687.
+       9. Patil, P., Srinivasan, B., & Srinivasan, R. (2022). A simple model-based
+           methodology to characterize foulants in heat exchangers using excess thermal and
+           hydraulic loads. Chemical Engineering Research and Design, 185, 326-343.
+       10. Srinivasan, R., Srinivasan, B., & Iqbal, M. U. (2022). Human factors in digitalized
+           process operations. In Methods in Chemical Process Safety (Vol. 6, pp. 417-459).
+           Elsevier.
+       11. Haq, A., Srinivasan, B., & Bonvin, D. (2022). Real-time optimization of
+           wastewater treatment plants via constraint adaptation. Processes, 10(5), 990.
+       12. Srinivasan, B., Iqbal, M. U., Shahab, M. A., & Srinivasan, R. (2022). Review of
+           virtual reality (VR) applications to enhance chemical safety: from students to plant
+           operators. ACS Chemical Health & Safety, 29(3), 246-262.
+       13. Patil, P., Srinivasan, B., & Srinivasan, R. (2022). Monitoring fouling in heat
+           exchangers under temperature control based on excess thermal and hydraulic
+           loads. Chemical Engineering Research and Design, 181, 41-54.
+       14. Shahab, M. A., Iqbal, M. U., Srinivasan, B., & Srinivasan, R. (2022). HMM-based
+
+                                            12                       Babji Srinivasan / Nov 2024
+    models of control room operator's cognition during process abnormalities. 1.
+    formalism and model identification. Journal of Loss Prevention in the Process
+    Industries, 76, 104748.
+15. Shahab, M. A., Iqbal, M. U., Srinivasan, B., & Srinivasan, R. (2022). HMM-based
+    models of control room operator's cognition during process abnormalities. 2.
+    Application to operator training. Journal of Loss Prevention in the Process
+    Industries, 76, 104749.
+16. Patil, P., Srinivasan, B., & Srinivasan, R. (2022). Monitoring fouling in heat
+    exchangers under temperature control based on excess thermal and hydraulic
+    loads. Chemical Engineering Research and Design.
+17. Shahab, M. A., Iqbal, M. U., Srinivasan, B., & Srinivasan, R. (2021). Metrics for
+    objectively assessing operator training using eye gaze patterns. Process Safety and
+    Environmental Protection, 156, 508-520.
+18. Croft, J., Alam, M. N., Machakaire, N., Srinivasan, B., Srinivasan, R., & Majozi,
+    T. (2021). Synthesis of an optimal schedule and water network for a multipurpose
+    multiproduct textile industry through a sequential MILP-NLP technique. Industrial
+    & Engineering Chemistry Research, 60(45), 16363-16377.
+19. Mankad, J., Natarajan, B., & Srinivasan, B. (2021). Integrated approach for
+    optimal sensor placement and state estimation: A case study on water distribution
+    networks. ISA transactions.
+20. Iqbal, M. U., Shahab, M. A., Choudhary, M., Srinivasan, B., & Srinivasan, R.
+    (2021). Electroencephalography (EEG) based cognitive measures for evaluating
+    the effectiveness of operator training. Process Safety and Environmental
+    Protection, 150, 51-67.
+21. Nath, B., Barai, S., Kumar, P., Srinivasan, B., & Mohapatra, N. R. (2021). A novel
+    ML augmented DRC framework for identification of yield detractor patterns. IEEE
+    Transactions on Semiconductor Manufacturing, 34(3), 379-386.
+22. Nema, A., Srinivasan, B., Majozi, T., & Srinivasan, R. (2021). A simple strategy
+    to maximize water-reuse in multistage, multiproduct batch processes. Chemical
+    Engineering Research and Design, 168, 327-339.
+23. Iqbal, Mohd Umair, Babji Srinivasan, and Rajagopalan Srinivasan. "Dynamic
+    assessment of control room operator's cognitive workload using
+    Electroencephalography (EEG)." Computers & Chemical Engineering 141 (2020):
+    106726.
+24. Madbhavi, Rahul, Balasubramaniam Natarajan, and Babji Srinivasan. "Enhanced
+    tensor completion based approaches for state estimation in distribution
+    systems." IEEE Transactions on Industrial Informatics (2020).
+25. Mankad, J., Borse, D., Das, L., Padhiyar, N., & Srinivasan, B. (2020).
+    Development of operational resilience metrics for water distribution systems.
+    In Resilience, Response, and Risk in Water Systems (pp. 19-41). Springer,
+    Singapore.
+26. Das, L., Garg, D., & Srinivasan, B. (2020). NeuralCompression: A machine
+    learning approach to compress high frequency measurements in smart
+    grid. Applied Energy, 257, 113966.
+27. Banerjee, H., Roy, B., Chaudhury, K., Srinivasan, B., Chakraborty, S., & Ren, H.
+    (2019). Frequency-induced morphology alterations in microconfined biological
+
+                                     13                      Babji Srinivasan / Nov 2024
+    cells. Medical & biological engineering & computing, 57(4), 819-835.
+28. Das, Laya; Mohammed, Umair Bhavsar, Punit; Srinivasan, Babji and Srinivasan,
+    R, “Towards Preventing Accidents in Process Industries by Inferring the Cognitive
+    State of Control Room Operators through Eye Tracking”, ACS sustainable
+    chemistry and engineering 6(2), 2517- 2528.
+29. Bhavsar, Punitkumar; Srinivasan, Babji and Srinivasan, R, “Quantifying situation
+    awareness of control room operators using eye-gaze behavior”, Computers &
+    Chemical Engineering, vol. 106, pp. 191-201, Nov. 2017.
+30. Bhavsar, Punitkumar; Srinivasan, Babji and Srinivasan, R (2016), “Pupillometry
+    based real-time monitoring of operator’s cognitive workload to prevent human
+    error during abnormal situations”, Industrial & Engineering Chemistry Research,
+    vol. 55, no. 12, pp. 3372–3382.
+31. Sharma, Chandresh; Bhavsar, Punit; Srinivasan, Babji and Srinivasan, R (2015),
+    “Eye gaze movement studies of control room operators: a novel approach to
+    improve process safety”, Computers & Chemical Engineering, DOI:
+    10.1016/j.compchemeng.2015.09.012,
+32. Madhu, K.; Srinivasan, Babji and Srinivasan, R (2015), “Towards predicting
+    human error: eye gaze analysis for identification of cognitive steps performed by
+    control room operators”, Journal of Loss Prevention in the Process Industries, 42,
+    35-46.
+33. Ullah, M. F., Das, L., Parmar, S., Rengaswamy, R., & Srinivasan, B. (2019). On
+    developing a framework for detection of oscillations in data. ISA transactions, 89,
+    96-112.
+34. Munikoti, S., Das, L., Natarajan, B., & Srinivasan, B. (2019). Data-driven
+    approaches for diagnosis of incipient faults in dc motors. IEEE Transactions on
+    Industrial Informatics, 15(9), 5299-5308.
+35. Dawar, R., Barai, S., Kumar, P., Srinivasan, B., & Mohapatra, N. R. (2019).
+    Random forest-based robust classification for lithographic hotspot detection.
+    Journal of Micro/Nanolithography, MEMS, and MOEMS, 18(2), 023501.
+36. Sai, M., Upadhyay, P., & Srinivasan, B. (2019). Fault detection and isolation in
+    electrical machines using deep Neural networks. Defence Science Journal, 69(3),
+    249-253.
+37. Sompura, J., Joshi, A., Srinivasan, B, & Srinivasan, R. (2018). A practical
+    approach to improve alarm system performance: Application to power plant.
+    Chinese Journal of Chemical Engineering.
+38. Kumar, P., Srinivasan, B., & Mohapatra, N. R. (2018). Sample plan selection
+    techniques for lithography process model building. Journal of
+    Micro/Nanolithography, MEMS, and MOEMS, 17(4), 043501.
+39. Joshi, A., Das, L., Natarajan, B., & Srinivasan, B. (2018). A framework for
+    efficient information aggregation in smart grid. IEEE Transactions on Industrial
+    Informatics, 15(4), 2233-2243.
+40. Das, L., Kumar, G., Rengaswamy, R., & Srinivasan, B. (2018). A novel approach
+    for benchmarking and assessing the performance of state estimators. ISA
+    transactions, 80, 137-145.
+41. Das, L., Kumar, G., Rani, M. D., & Srinivasan, Babji. A novel approach to evaluate
+    state estimation approaches for anaerobic digester units under modeling
+
+                                     14                      Babji Srinivasan / Nov 2024
+    uncertainties: Application to an industrial dairy unit. Journal of Environmental
+    Chemical Engineering, 5(4), 4004-4013, 2017.
+42. Das, Laya; Rengaswamy, R and Srinivasan, Babji (2017), “Data Mining and
+    Control Loop Performance Assessment: The Multivariate Case”, AIChE,
+43. Buabeng-Baidoo, Esther; Mafukidze, Nielsen; Pal, Jaideep; Tiwari, Sarojini;
+    Srinivasan, Babji; Majozi, Thokozani and Srinivasan, Rajagopalan (2017), “Study
+    of water reuse opportunities in a large-scale milk processing plant through process
+    integration”, Chemical Engineering Research and Design, DOI:
+    10.1016/j.cherd.2017.02.031, vol. 121, pp. 81-91.
+44. Spinner, Tim; Srinivasan, Babji and Rengaswamy, R (2017), “On the detection of
+    valve nonlinearities in otherwise linear closed-loop systems”, IEEE Transactions
+    on Automatic Control, DOI: 10.1109/TAC.2016.2592690, vol. 62, no. 2, pp. 955-
+    960.
+45. Spinner, Tim; Babji Srinivasan and Rengaswamy, R, “Optimal back-off point
+    determination and controller weight selection for multivariate systems under finite-
+    horizon control”, Journal of Process Control, 2016.
+46. Tiwari, Sarojini, Chitta Ranjan Behera, and Babji Srinivasan (2016). "Simulation
+    and experimental studies to enhance water reuse and reclamation in India's largest
+    dairy industry." .Journal of Environmental Chemical Engineering DOI:
+    10.1016/j.jece.2015.12.001vol. 4, no. 1, pp. 605-616.
+47. Das, Laya; Srinivasan, Babji and Rengaswamy, R (2015), “A novel framework for
+    integrating data mining with control loop performance assessment”, AIChE
+    Journal, DOI:10.1002/aic.15042.
+48. Das, Laya; Srinivasan, Babji and Rengaswamy, R (2015), “Multivariate control
+    loop performance assessment with Hurst exponent and Mahalanobis distance”,
+    IEEE        Transactions    on      Control     Systems      Technology,       DOI:
+    10.1109/TCST.2015.2468087, no. 99.
+49. Srinivasan, Babji; Spinner, Tim and Rengaswamy, Raghunathan (2015), “A new
+    measure to improve the reliability of stiction detection techniques”, Industrial and
+    Engineering Chemistry Research, DOI: 10.1021/acs.iecr.5b00939.
+50. Kumar; Pardeep; Srinivasan; Babji and Mohapatra, N., (2015) “Fast and accurate
+    lithography simulation using cluster analysis in resist model building”, Journal of
+    Micro/Nanolithography,           MEMS,            and        MOEMS,            DOI:
+    10.1117/1.JMM.14.2.023506, vol. 14, no. 2.
+51. Zhang, Yugang; Pal, Suchetan; Srinivasan, Babji; Vo, Thi; Kumar, Sanat and
+    Gang, Oleg (2015),“Selective transformations between nanoparticle superlattices
+    via the reprogramming of DNA-mediated interactions”, Nature Materials, DOI:
+    10.1038/nmat4296.
+52. Vo, Thi; Venkatasubramanian, Venkat; Kumar, Sanat; Srinivasan, Babji; Pal,
+    Suchetan; Zhang, Yugang and Gang, Oleg (2015), "Stoichiometric control of
+    DNA-grafted colloid self- assembly", Proceedings of the National Academy of
+    Sciences      of    the   United     States    of    America.     (PNAS),      DOI:
+    10.1073/pnas.1420907112, vol. 112, no. 16, pp. 4982-4987.
+53. Behera, Chitta Ranjan; Srinivasan, Babji; Chandran, K and Venkatasubramanian,
+    V,(2015) “Model based predictive control for energy efficient biological
+    nitrification process with minimal nitrous oxide production”, Chemical
+
+                                     15                       Babji Srinivasan / Nov 2024
+    Engineering journal, DOI:10.1016/j.cej.2015.01.044.
+54. Srinivasan, Babji; Nallasivam, Ulaganathan and Rengaswamy, Raghunathan
+    (2015), “An integrated approach for oscillation diagnosis in linear closed loop
+    systems”,      Chemical      Engineering      Research    and    Design       DOI:
+    10.1016/j.cherd.2014.07.004, vol. 93, pp. 483-495.
+55. T. Spinner, Babji Srinivasan, R. Rengaswamy (2014), Data-Based Automated
+    Diagnosis and Iterative Retuning of Proportional-Integral (PI) Controllers, Control
+    Engineering Practice. Vol 29, Pg: 23-41, 2014.
+56. Babji Srinivasan, T. Vo, Z. Yugang, O. Gang, S. Kumar, V. Venkatasubramanian
+    (2013) , Designing of DNA grafted particles that self-assemble into desired
+    crystalline structures using the genetic algorithm, PNAS (Proceedings of National
+    Academy of Sciences), accepted for publication, 2013
+57. Babji Srinivasan, T. Spinner, R. Rengaswamy (2012), Control loop performance
+    assessment using Detrended Fluctuation Analysis, Automatica, 48(7), pp 1359 -
+    1363, 2012.
+58. Babji Srinivasan, U. Nallasivam, R. Rengaswamy (2012). Root cause analysis of
+    linear oscillatory closed loop systems, Industrial Engineering and Chemistry
+    Research, 51(42), pp 13712-13720, 2012.
+59. Babji Srinivasan, R. Rengaswamy (2012). Automatic oscillation detection and
+    characterization in closed loop systems, Control Engineering Practice, 20(8), pp
+    733-746, 2012.
+60. M. Jeevan, Babji Srinivasan, B. Swastika, S.A. Vanapalli and R. Rengaswamy
+    (2011). Design of a model-based feedback controller for active sorting and
+    synchronization of droplets in a microfluidic loop, AIChE, 58(7), pp 2120 - 2130,
+    2011.
+61. U. Nallasivam, Babji Srinivasan K. Vidyashankar, N.M. Karim, R. Rengaswamy
+    (2011). Computationally efficient identification of Global ARX parameters with
+    Guaranteed Stability, IEEE transactions on Automatic Control, 56(6), pp 1406-
+    1411, 2011.
+62. S. Subramanian, Babji Srinivasan, J. Zhao, R. Rengaswamy, G.B. Mckenna.
+    (2011) Application of Empirical mode decomposition in the field of Polymer
+    Physics, Journal of Polymer Science – Part B, 49, pp 277-290, 2011.
+63. U. Nallasivam, Babji Srinivasan, R. Rengaswamy (2010). Stiction identification in
+    nonlinear control loops, Computers & Chemical Engineering, 34 (11), pp 1890-
+    1898, 2010.
+64. K. Villez, Babji Srinivasan, R. Rengaswamy, S. Narasimhan, V.
+    Venkatasubramanian (2010). Resilient Control in view of valve stiction: Extension
+    of Kalman based FTC, Computers & Chemical Engineering, 28, pp 547-552, 2010.
+65. Babji Srinivasan, A.K. Tangirala (2010). Source separation in systems with
+    correlated sources using NMF, Journal of Digital system processing, 20(2), pp 417-
+    432, 2010.
+66. Babji Srinivasan, A K. Tangirala (2009). Time delay estimation in closed-loop
+    processes using Average Mutual Information theory, Control and intelligent
+    systems, 37(3), pp 176-182, 2009.
+67. Babji Srinivasan, P. Gorai, A.K. Tangirala (2009). Detection and Quantification of
+    valve stiction using Hilbert-Huang Transform , Journal of Adaptive Data Analysis,
+
+                                     16                      Babji Srinivasan / Nov 2024
+             1(3), pp 425-446, 2009.
+
+Books
+Raghunathan Rengaswamy and Babji Srinivasan,”Process Control Fundamentals: Analysis,
+Design, Assessment and Diagnosis”, CRC press, 2020.
+
+
+Book Chapters
+3.    Srinivasan, B., Pal, J., &amp; Srinivasan, R. (2018). Enhancement of energy efficiency at
+      an Indian milk processing plant using exergy analysis. In Sustainable Energy Technology
+      and Policies (pp. 425- 450). Springer, Singapore.
+
+2.    Rani, Mallavarappu Deepika; Das, Laya and Srinivasan, Babji, “Fault diagnosis of
+      anaerobic digester system using nonlinear state estimator: application to India’s largest
+      dairy unit”, in Lecture Notes in Civil Engineering, DOI: 10.1007/978-3-319-58421-8_43,
+      vol. 4, Springer International Publishing, 2017, pp. 272-277, ISBN: 978-3-319-58421-8.
+
+1.    Tiwari, Sarojini and Srinivasan, Babji, “Water conservation, re-use and challenges: a case
+      study performed at Amul dairy&quot;, in The water-food-energy nexus: processes,
+      technologies and challenges, CRC Press, 2017, ISBN: 9781498760836.
+
+
+
+
+Conference Proceedings
+
+
+  56. Pathak, A., Srinivasan, B., & Srinivasan, R. (2024). Enhancing Human Operators Trust
+      in MPC Controllers Through an Explainable AI Methodology. In Computer Aided
+      Chemical Engineering (Vol. 53, pp. 1969-1974). Elsevier.
+  55. Altaf, H., Maiti, J., Srinivasan, B., & Srinivasan, R. (2024). Understanding Cognitive
+      Behavior in Collaborative Control Rooms through Eye Tracking. In Computer Aided
+      Chemical Engineering (Vol. 53, pp. 3079-3084). Elsevier.
+  54. Shajahan, T. V., Srinivasan, B., & Srinivasan, R. (2024, July). Real-Time Fatigue
+      Monitoring System in Diverse Driving Scenarios. In 2024 IEEE Space, Aerospace and
+      Defence Conference (SPACE) (pp. 124-127). IEEE.
+  53. Baghel, V., Rithihas, N., Sarvanan, M., Srinivasan, B., & Hegde, R. S. (2024, May).
+      Efficient boxing punch classification: fine-grained skeleton-based recognition made
+      light. In Fifth International Conference on Computer Vision and Computational
+      Intelligence (CVCI 2024) (Vol. 13169, p. 1316902). SPIE.
+  52. Shanmugasundaramurthi, K. A., Baghel, V., Kirupakaran, A. M., Srinivasan, B., &
+      Hegde, R. S. (2024, May). AI-based, automated longitudinal performance monitoring of
+      multiple boxers in large scale videos. In Fifth International Conference on Computer
+      Vision and Computational Intelligence (CVCI 2024) (Vol. 13169, pp. 91-98). SPIE.
+
+
+                                              17                       Babji Srinivasan / Nov 2024
+51. Rajakumar, V., Rethinam, P., Manoharan, S., Kirupakaran, A. M., Hegde, R. S., &
+    Srinivasan, B. (2024, July). 3D Markerless Velocity Based Weight Training System for
+    Athletes: Detection, Estimation and Validation. In 2024 IEEE International Workshop on
+    Sport, Technology and Research (STAR) (pp. 228-233). IEEE.
+50. Anbalagan, S., Agarwal, D., Natarajan, B., & Srinivasan, B. (2023, December).
+    Foundational models for fault diagnosis of electrical motors. In 2023 IEEE International
+    Conference on Power Electronics, Smart Grid, and Renewable Energy (PESGRE) (pp. 1-
+    6). IEEE.
+49. Manoharan, S., Warburton, J., Hegde, R., Srinivasan, R., & Srinivasan, B. (2023,
+    November). Punch Types and Range Estimation in Boxing Bouts Using IMU Sensors.
+    In 2023 IEEE International Conference on Internet of Things and Intelligence Systems
+    (IoTaIS) (pp. 97-102). IEEE.
+48. Rethinam, P., Manoharan, S., Kirupakaran, A. M., Srinivasan, R., Hegde, R. S., &
+    Srinivasan, B. (2023, September). Olympic Weightlifters' Performance Assessment
+    Module Using Computer Vision. In 2023 IEEE International Workshop on Sport,
+    Technology and Research (STAR) (pp. 8-12). IEEE.
+47. Madbhavi, R., Natarajan, B., & Srinivasan, B. (2023, May). Distribution System
+    Topology Identification Using Graph Neural Networks. In 2023 IEEE PES GTD
+    International Conference and Exposition (GTD) (pp. 151-155). IEEE.
+46. Anbalagan, S., Natarajan, B., & Srinivasan, B. (2023, April). A Physics Based Deep
+    Learning Approach for Cross Domain Bearing Fault Detection. In 2023 IEEE Kansas
+    Power and Energy Conference (KPEC) (pp. 1-4). IEEE.
+45. Shahab, M. A., Srinivasan, B., & Srinivasan, R. (2023). Enhancing Human Machine
+    Interface design using cognitive metrics of process operators. In Computer Aided
+    Chemical Engineering (Vol. 52, pp. 3513-3518). Elsevier.
+44. Iqbal, M. U., Srinivasan, B., & Srinivasan, R. (2023). Fusion of pupil and gaze-based
+    features to estimate cognitive workload of control room operators. In Computer Aided
+    Chemical Engineering (Vol. 52, pp. 1731-1736). Elsevier.
+43. Shajahan, T. V., Madbhavi, R., Shahab, M. A., Srinivasan, B., & Srinivasan, R. (2023).
+    Dhrushti-AI: A multi-screen multi-user eye-tracking system to understand the cognitive
+    behavior of humans in process industries. In Computer Aided Chemical
+    Engineering (Vol. 52, pp. 2043-2048). Elsevier.
+42. Madbhavi, R., & Srinivasan, B. (2022, September). Enhancing Performance of
+    Compressive Sensing-based State Estimators using Dictionary Learning. In 2022 IEEE
+    International Conference on Power Systems Technology (POWERCON) (pp. 1-6). IEEE.
+41. Mankad, J., & Srinivasan, B. (2022, May). Gradient boosting trees for fault identification
+    in water distribution networks. In 2022 International Conference on Machine Learning,
+    Big Data, Cloud and Parallel Computing (COM-IT-CON) (Vol. 1, pp. 155-160). IEEE.
+40. Shahab, M. A., Srinivasan, B., & Srinivasan, R. (2022). Self-Organizing Map Based
+    Approach for Assessment of Control Room Operator Training. In Computer Aided
+    Chemical Engineering (Vol. 49, pp. 1477-1482). Elsevier.
+39. Patil, P., Srinivasan, B., & Srinivasan, R. (2022). Cleaning schedule for heat exchanger
+    networks subjected to maintenance constraints. In Computer Aided Chemical
+    Engineering (Vol. 49, pp. 511-516). Elsevier.
+
+
+
+                                            18                       Babji Srinivasan / Nov 2024
+38. Shahab#, M. A., Srinivasan, B., & Srinivasan, R. (2021, December). Analysis of Control
+    Room Operators’ Competence using Cognitive Engineering Approaches to Improve
+    Process Safety. In 2021 International Conference on Maintenance and Intelligent Asset
+    Management (ICMIAM) (pp. 1-6). IEEE.
+37. Agarwal, D., Srivastava, P., Martin-del-Campo, S., Natarajan, B., & Srinivasan, B. (2021,
+    June). Addressing uncertainties within active learning for industrial IoT. In 2021 IEEE
+    7th World Forum on Internet of Things (WF-IoT) (pp. 557-562). IEEE.
+36. Shahab, M. A., Srinivasan, B., & Srinivasan, R. (2021). Evaluating Control Room
+    Operator Training Outcomes Through Eye Gaze Augmented Multi-Scale Data.
+    In Computer Aided Chemical Engineering (Vol. 50, pp. 1307-1312). Elsevier.
+35. Gurav, S., Kumar, P., Ramshankar, G., Mohapatra, P. K., & Srinivasan, B. (2020,
+    October). Machine learning approach for blockage detection and localization using
+    pressure transients. In 2020 IEEE International Conference on Computing, Power and
+    Communication Technologies (GUCON) (pp. 189-193). IEEE.
+34. Madbhavi, R., Joshi, A., Munikoti, S., Das, L., Mohapatra, P. K., & Srinivasan, B. (2020,
+    October). Sensor placement for leak localization in water distribution networks using
+    machine learning. In 2020 IEEE International Conference on Computing, Power and
+    Communication Technologies (GUCON) (pp. 95-100). IEEE.
+33. Agarwal, D., Kumari, M., Srinivasan, B., Rajappan, P., & Chinnachamy, J. (2020,
+    January). Fault diagnosis and degradation analysis of pmdc motors using fea based
+    models. In 2020 IEEE International Conference on Power Electronics, Smart Grid and
+    Renewable Energy (PESGRE2020) (pp. 1-6). IEEE.
+32. Agarwal, D., Ramu, S., Nagarajan, M., Rajappan, P., Chinnachamy, J., & Srinivasan, B.
+    (2020, February). IPMS for load sharing, monitoring and diagnosis of electrical loads in
+    AFVs. In 2020 7th International Conference on Signal Processing and Integrated
+    Networks (SPIN) (pp. 956-961). IEEE.
+31. Joshi, A., Das, L., Natarajan, B., & Srinivasan, B. (2019, March). Effect of transformation
+    in compressed sensing of smart grid data. In 2019 IEEE PES GTD Grand International
+    Conference and Exposition Asia (GTD Asia) (pp. 177-182). IEEE.
+30. Bhavsar, P., Srinivasan, B., & Srinivasan, R. (2018). Eye tracking as a tool to enhance
+    operator learning in safety critical domains. In Computer Aided Chemical
+    Engineering(Vol. 44, pp. 2347-2352). Elsevier.
+29. Patil, P., Srinivasan, B., & Srinivasan, R. (2018). Process fault detection in heat recovery
+    steam generator using an Artificial Neural Network simplification of a dynamic first
+    principles model. In Computer Aided Chemical Engineering (Vol. 44, pp. 2065-2070).
+    Elsevier.
+28. Iqbal, M. U., Srinivasan, B., & Srinivasan, R. (2018). Towards obviating human errors
+    in real- time through eye tracking. In Computer Aided Chemical Engineering (Vol. 43,
+    pp. 1189-1194). Elsevier.
+27. Sompura, Jay; Patil, Parag S.; Srinivasan, Babji and Srinivasan, R, "Lessons learnt from
+    alarm management in a combined-cycle gas turbine power plant", in the 27th European
+    Symposium Computer Aided Process Engineering (ESCAPE), Barcelona, ES, Oct. 1-5,
+    2017.
+26.
+    Das, Laya; Srinivasan, Babji and Srinivasan, R., "Cognitive behavior based framework
+    for operator learning: knowledge and capability assessment through eye tracking", in the
+
+
+                                             19                       Babji Srinivasan / Nov 2024
+     27th European Symposium Computer Aided Process Engineering (ESCAPE), Barcelona,
+     ES, Oct. 1- 5, 2017.
+
+25. Rani, Mallavarappu Deepika; Das, Laya and Srinivasan, Babji, "Fault diagnosis Of
+    anaerobic digester system using nonlinear state estimator: application to India's
+    largest dairy unit", in the Frontiers International conference Wastewater Treatment and
+    Modeling, Palermo, IT, May 21–24, 2017.
+24. Patel, Nikita; Babji Srinivasan, " Non-intrusive Appliance Load Monitoring for Electric
+    Energy Systems Simulation and Analysis – A case study in India", in the ESCAPE26
+    Conference, in Portoroz, Slovenia, June 12-June 15, 2016.
+23. Madhu K; Babji Srinivasan and Srinivasan, R," Cognitive Engineering for Process
+    Safety: Effective Training for Process Operators using Eye Gaze Patterns", in the
+    ESCAPE26 Conference, accepted for presentation in Portoroz, Slovenia, June 12-June
+    15, 2016.
+22. Sreejith, R.; Pindoriya, Naran and Srinivasan, Babji, "A novel control algorithm based
+    DSTATCOM for load compensation", in the 12th European Workshop on Advanced
+    Control and Diagnosis (ACD2015), University of West Bohemia, Pilsen, CZ, Nov. 19-
+    20, 2015.
+21. Das, Laya; Srinivasan, Babji and Rengaswamy, R, "On-line performance monitoring and
+    control of the PEM fuel cell using a fast EIS approach", in the 2015 American Control
+    Conference, Hilton Palmer House, Chicago, US, Jul. 1-3, 2015.
+20. Patel, Nikita; Abhinav, Rishabh; Srinivasan, Babji and Srinivasan, R,"Structural
+    similarities and differences between smart grids and process industry supply chains: India
+    case study", in the PSE2015/ESCAPE25 Conference, Copenhagen, DK, May 31-Jun. 4,
+    2015.
+19. Srinivasan, Babji and Tiwari, Sarojini, "Modeling and optimization of effluent treatment
+    plant in a dairy industry for water reuse", in the WEF-EESS Asia-Pacific, Wastewater
+    Treatment and Reuse Conference 2015, Singapore, SG, Jun. 28 - Jul. 1, 2015
+18. Vo, Thi; Venkatasubramanian, Venkat; Kumar,Sanat; Srinivasan, Babji; Pal, Suchetan;
+    Zhang, Yugang and Gang, Oleg, "Stoichiometric control of DNA-grafted colloid self-
+    assembly", in the APS March Meeting 2015, American Physical Society, San Antonio,
+    Texas, US, Mar. 2-6, 2015.
+17. Das, Laya; Srinivasan, Babji and Rengaswamy, R, "Data driven approach for
+    performance assessment of linear and nonlinear Kalman filters", in the 2014 American
+    Control Conference, Portland, US, Jun. 4-6, 2014.
+16. Madhu, K; Srinivasan, Babji and Srinivasan, R, "Towards the development of an operator
+    Cognitive assessment model for process control applications", in the 2nd International
+    Conference on Safety, IIT Gandhinagar, IN, Dec. 2-4, 2014.
+15. Sharma, C.; Bhavsar, Punitkumar Kanubhai; Srinivasan, Babji and Srinivasan,
+    R, "Cognitive studies in process control using eye gaze tracking information", inthe 2nd
+    International Conference on Safety, IIT Gandhinagar, IN, Dec. 2-4, 2014.
+14. ChittaRanjan Behera, Babji Srinivasan, K. Chandran, V. Venkatasubramanian. A
+    Reliability Measure for Model Based Stiction Detection Approaches, accepted for
+    presentation in ICAER, IIT-Bombay 2013. Corresponding Author, Complete work done
+    at IITGn
+
+
+                                            20                       Babji Srinivasan / Nov 2024
+ 13. Laya Das, Babji Srinivasan, R. Rengaswamy. Data driven approach for performance
+     assessment of linear and nonlinear Kalman filters, ACC (American Control Conference),
+     2014, Portland USA. Corresponding Author, Complete work done at IITGn
+ 12. Chandresh Sharma, PunitKumar, Babji Srinivasan, R. Srinivasan, Understanding
+     cognitive behavior of process operator during abnormal situation through eye tracker
+     studies, AICHE Annual Conference, 2014.
+ 11. T. Spinner, Babji Srinivasan, R. Rengaswamy. Detection of Stiction in Interacting
+     Systems using a Hammerstein Model Approach. ADCONIP 2014 May 28 – 30,
+     Hiroshima, Japan
+ 10. Pardeep Kumar, Samit Barai, Babji Srinivasan, Nihar Mohapatra. Cluster Based Process
+     Models for Full-Chip Resist Simulation", IWPSD 2013, Delhi
+ 9. Hritwick Banerjee, Babji Srinivasan, Modelling, optimization and control of droplet
+     based microfluidic technology for single-cell high-throughput screening. Microfluidics
+     & Lab on a Chip Conference , Bangalore, India
+ 8. Thi Vo, Babji Srinivasan, Sanat Kumar, Oleg Gang and Venkat Venkatasubramanian
+     Quantitative Modeling of DNA Grafted Nanoparticle Self-Assembly, AICHE Annual
+     Conference 2013
+ 7. Babji Srinivasan, T. Spinner, R. Rengaswamy. A Reliability Measure for Model Based
+     Stiction Detection approaches. , In Proceedings of the 8th IFAC Symp. on Adv. Con. of
+     Chem. Proc. Singapore
+ 6. Babji Srinivasan, U. Nallasivam, R. Rengaswamy. Diagnosis of root cause for
+     oscillations in closed-loop chemical process systems. IFAC, 2011, Milano, Italy.
+ 5. Babji Srinivasan, U. Nallasivam, R. Rengaswamy. Multiple root cause analysis of linear
+     oscillatory closed-loop single-input single-output systems. ADCONIP, May 23-26, 2011
+     Hangzhou, China.
+ 4. U. Nallasivam, Babji Srinivasan, R. Rengaswamy. Stiction identification in nonlinear
+     process control loops. ADCHEM, July 12 – 15, 2009, Istanbul, Turkey.
+ 3. Babji Srinivasan, A. K. Tangirala. Issues in spectral source separation techniques for
+     plant-wide oscillation, International conference on signal and image processing,
+     September 24 – 26, 2008, Heidelberg, Germany.
+ 2. Babji Srinivasan, A. Gupta, A. K. Tangirala. Source separation in multivariate interacting
+     systems using Non negative matrix factorization, Signal processing, Communication,
+     Control and Instrumentation, January 3 – 5, 2008, Pune, India.
+ 1. Babji Srinivasan, P. Gorai K. Tangirala. Detection of Nonlinearities in processes using
+     Hilbert-Huang Transform, National Conference of Frontiers in Chemical Engineering,
+     December 12 – 14, 2007, IIT - Guwahati, India.
+
+
+Abstracts in Conferences
+
+ 13.   Choudhary, M., Iqbal, M. U., Srinivasan, B., & Srinivasan, R. (2020, November). Emerging
+       Cognitive Engineering Approaches to Enhance Control Room Operator Capabilities in
+       Chemical Industries. In 2020 Virtual AIChE Annual Meeting. AIChE.
+
+
+
+                                             21                      Babji Srinivasan / Nov 2024
+12.    Das, L., Srinivasan, B., & Srinivasan, R. (2017, October). How Does a Control Room
+      Operator Identify the Process? Insights Using a Cognitive Engineering Approach. In 2017
+      AIChE Annual Meeting. AIChE.
+11.   Bhavsar, Punitkumar Kanubhai; Parmar, Sweta; Srinivasan, Babji and Srinivasan, R,
+      "Attention aware systems in process control rooms through real-time pupillometry",
+      in the AIChE Annual Meeting, Salt Lake City, US, Nov. 8-13, 2015.
+10.   Bhavsar, Punitkumar Kanubhai; Srinivasan, Babji and Srinivasan, R, ”Performance
+      Monitoring of Control Room Operators through Eye Gaze Analysis", in the AIChE Annual
+      Meeting, Salt Lake City, US, Nov. 8-13, 2015.
+9.    Madhu Kodapully; Srinivasan, Babji and Srinivasan, R, “Event Driven Multivariate
+      Analysis of Eye Gaze Data for Behavior Analysis in Process Operations", in the AIChE
+      Annual Meeting, Salt Lake City, US, Nov. 8-13, 2015.
+8.    Sharma, C.; Bhavsar, Punitkumar Kanubhai; Srinivasan, Babji and Srinivasan,
+      R,"Understanding Cognitive behavior of process operators during abnormal situations
+      through eye tracker studies", in the AIChE Annual Meeting, Atlanta, US, Nov. 16-21, 2014.
+7.    Thi Vo, Babji Srinivasan, Sanat Kumar, Oleg Gang and Venkat Venkatasubramanian
+      Quantitative Modeling of DNA Grafted Nanoparticle Self-Assembly - Status - Annual
+      Meeting of AIChE 2013, San Fransisco, CA, USA
+6.    Hritwick Banerjee, Babji Srinivasan, Modelling, optimization and control of droplet based
+      microfluidic technology for single-cell high-throughput screening Microfluidics & Lab on
+      a Chip Conference , Bangalore, India.
+5.    Babji Srinivasan, K. Chandran, V. Venkatasubramanian. Multiple neural network model
+      predictive control for BNR in waste water treatment plants. Annual meeting of AIChE,
+      Pittsburgh October 28 - November 2, 2012
+4.    G. Greeshma, Babji Srinivasan, A.H. Park, V. Venkatasubramanian. A Hybrid model based
+      HAZOP analysis of Geological sequestration of Carbon dioxide (Best Paper Of the Session
+      & invited for publication in AIChE) Annual meeting of AIChE, Pittsburgh October 28 -
+      November 2, 2012
+3.    B. Swastika, Babji Srinivasan, M. Jeevan, R. Rengaswamy, S.A. Vanapalli. Experimental
+      and Simulation Studies of Nonlinear Dynamics of Droplets in a Microfluidic Loop Device.
+      Annual meeting of AIChE, November 7-12, 2010, Salt lake city, USA.
+2.    Babji Srinivasan, U. Nallasivam and R. Rengaswamy. Diagnosis of Source of Oscillations
+      in Linear Closed-Loop Chemical Processes. Annual meeting of AIChE, November 7-12,
+      2010, Salt lake city, USA.
+1.    Babji Srinivasan, U. Nallasivam and R. Rengaswamy. Detection of valve stiction in closed-
+      loop nonlinear systems using Volterra and stable AR model identification. Annual meeting
+      of AIChE, November 8-13, 2009, Nashville, USA.
+
+
+
+
+                                            22                      Babji Srinivasan / Nov 2024
+

@@ -5,11 +5,13 @@ import { useRouter } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
-import { Textarea } from "@/components/ui/textarea"
+
 import { createPublication, updatePublication } from "@/lib/actions"
 import { TiptapEditor } from "@/components/editor/tiptap-editor"
 
-export function PublicationForm({ initialData }: { initialData?: any }) {
+import { Publication } from "@/lib/db/schema"
+
+export function PublicationForm({ initialData }: { initialData?: Partial<Publication> }) {
     const router = useRouter()
     const [loading, setLoading] = useState(false)
     const [formData, setFormData] = useState({
@@ -17,9 +19,10 @@ export function PublicationForm({ initialData }: { initialData?: any }) {
         authors: initialData?.authors || "",
         year: initialData?.year || new Date().getFullYear(),
         link: initialData?.link || "",
-        category: initialData?.category || "",
+
         date: initialData?.date || "",
         description: initialData?.description || "",
+        featured: initialData?.featured || false,
     })
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -83,15 +86,7 @@ export function PublicationForm({ initialData }: { initialData?: any }) {
                     required
                 />
             </div>
-            <div className="grid gap-2">
-                <Label htmlFor="category">Category</Label>
-                <Input
-                    id="category"
-                    name="category"
-                    value={formData.category}
-                    onChange={handleChange}
-                />
-            </div>
+
             <div className="grid gap-2">
                 <Label htmlFor="date">Date</Label>
                 <Input
