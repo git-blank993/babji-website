@@ -2,13 +2,24 @@ import { WorkExperience } from "@/lib/db/schema";
 
 export const workExperienceData: WorkExperience[] = [
     {
+        id: 0,
+        profileId: 1,
+        title: "Professor",
+        institution: "Indian Institute of Technology Madras",
+        location: "Chennai, India",
+        startDate: "NaN",
+        endDate: "Present",
+        description: "Department of Applied Mechanics and Biomedical Engineering. ",
+        displayOrder: 1
+    },
+    {
         id: 1,
         profileId: 1,
         title: "Associate Professor",
         institution: "Indian Institute of Technology Madras",
         location: "Chennai, India",
         startDate: "July 2020",
-        endDate: "Present",
+        endDate: "NaN",
         description: "Department of Applied Mechanics and Biomedical Engineering. ",
         displayOrder: 1
     },

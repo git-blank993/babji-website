@@ -1,12 +1,14 @@
 import WorkHub from "@/components/work-hub";
 import { ContentItem } from "@/components/work-list";
-import { getProjects, getPublications, getResearchAreas } from "@/lib/actions";
+import { getProjects, getPublications, getResearchAreas, getAwards, getPatents } from "@/lib/actions";
 
 export default async function WorkPage() {
-    const [projects, publications, researchAreas] = await Promise.all([
+    const [projects, publications, researchAreas, awards, patents] = await Promise.all([
         getProjects(),
         getPublications(),
-        getResearchAreas()
+        getResearchAreas(),
+        getAwards(),
+        getPatents()
     ]);
 
     const researchData: ContentItem[] = researchAreas.map(item => ({
@@ -21,12 +23,6 @@ export default async function WorkPage() {
 
     // Sort publications by year (descending) and take top 6
     const sortedPublications = [...publications].sort((a, b) => {
-        // Handle year vs date string. Assuming year is number.
-        // If one has date string 'October 2023', it's harder.
-        // Looking at schema, publications has 'year' (int) and 'date' (string). 'date' might be optional or formatted.
-        // Let's rely on 'year' if available, otherwise 'date'.
-        // Actually, let's just use the order from DB (actions says select * from publications).
-        // Usually better to sort properly.
         const yearA = a.year || 0;
         const yearB = b.year || 0;
         return yearB - yearA;
@@ -42,7 +38,7 @@ export default async function WorkPage() {
         authors: item.authors
     }));
 
-    // Projects - take top 3 (maybe sorted by date/id?)
+    // Projects - take top 3
     const projectsData: ContentItem[] = projects.slice(0, 3).map(item => ({
         id: `proj-${item.id}`,
         title: item.title,
@@ -52,9 +48,30 @@ export default async function WorkPage() {
         link: item.link
     }));
 
+    const awardsData: ContentItem[] = awards.map(item => ({
+        id: `award-${item.id}`,
+        title: item.title,
+        category: 'award',
+        date: item.year,
+        description: item.organization || '',
+        // Awards usually don't have pages yet, link to list
+        link: '/awards-patents'
+    }));
+
+    const patentsData: ContentItem[] = patents.map(item => ({
+        id: `patent-${item.id}`,
+        title: item.title,
+        category: 'patent',
+        date: item.year || '',
+        description: item.inventors || '',
+        link: '/awards-patents'
+    }));
+
     return <WorkHub
         researchAreas={researchData}
         publications={publicationsData}
         projects={projectsData}
+        awards={awardsData}
+        patents={patentsData}
     />;
 }

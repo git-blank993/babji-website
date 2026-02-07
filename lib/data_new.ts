@@ -1,4 +1,4 @@
-import { ResearchArea, Publication, Project, Course, Education, WorkExperience, Patent, Award, Person } from "@/lib/db/schema";
+import { ResearchArea, Publication, Project, Patent, Award } from "@/lib/db/schema";
 
 export interface ExtendedResearchArea extends Omit<ResearchArea, 'date'> {
     content: string | null;
@@ -63,7 +63,7 @@ export const researchAreasData: ExtendedResearchArea[] = [
     }
 ];
 
-export interface ExtendedPublication extends Omit<Publication, 'date'> {
+export interface ExtendedPublication extends Omit<Publication, 'date' | 'category'> {
     category: string | null;
     date: string | null;
     description: string | null;
@@ -1540,42 +1540,46 @@ export const patentsData: Patent[] = [
     {
         id: 1,
         profileId: 1,
-        title: '1. R. Srinivasan, B. Srinivasan, R. Madbhavi, S. Sriram, V. Thasnimol “Device and Method for multi-user eye-tracking” Patent Granted. Grant Number: 421055',
+        title: 'R. Srinivasan, B. Srinivasan, R. Madbhavi, S. Sriram, V. Thasnimol “Device and Method for multi-user eye-tracking” Patent Granted. Grant Number: 421055',
         applicationNumber: '',
-        patentNumber: '',
+        patentNumber: '421055',
         status: 'Granted',
         year: '2024',
-        inventors: 'Babji Srinivasan et al.'
+        inventors: 'R. Srinivasan, B. Srinivasan, R. Madbhavi, S. Sriram, V. Thasnimol',
+        displayOrder: 1
     },
     {
         id: 2,
         profileId: 1,
-        title: '2. B. Srinivasan, R. Srinivasan Syamkumar K. S., A. S. Karthikeyan, M. Saravanan “System and method for user gait analysis”, (Filed in 2024). Application Number: 202441084729',
-        applicationNumber: '',
+        title: 'B. Srinivasan, R. Srinivasan Syamkumar K. S., A. S. Karthikeyan, M. Saravanan “System and method for user gait analysis”, (Filed in 2024). Application Number: 202441084729',
+        applicationNumber: '202441084729',
         patentNumber: '',
         status: 'Filed',
         year: '2024',
-        inventors: 'Babji Srinivasan et al.'
+        inventors: 'B. Srinivasan, R. Srinivasan Syamkumar K. S., A. S. Karthikeyan, M. Saravanan',
+        displayOrder: 2
     },
     {
         id: 3,
         profileId: 1,
-        title: '3. B. Srinivasan, R.S. Hegde, R. Srinivasan, A.M. Kirupakaran, R. Kumar, K. Shanmugasundaramurthi. “ A system and method for analyzing performance of players 11',
+        title: 'B. Srinivasan, R.S. Hegde, R. Srinivasan, A.M. Kirupakaran, R. Kumar, K. Shanmugasundaramurthi. “ A system and method for analyzing performance of players',
         applicationNumber: '',
         patentNumber: '',
         status: 'Filed',
         year: '2024',
-        inventors: 'Babji Srinivasan et al.'
+        inventors: 'B. Srinivasan, R.S. Hegde, R. Srinivasan, A.M. Kirupakaran, R. Kumar, K. Shanmugasundaramurthi',
+        displayOrder: 3
     },
     {
         id: 4,
         profileId: 1,
-        title: '4. R. Srinivasan, B. Srinivasan, V.S Thasnimol, “Method and apparatus for understanding the short term and long term human behavior in transportation application”(Patent in progress, 2024).',
+        title: 'R. Srinivasan, B. Srinivasan, V.S Thasnimol, “Method and apparatus for understanding the short term and long term human behavior in transportation application”(Patent in progress, 2024).',
         applicationNumber: '',
         patentNumber: '',
         status: 'Filed',
         year: '2024',
-        inventors: 'Babji Srinivasan et al.'
+        inventors: 'R. Srinivasan, B. Srinivasan, V.S Thasnimol',
+        displayOrder: 4
     },
 ];
 
@@ -1585,129 +1589,145 @@ export const awardsData: Award[] = [
         profileId: 1,
         title: 'Distinguished Alumnus Award (Madras Institute of Technology, Chennai), 2024',
         year: '2024',
-        organization: '',
-        description: ''
+        organization: 'Madras Institute of Technology, Chennai',
+        description: '',
+        displayOrder: 1
     },
     {
         id: 2,
         profileId: 1,
         title: 'KR Award & IR Award– Guided recipient of the KR Award and IR Award at IIT',
         year: '2024',
-        organization: '',
-        description: ''
+        organization: 'IIT',
+        description: '',
+        displayOrder: 2
     },
     {
         id: 3,
         profileId: 1,
         title: 'Young Faculty Recognition Award (YFRA) Fellow – IIT Madras, 2022.',
-        year: '2024',
-        organization: '',
-        description: ''
+        year: '2022',
+        organization: 'IIT Madras',
+        description: '',
+        displayOrder: 3
     },
     {
         id: 4,
         profileId: 1,
-        title: 'INSPIRE Faculty Award – Department of Science and Technology, Government of',
+        title: 'INSPIRE Faculty Award – Department of Science and Technology, Government of India',
         year: '2024',
-        organization: '',
-        description: ''
+        organization: 'DST, Government of India',
+        description: '',
+        displayOrder: 4
     },
     {
         id: 5,
         profileId: 1,
         title: 'Best Section Paper Award – AIChE 2012 Conference, Pittsburgh, USA.',
-        year: '2024',
-        organization: '',
-        description: ''
+        year: '2012',
+        organization: 'AIChE',
+        description: '',
+        displayOrder: 5
     },
     {
         id: 6,
         profileId: 1,
         title: 'Harrington Graduate Research Scholarship – Texas Tech University',
         year: '2024',
-        organization: '',
-        description: ''
+        organization: 'Texas Tech University',
+        description: '',
+        displayOrder: 6
     },
     {
         id: 7,
         profileId: 1,
         title: 'Eye tracking system to be use in ISRO and Civil Aviation Research Organization',
         year: '2024',
-        organization: '',
-        description: ''
+        organization: 'ISRO / CARO',
+        description: 'Deployed System / Recognition',
+        displayOrder: 7
     },
     {
         id: 8,
         profileId: 1,
-        title: 'Intelligent Power Management System (IPMS) deployed in Arjun Main Battle Tanks,',
+        title: 'Intelligent Power Management System (IPMS) deployed in Arjun Main Battle Tanks',
         year: '2024',
-        organization: '',
-        description: ''
+        organization: 'Defense',
+        description: 'Deployed System',
+        displayOrder: 8
     },
     {
         id: 9,
         profileId: 1,
         title: 'Smartboxer system deployed in Inspire Institute of Sports, Bellary',
         year: '2024',
-        organization: '',
-        description: ''
+        organization: 'Inspire Institute of Sports',
+        description: 'Deployed System',
+        displayOrder: 9
     },
     {
         id: 10,
         profileId: 1,
         title: 'POPEYE (PPE monitoring system) deployed in Pfizer India Pvt Ltd.',
         year: '2024',
-        organization: '',
-        description: ''
+        organization: 'Pfizer India Pvt Ltd',
+        description: 'Deployed System',
+        displayOrder: 10
     },
     {
         id: 11,
         profileId: 1,
-        title: 'Invited Lecture at ABB Bangalore, Control and Optimization Research Group "Data',
+        title: 'Invited Lecture at ABB Bangalore, Control and Optimization Research Group',
         year: '2024',
-        organization: '',
-        description: ''
+        organization: 'ABB Bangalore',
+        description: 'Invited Lecture',
+        displayOrder: 11
     },
     {
         id: 12,
         profileId: 1,
-        title: 'Expert Lecture at Nirma Institute of Technology, M.Tech and Faculty of Electronics and',
+        title: 'Expert Lecture at Nirma Institute of Technology, M.Tech and Faculty of Electronics',
         year: '2024',
-        organization: '',
-        description: ''
+        organization: 'Nirma Institute of Technology',
+        description: 'Expert Lecture',
+        displayOrder: 12
     },
     {
         id: 13,
         profileId: 1,
         title: 'Invited Lecture at Praxair, Sunny Buffalo, New York, Control and Optimization Research',
         year: '2024',
-        organization: '',
-        description: ''
+        organization: 'Praxair',
+        description: 'Invited Lecture',
+        displayOrder: 13
     },
     {
         id: 14,
         profileId: 1,
-        title: 'Plenary Speaker, EPSCICON 2014 held at Vidya Academy of Science and Technology,',
-        year: '2024',
-        organization: '',
-        description: ''
+        title: 'Plenary Speaker, EPSCICON 2014 held at Vidya Academy of Science and Technology',
+        year: '2014',
+        organization: 'Vidya Academy of Science and Technology',
+        description: 'Plenary Speaker',
+        displayOrder: 14
     },
     {
         id: 15,
         profileId: 1,
-        title: 'Keynote lecture in DST-PURSE Sponsored National Conference on Recent Trends in',
+        title: 'Keynote lecture in DST-PURSE Sponsored National Conference on Recent Trends',
         year: '2024',
-        organization: '',
-        description: ''
+        organization: 'DST-PURSE',
+        description: 'Keynote Lecture',
+        displayOrder: 15
     },
     {
         id: 16,
         profileId: 1,
         title: 'Invited lecture in Government Engineering College Kozhikode on Cognitive engineering',
         year: '2024',
-        organization: '',
-        description: ''
-    },
+        organization: 'Government Engineering College Kozhikode',
+        description: 'Invited Lecture',
+        displayOrder: 16
+    }
 ];
 
 export interface ExtendedProject extends Omit<Project, 'startDate' | 'endDate'> {

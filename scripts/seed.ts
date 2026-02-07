@@ -41,12 +41,12 @@ async function main() {
     const profileValues = {
         fullName: 'Babji Srinivasan',
         email: 'babji.srinivasan@iitm.ac.in',
-        designation: 'Associate Professor',
+        designation: 'Professor',
         department: 'Department of Applied Mechanics and Biomedical Engineering',
         instituition: 'Indian Institute of Technology Madras',
         phone: '044-22574085',
         shortBio: 'Pioneering Cognitive Systems Engineering and Behavioural Informatics to design socio-technical systems that are resilient to human error and enhance human-machine collaboration. By bridging the gap between cognitive psychology and engineering, my research aims to enhance safety and efficiency in complex environments through human-centered design and advanced informatics.',
-        aboutBio: `Dr. Babji Srinivasan is an Associate Professor at IIT Madras in the Department of Applied Mechanics and Biomedical Engineering. His career is dedicated to bridging the gap between cognitive psychology and engineering, specifically focusing on Cognitive Systems Engineering, Behavioural Informatics, and Human Cyber-Physical Systems.
+        aboutBio: `Dr. Babji Srinivasan is a Professor at IIT Madras in the Department of Applied Mechanics and Biomedical Engineering. His career is dedicated to bridging the gap between cognitive psychology and engineering, specifically focusing on Cognitive Systems Engineering, Behavioural Informatics, and Human Cyber-Physical Systems.
 
 Previously, he spent nearly a decade as an Assistant Professor at IIT Gandhinagar (2011–2020), where he laid the foundation for his research group. His work aims to design safety-critical socio-technical systems by integrating insights from social and organizational psychology with advanced engineering principles. 
 

@@ -1,7 +1,7 @@
 'use server'
 
 import { db } from "@/lib/db"
-import { researchAreas, publications, projects, people, courses, blog, profile, workExperience, education } from "@/lib/db/schema"
+import { researchAreas, publications, projects, people, courses, blog, profile, workExperience, education, patents, awards } from "@/lib/db/schema"
 import { eq, asc } from "drizzle-orm"
 import { revalidatePath } from "next/cache"
 
@@ -25,7 +25,7 @@ export async function getResearchArea(id: number) {
     return await db.select().from(researchAreas).where(eq(researchAreas.id, id)).get()
 }
 
-export async function createResearchArea(data: Omit<typeof researchAreas.$inferSelect, 'id' | 'profileId'>) {
+export async function createResearchArea(data: Omit<typeof researchAreas.$inferInsert, 'id' | 'profileId'>) {
     await db.insert(researchAreas).values({
         profileId: 1, // Hardcoded for now as single user
         ...data,
@@ -54,7 +54,7 @@ export async function getPublication(id: number) {
     return await db.select().from(publications).where(eq(publications.id, id)).get()
 }
 
-export async function createPublication(data: Omit<typeof publications.$inferSelect, 'id' | 'profileId'>) {
+export async function createPublication(data: Omit<typeof publications.$inferInsert, 'id' | 'profileId'>) {
     await db.insert(publications).values({
         profileId: 1,
         ...data
@@ -81,7 +81,7 @@ export async function getProject(id: number) {
     return await db.select().from(projects).where(eq(projects.id, id)).get()
 }
 
-export async function createProject(data: Omit<typeof projects.$inferSelect, 'id' | 'profileId'>) {
+export async function createProject(data: Omit<typeof projects.$inferInsert, 'id' | 'profileId'>) {
     await db.insert(projects).values({
         profileId: 1,
         ...data,
@@ -110,7 +110,7 @@ export async function getPerson(id: number) {
     return await db.select().from(people).where(eq(people.id, id)).get()
 }
 
-export async function createPerson(data: Omit<typeof people.$inferSelect, 'id' | 'profileId'>) {
+export async function createPerson(data: Omit<typeof people.$inferInsert, 'id' | 'profileId'>) {
     await db.insert(people).values({
         profileId: 1,
         ...data
@@ -137,7 +137,7 @@ export async function getCourse(id: number) {
     return await db.select().from(courses).where(eq(courses.id, id)).get()
 }
 
-export async function createCourse(data: Omit<typeof courses.$inferSelect, 'id' | 'profileId'>) {
+export async function createCourse(data: Omit<typeof courses.$inferInsert, 'id' | 'profileId'>) {
     await db.insert(courses).values({
         profileId: 1,
         ...data,
@@ -166,7 +166,7 @@ export async function getBlog(id: number) {
     return await db.select().from(blog).where(eq(blog.id, id)).get()
 }
 
-export async function createBlog(data: Omit<typeof blog.$inferSelect, 'id' | 'profileId'>) {
+export async function createBlog(data: Omit<typeof blog.$inferInsert, 'id' | 'profileId'>) {
     await db.insert(blog).values({
         profileId: 1,
         ...data,
@@ -208,7 +208,7 @@ export async function getWorkExperienceItem(id: number) {
     return await db.select().from(workExperience).where(eq(workExperience.id, id)).get()
 }
 
-export async function createWorkExperience(data: Omit<typeof workExperience.$inferSelect, 'id' | 'profileId' | 'displayOrder'>) {
+export async function createWorkExperience(data: Omit<typeof workExperience.$inferInsert, 'id' | 'profileId' | 'displayOrder'>) {
     // Get max order to append to end
     const pendingItems = await db.select().from(workExperience);
     const maxOrder = pendingItems.reduce((max, item) => Math.max(max, item.displayOrder), 0);
@@ -253,7 +253,7 @@ export async function getEducationItem(id: number) {
     return await db.select().from(education).where(eq(education.id, id)).get()
 }
 
-export async function createEducation(data: Omit<typeof education.$inferSelect, 'id' | 'profileId' | 'displayOrder'>) {
+export async function createEducation(data: Omit<typeof education.$inferInsert, 'id' | 'profileId' | 'displayOrder'>) {
     const pendingItems = await db.select().from(education);
     const maxOrder = pendingItems.reduce((max, item) => Math.max(max, item.displayOrder), 0);
 
@@ -286,4 +286,92 @@ export async function updateEducationOrder(items: { id: number, displayOrder: nu
     }
     revalidatePath('/admin/education')
     revalidatePath('/about')
+}
+
+// Patents
+export async function getPatents() {
+    return await db.select().from(patents).orderBy(asc(patents.displayOrder))
+}
+
+export async function getPatent(id: number) {
+    return await db.select().from(patents).where(eq(patents.id, id)).get()
+}
+
+export async function createPatent(data: Omit<typeof patents.$inferInsert, 'id' | 'profileId' | 'displayOrder'>) {
+    const pendingItems = await db.select().from(patents);
+    const maxOrder = pendingItems.reduce((max, item) => Math.max(max, item.displayOrder), 0);
+
+    await db.insert(patents).values({
+        profileId: 1,
+        displayOrder: maxOrder + 1,
+        ...data
+    })
+    revalidatePath('/awards-patents')
+    revalidatePath('/work')
+}
+
+export async function updatePatent(id: number, data: Partial<typeof patents.$inferSelect>) {
+    await db.update(patents).set(data).where(eq(patents.id, id))
+    revalidatePath('/awards-patents')
+    revalidatePath('/work')
+}
+
+export async function deletePatent(id: number) {
+    await db.delete(patents).where(eq(patents.id, id))
+    revalidatePath('/awards-patents')
+    revalidatePath('/work')
+}
+
+export async function updatePatentOrder(items: { id: number, displayOrder: number }[]) {
+    for (const item of items) {
+        await db.update(patents)
+            .set({ displayOrder: item.displayOrder })
+            .where(eq(patents.id, item.id));
+    }
+    revalidatePath('/awards-patents')
+    revalidatePath('/work')
+}
+
+// Awards
+export async function getAwards() {
+    return await db.select().from(awards).orderBy(asc(awards.displayOrder))
+}
+
+export async function getAward(id: number) {
+    return await db.select().from(awards).where(eq(awards.id, id)).get()
+}
+
+export async function createAward(data: Omit<typeof awards.$inferInsert, 'id' | 'profileId' | 'displayOrder'>) {
+    const pendingItems = await db.select().from(awards);
+    const maxOrder = pendingItems.reduce((max, item) => Math.max(max, item.displayOrder), 0);
+
+    await db.insert(awards).values({
+        profileId: 1,
+        displayOrder: maxOrder + 1,
+        ...data
+    })
+    revalidatePath('/awards-patents')
+    revalidatePath('/work')
+}
+
+export async function updateAward(id: number, data: Partial<typeof awards.$inferSelect>) {
+    await db.update(awards).set(data).where(eq(awards.id, id))
+    revalidatePath('/awards-patents')
+    revalidatePath('/work')
+}
+
+export async function deleteAward(id: number) {
+    await db.delete(awards).where(eq(awards.id, id))
+    revalidatePath('/awards-patents')
+    revalidatePath('/work')
+}
+
+export async function updateAwardOrder(items: { id: number, displayOrder: number }[]) {
+    for (const item of items) {
+        await db.update(awards)
+            .set({ displayOrder: item.displayOrder })
+            .where(eq(awards.id, item.id));
+    }
+    revalidatePath('/awards-patents')
+    revalidatePath('/work')
 }
