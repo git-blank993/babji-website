@@ -1,5 +1,12 @@
-import { getBlogBySlug } from "@/lib/actions"
+import { getBlogBySlug, getBlogs } from "@/lib/actions"
 import { notFound } from "next/navigation"
+
+export async function generateStaticParams() {
+    const posts = await getBlogs()
+    return posts.map((post) => ({
+        slug: post.slug,
+    }))
+}
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
     const { slug } = await params

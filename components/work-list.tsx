@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Filter, ChevronDown, ChevronLeft, ChevronRight, Search, ListFilter } from "lucide-react";
+import { ChevronDown, ChevronLeft, ChevronRight, Search, ListFilter } from "lucide-react";
 import { useState, useMemo } from "react";
 import {
     DropdownMenu,

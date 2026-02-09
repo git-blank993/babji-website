@@ -1,6 +1,13 @@
 import { PublicationForm } from "@/components/admin/publication-form"
-import { getPublication } from "@/lib/actions"
+import { getPublication, getPublications } from "@/lib/actions"
 import { notFound } from "next/navigation"
+
+export async function generateStaticParams() {
+  const items = await getPublications()
+  return items.map((item) => ({
+    id: String(item.id),
+  }))
+}
 
 export default async function EditPublicationPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params

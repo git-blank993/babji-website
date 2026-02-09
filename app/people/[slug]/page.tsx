@@ -1,9 +1,16 @@
-import { getPersonBySlug } from "@/lib/actions"
+import { getPeople, getPersonBySlug } from "@/lib/actions"
 import { notFound } from "next/navigation"
 import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Linkedin } from "lucide-react"
+
+export async function generateStaticParams() {
+    const people = await getPeople()
+    return people.map((person) => ({
+        slug: person.slug,
+    }))
+}
 
 export default async function PersonPage({ params }: { params: Promise<{ slug: string }> }) {
     const { slug } = await params

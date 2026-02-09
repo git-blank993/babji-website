@@ -1,6 +1,13 @@
 import { PersonForm } from "@/components/admin/person-form"
-import { getPerson } from "@/lib/actions"
+import { getPerson, getPeople } from "@/lib/actions"
 import { notFound } from "next/navigation"
+
+export async function generateStaticParams() {
+    const items = await getPeople()
+    return items.map((item) => ({
+        id: String(item.id),
+    }))
+}
 
 export default async function EditPersonPage({ params }: { params: Promise<{ id: string }> }) {
     const { id } = await params

@@ -2,7 +2,7 @@
 import { Profile } from "@/lib/db/schema"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { Mail, Phone, Linkedin, GraduationCap, Globe } from "lucide-react"
+import { Mail, Phone, Linkedin, GraduationCap } from "lucide-react"
 
 export default function Footer({ profileData }: { profileData?: Profile }) {
     const pathname = usePathname()

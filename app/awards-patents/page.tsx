@@ -1,7 +1,6 @@
 import { getAwards, getPatents } from "@/lib/actions";
 import { AwardsList } from "@/components/awards-list";
 import { PatentsList } from "@/components/patents-list";
-import { Award, Medal } from "lucide-react";
 
 export default async function AwardsPatentsPage() {
     const awards = await getAwards();
