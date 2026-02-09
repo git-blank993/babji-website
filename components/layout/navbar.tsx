@@ -33,11 +33,6 @@ export default function Navbar() {
                             </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem className="justify-end">
-                            <Link className="text-base" href={"/blog"} >
-                                BLOG
-                            </Link>
-                        </DropdownMenuItem>
-                        <DropdownMenuItem className="justify-end">
                             <Link className="text-base" href={"/people"} >
                                 PEOPLE
                             </Link>
@@ -58,9 +53,6 @@ export default function Navbar() {
                 </Link>
                 <Link href={"/work"} >
                     WORK
-                </Link>
-                <Link href={"/blog"} >
-                    BLOG
                 </Link>
                 <Link href={"/people"} >
                     PEOPLE
