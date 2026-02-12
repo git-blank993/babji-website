@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { Filter, ChevronLeft, ChevronRight } from "lucide-react";
 import { useState, useMemo } from "react";
-import { Course } from "@/lib/db/schema";
+import { Course } from "@/lib/types";
 
 
 export default function CoursesClient({ initialData }: { initialData: Course[] }) {

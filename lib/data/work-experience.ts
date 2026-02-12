@@ -1,4 +1,4 @@
-import { WorkExperience } from "@/lib/db/schema";
+import { WorkExperience } from "@/lib/types";
 
 export const workExperienceData: WorkExperience[] = [
     {
@@ -7,7 +7,7 @@ export const workExperienceData: WorkExperience[] = [
         title: "Professor",
         institution: "Indian Institute of Technology Madras",
         location: "Chennai, India",
-        startDate: "NaN",
+        startDate: "Mar 2026",
         endDate: "Present",
         description: "Department of Applied Mechanics and Biomedical Engineering. ",
         displayOrder: 1
@@ -18,8 +18,8 @@ export const workExperienceData: WorkExperience[] = [
         title: "Associate Professor",
         institution: "Indian Institute of Technology Madras",
         location: "Chennai, India",
-        startDate: "July 2020",
-        endDate: "NaN",
+        startDate: "Jul 2020",
+        endDate: "Mar 2026",
         description: "Department of Applied Mechanics and Biomedical Engineering. ",
         displayOrder: 1
     },
@@ -30,7 +30,7 @@ export const workExperienceData: WorkExperience[] = [
         institution: "Indian Institute of Technology Gandhinagar",
         location: "Gandhinagar, India",
         startDate: "Dec 2012",
-        endDate: "July 2020",
+        endDate: "Jul 2020",
         description: "Department of Chemical Engineering.",
         displayOrder: 2
     },

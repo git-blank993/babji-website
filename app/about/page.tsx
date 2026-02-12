@@ -1,5 +1,5 @@
 import Image from "next/image";
-import type { Profile, WorkExperience, Education, ResearchArea, Course } from "@/lib/db/schema";
+import type { Profile, WorkExperience, Education, ResearchArea, Course } from "@/lib/types";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 

@@ -1,6 +1,7 @@
 "use client"
-import { Profile } from "@/lib/db/schema"
-import Link from "next/link"
+import { Profile } from "@/lib/types"
+import RelativeLink from "@/components/ui/relative-link"
+const Link = RelativeLink
 import { usePathname } from "next/navigation"
 import { Mail, Phone, Linkedin, GraduationCap, Globe } from "lucide-react"
 

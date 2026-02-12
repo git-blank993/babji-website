@@ -1,6 +1,8 @@
 "use client";
 
-import Link from "next/link";
+// import Link from "next/link";
+import RelativeLink from "./ui/relative-link";
+const Link = RelativeLink;
 import { Filter, ChevronDown, ChevronLeft, ChevronRight, Search, ListFilter } from "lucide-react";
 import { useState, useMemo } from "react";
 import {

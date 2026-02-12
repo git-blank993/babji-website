@@ -17,7 +17,7 @@ import {
     SelectValue,
 } from "@/components/ui/select"
 
-import { Person } from "@/lib/db/schema"
+import { Person } from "@/lib/types"
 
 export function PersonForm({ initialData }: { initialData?: Partial<Person> }) {
     const router = useRouter()

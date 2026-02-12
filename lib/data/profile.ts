@@ -1,4 +1,4 @@
-import { Profile } from "@/lib/db/schema";
+import { Profile } from "@/lib/types";
 
 export const profileData: Partial<Profile> = {
     fullName: "Babji Srinivasan",

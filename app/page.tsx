@@ -1,6 +1,8 @@
 import Image from "next/image";
-import type { Profile, Project, Publication, ResearchArea } from "@/lib/db/schema";
-import Link from "next/link";
+import type { Profile, Project, Publication, ResearchArea } from "@/lib/types";
+// import Link from "next/link";
+import RelativeLink from "@/components/ui/relative-link";
+const Link = RelativeLink;
 import { Button } from "@/components/ui/button";
 import { getProfile, getProjects, getPublications, getResearchAreas } from "@/lib/actions";
 
@@ -83,7 +85,7 @@ const PublicationsComponent = ({ data }: { data: Publication[] }) => {
             </div></Link>
         ))}
       </div>
-      <Button className="text-blue-400 text-left w-fit" variant={"link"}>View More</Button>
+      <Link href={"/work/publications"}><Button className="text-blue-400 text-left w-fit" variant={"link"}>View More</Button></Link>
     </section>
   )
 }

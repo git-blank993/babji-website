@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { WorkExperience } from "@/lib/db/schema"
+import { WorkExperience } from "@/lib/types"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"

@@ -1,4 +1,4 @@
-import { Patent } from "@/lib/db/schema";
+import { Patent } from "@/lib/types";
 
 export const patentsData: Patent[] = [
     {

@@ -1,6 +1,8 @@
 "use client";
 
-import Link from "next/link";
+// import Link from "next/link";
+import RelativeLink from "./ui/relative-link";
+const Link = RelativeLink;
 import { ArrowRight, Award, BookOpen, FlaskConical, Medal, Rocket } from "lucide-react";
 import { ContentItem } from "./work-list";
 

@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { Project, Publication, ResearchArea } from "@/lib/db/schema"
+import { Project, Publication, ResearchArea } from "@/lib/types"
 import { Switch } from "@/components/ui/switch"
 import { Label } from "@/components/ui/label"
 import { updateProject, updatePublication, updateResearchArea } from "@/lib/actions"

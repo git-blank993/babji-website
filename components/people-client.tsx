@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Filter, ChevronLeft, ChevronRight } from "lucide-react";
 import { useState, useMemo } from "react";
 import Image from "next/image";
-import { Person } from "@/lib/db/schema";
+import { Person } from "@/lib/types";
 
 export default function PeopleClient({ initialData }: { initialData: Person[] }) {
     const [filter, setFilter] = useState("All");

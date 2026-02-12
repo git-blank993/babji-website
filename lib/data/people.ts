@@ -1,4 +1,4 @@
-import { Person } from "@/lib/db/schema";
+import { Person } from "@/lib/types";
 
 export const peopleData: Person[] = [
     // Post-doctoral Researchers

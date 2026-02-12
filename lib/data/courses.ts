@@ -1,4 +1,4 @@
-import { Course } from "@/lib/db/schema";
+import { Course } from "@/lib/types";
 
 export const coursesData: Course[] = [
     {

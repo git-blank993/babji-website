@@ -1,0 +1,47 @@
+[
+  {
+    "id": 86,
+    "profileId": 1,
+    "title": "Distinguished Alumnus Award",
+    "year": "2024",
+    "organization": "Madras Institute of Technology, Chennai",
+    "description": "Given for outstanding achievements.",
+    "displayOrder": 1
+  },
+  {
+    "id": 87,
+    "profileId": 1,
+    "title": "KR Award & IR Award",
+    "year": "2023",
+    "organization": "IIT Madras",
+    "description": "Guided recipient of the KR Award and IR Award at IIT Madras.",
+    "displayOrder": 2
+  },
+  {
+    "id": 88,
+    "profileId": 1,
+    "title": "Young Faculty Recognition Award (YFRA)",
+    "year": "2022",
+    "organization": "IIT Madras",
+    "description": "The award is given to young faculty within 40 years for teaching and research work carried out in the institute.",
+    "displayOrder": 3
+  },
+  {
+    "id": 89,
+    "profileId": 1,
+    "title": "INSPIRE Faculty Award",
+    "year": "2014",
+    "organization": "Department of Science and Technology, Government of India",
+    "description": "Duration 2014-2019. This award is given to faculty group of IITM.",
+    "displayOrder": 4
+  },
+  {
+    "id": 90,
+    "profileId": 1,
+    "title": "Best Section Paper",
+    "year": "2012",
+    "organization": "AIChE 2012 Conference, Pittsburgh, USA",
+    "description": "Best section paper award.",
+    "displayOrder": 5
+  }
+]

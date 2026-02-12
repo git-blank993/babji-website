@@ -1,4 +1,4 @@
-import { Education } from "@/lib/db/schema";
+import { Education } from "@/lib/types";
 
 export const educationData: Education[] = [
     {

@@ -9,7 +9,7 @@ import { Label } from "@/components/ui/label"
 import { createPublication, updatePublication } from "@/lib/actions"
 import { TiptapEditor } from "@/components/editor/tiptap-editor"
 
-import { Publication } from "@/lib/db/schema"
+import { Publication } from "@/lib/types"
 
 export function PublicationForm({ initialData }: { initialData?: Partial<Publication> }) {
     const router = useRouter()

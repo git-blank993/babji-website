@@ -10,7 +10,7 @@ import { createProject, updateProject } from "@/lib/actions"
 import { TiptapEditor } from "@/components/editor/tiptap-editor"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 
-import { Project } from "@/lib/db/schema"
+import { Project } from "@/lib/types"
 
 export function ProjectForm({ initialData }: { initialData?: Partial<Project> }) {
     const router = useRouter()

@@ -1,75 +1,61 @@
-"use client"
+"use client";
 
-import Link from "next/link";
+import RelativeLink from "@/components/ui/relative-link";
 import {
     DropdownMenu,
     DropdownMenuContent,
     DropdownMenuItem,
-
     DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu"
+} from "@/components/ui/dropdown-menu";
 import { usePathname } from "next/navigation";
+
+const NAV_ITEMS = [
+    { label: 'ABOUT', href: '/about' },
+    { label: 'WORK', href: '/work' },
+    { label: 'PEOPLE', href: '/people' },
+    { label: 'COURSES', href: '/courses' },
+];
+
 export default function Navbar() {
-    const pathname = usePathname()
-    const isAdmin = pathname.startsWith("/admin")
-    if (!isAdmin) {
-        return <nav className="flex justify-between items-center p-4 md:p-6 lg:p-8">
-            <Link href={"/"} >
-                HOME
-            </Link>
+
+
+    return (
+        <nav className="flex justify-between items-center p-4 md:p-6 lg:p-8">
+            <RelativeLink href="/" className="text-sm font-bold hover:underline underline-offset-4">
+                BABJI SRINIVASAN
+            </RelativeLink>
+
+            {/* Mobile Menu */}
             <div className="md:hidden">
                 <DropdownMenu>
-                    <DropdownMenuTrigger>MENU</DropdownMenuTrigger>
+                    <DropdownMenuTrigger asChild>
+                        <button className="p-2">MENU</button>
+                    </DropdownMenuTrigger>
                     <DropdownMenuContent className="w-screen" align="end">
-                        <DropdownMenuItem className="justify-end">
-                            <Link className="text-base" href={"/about"} >
-                                ABOUT
-                            </Link>
-                        </DropdownMenuItem>
-
-                        <DropdownMenuItem className="justify-end">
-                            <Link className="text-base" href={"/work"} >
-                                WORK
-                            </Link>
-                        </DropdownMenuItem>
-                        <DropdownMenuItem className="justify-end">
-                            <Link className="text-base" href={"/blog"} >
-                                BLOG
-                            </Link>
-                        </DropdownMenuItem>
-                        <DropdownMenuItem className="justify-end">
-                            <Link className="text-base" href={"/people"} >
-                                PEOPLE
-                            </Link>
-                        </DropdownMenuItem>
-                        <DropdownMenuItem className="justify-end">
-                            <Link className="text-base" href={"/courses"} >
-                                COURSES
-                            </Link>
-                        </DropdownMenuItem>
-
-
+                        {NAV_ITEMS.map((item) => (
+                            <DropdownMenuItem key={item.href} className="justify-end" asChild>
+                                <RelativeLink href={item.href} className="text-base">
+                                    {item.label}
+                                </RelativeLink>
+                            </DropdownMenuItem>
+                        ))}
                     </DropdownMenuContent>
                 </DropdownMenu>
             </div>
-            <div className="hidden md:flex gap-8">
-                <Link href={"/about"} >
-                    ABOUT
-                </Link>
-                <Link href={"/work"} >
-                    WORK
-                </Link>
-                <Link href={"/blog"} >
-                    BLOG
-                </Link>
-                <Link href={"/people"} >
-                    PEOPLE
-                </Link>
-                <Link href={"/courses"} >
-                    COURSES
-                </Link>
 
+
+            {/* Desktop Menu */}
+            <div className="hidden md:flex gap-8">
+                {NAV_ITEMS.map((item) => (
+                    <RelativeLink
+                        key={item.href}
+                        href={item.href}
+                        className="text-sm font-medium hover:underline underline-offset-4"
+                    >
+                        {item.label}
+                    </RelativeLink>
+                ))}
             </div>
         </nav>
-    }
+    );
 }

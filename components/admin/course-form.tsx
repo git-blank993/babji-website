@@ -9,7 +9,7 @@ import { Textarea } from "@/components/ui/textarea"
 import { createCourse, updateCourse } from "@/lib/actions"
 import { TiptapEditor } from "@/components/editor/tiptap-editor"
 
-import { Course } from "@/lib/db/schema"
+import { Course } from "@/lib/types"
 
 export function CourseForm({ initialData }: { initialData?: Partial<Course> }) {
     const router = useRouter()

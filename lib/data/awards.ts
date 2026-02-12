@@ -1,4 +1,4 @@
-import { Award } from "@/lib/db/schema";
+import { Award } from "@/lib/types";
 
 export const awardsData: Award[] = [
     {

@@ -1,4 +1,4 @@
-import { Patent } from "@/lib/db/schema";
+import { Patent } from "@/lib/types";
 import { Badge } from "@/components/ui/badge";
 
 export function PatentsList({ data }: { data: Patent[] }) {

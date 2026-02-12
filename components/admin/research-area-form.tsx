@@ -17,7 +17,7 @@ import {
     SelectValue,
 } from "@/components/ui/select"
 
-import { ResearchArea } from "@/lib/db/schema"
+import { ResearchArea } from "@/lib/types"
 
 export function ResearchAreaForm({ initialData }: { initialData?: Partial<ResearchArea> }) {
     const router = useRouter()
