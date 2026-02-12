@@ -1,0 +1,46 @@
+[
+  {
+    "id": 53,
+    "profileId": 1,
+    "title": "Device and Method for multi-user eye-tracking",
+    "applicationNumber": null,
+    "patentNumber": "421055",
+    "status": "Granted",
+    "year": "2022",
+    "inventors": "Srinivasan, R. et al.",
+    "displayOrder": 1
+  },
+  {
+    "id": 54,
+    "profileId": 1,
+    "title": "System and method for user gait analysis",
+    "applicationNumber": "202441084729",
+    "patentNumber": null,
+    "status": "Applied",
+    "year": "2024",
+    "inventors": "Srinivasan, B. et al.",
+    "displayOrder": 2
+  },
+  {
+    "id": 55,
+    "profileId": 1,
+    "title": "A system and method for analyzing performance of players in sports sessions",
+    "applicationNumber": "202441069990",
+    "patentNumber": null,
+    "status": "Applied",
+    "year": "2024",
+    "inventors": "Srinivasan, B. et al.",
+    "displayOrder": 3
+  },
+  {
+    "id": 56,
+    "profileId": 1,
+    "title": "Method and apparatus for understanding the short term and long term human behavior in transportation application",
+    "applicationNumber": null,
+    "patentNumber": null,
+    "status": "In Progress",
+    "year": "2024",
+    "inventors": "Srinivasan, R. et al.",
+    "displayOrder": 4
+  }
+]
